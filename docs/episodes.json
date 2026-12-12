@@ -1,1 +1,11 @@
-[]
+[
+ {
+  "date": "2026-12-12",
+  "title": "The Morning Briefing, pilot",
+  "summary": "A short test episode introducing the hosts.",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-12/morning-briefing-2026-12-12.mp3",
+  "bytes": 272684,
+  "seconds": 34,
+  "pub": "Sat, 12 Dec 2026 15:29:43 +0000"
+ }
+]

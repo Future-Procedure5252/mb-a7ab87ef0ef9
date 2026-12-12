@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>The Morning Briefing</title>
+  <link>https://future-procedure5252.github.io/mb-a7ab87ef0ef9/</link>
+  <description>A private daily news conversation: Singapore first, then the region and the world.</description>
+  <language>en</language>
+  <itunes:author>Lawrence Productions</itunes:author>
+  <itunes:image href="https://future-procedure5252.github.io/mb-a7ab87ef0ef9/cover.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+   <title>The Morning Briefing, pilot</title>
+   <description>A short test episode introducing the hosts.</description>
+   <guid isPermaLink="false">morning-briefing-2026-12-12</guid>
+   <pubDate>Sat, 12 Dec 2026 15:29:43 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-12/morning-briefing-2026-12-12.mp3" length="272684" type="audio/mpeg"/>
+   <itunes:duration>34</itunes:duration>
+  </item>
+ </channel>
+</rss>
