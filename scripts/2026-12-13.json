@@ -1,0 +1,170 @@
+{
+ "title": "The Morning Briefing, 13 Dec 2026",
+ "summary": "STI and bank sell-off; Trump cites Singapore on drugs; Desmond Choo in Vietnam; Taiwan and Korea plunge; Thailand no-confidence vote; Cambodia ruling; Ukraine holiday truce; Eisenkot takes office in Israel; Cyprus crossings; Fed hike and market week; OpenAI targets and AI financing doubts; RISC-V ISO standard",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Good morning. It's Sunday, the thirteenth of December, here in Singapore. I'm Clara."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm James. This is The Morning Briefing. Our top three: Singapore's banks led a steep Friday sell-off that took the Straits Times Index down more than two and a half per cent; Asian tech markets in Taiwan and South Korea dropped over five per cent after the Federal Reserve raised rates; and Washington says Moscow and Kyiv have agreed to a holiday truce, with a large prisoner exchange planned for next week."
+  },
+  {
+   "speaker": "A",
+   "text": "A weekend edition, so the Singapore news flow is lighter than usual. We'll keep it tight rather than pad it. Let's start at home."
+  },
+  {
+   "speaker": "A",
+   "text": "The big local story is the market. The Straits Times Index closed on Friday at four thousand, seven hundred and eighty-three, down two point five seven per cent on the day. It had finished Thursday almost flat, just above four thousand nine hundred, so this was a sharp one-day move, and it took the index decisively back below the five thousand mark."
+  },
+  {
+   "speaker": "B",
+   "text": "And the banks did most of the damage. According to closing figures reported from Business Times data, D-B-S fell about four point two per cent to sixty-two dollars twelve. O-C-B-C was the worst of the three, down four point eight per cent to twenty-four dollars eighty. U-O-B lost almost four per cent to thirty-three dollars eighty."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is a little counter-intuitive on the face of it. A Fed rate hike is usually thought of as good news for bank net interest margins, particularly in Singapore, where local rates track US rates fairly closely."
+  },
+  {
+   "speaker": "B",
+   "text": "In normal times, yes. But this wasn't a margin story. It was a risk-off story. The banks are the biggest, most liquid names in the index, so when global funds want to cut exposure to Asia quickly, they are what gets sold. And there's a second-order worry: if higher rates eventually bite on borrowers, credit costs go up, and that can outweigh a wider margin."
+  },
+  {
+   "speaker": "A",
+   "text": "There was one small bright spot. Parkway Life REIT rose about two point three per cent, to three dollars ninety-four. Healthcare REITs were treated as a defensive hiding place on the day."
+  },
+  {
+   "speaker": "B",
+   "text": "Though for the broader S-REIT sector, a Fed that is hiking rather than cutting is plainly not the backdrop anyone wanted going into twenty twenty-seven. We'll come back to that in the markets segment."
+  },
+  {
+   "speaker": "A",
+   "text": "Second Singapore story, and an odd one. Mothership reports that President Trump, speaking at the FBI National Academy graduation in Virginia on Wednesday, cited Singapore as a model on drugs. He argued that Singapore has very little drug crime because it carries out capital punishment quickly, and he proposed the death penalty for drug dealers in the United States."
+  },
+  {
+   "speaker": "B",
+   "text": "It's not the first time an American politician has reached for Singapore as a rhetorical example, and it won't be the last. The practical point is that it lands at an awkward moment for bilateral relations, given that Washington proposed tariffs of up to twenty per cent on Singapore and thirteen other economies only last month."
+  },
+  {
+   "speaker": "A",
+   "text": "Right, and Foreign Minister Vivian Balakrishnan's response to those tariff proposals, earlier this month, was unusually blunt. He described the American analysis as sloppy staff work, pointing out that the US had the trade surplus backwards. So being held up as a law-and-order exemplar doesn't change the trade arithmetic."
+  },
+  {
+   "speaker": "B",
+   "text": "Third, on defence diplomacy. The Ministry of Defence says Minister of State Desmond Choo wrapped up a four-day working visit to Vietnam on Saturday. He attended the Vietnam International Defence Expo in Hanoi, met Vietnam's Chief of the General Staff and a deputy defence minister, and set out Singapore's priorities for its chairmanship of the ASEAN Defence Ministers' Meeting in twenty twenty-seven."
+  },
+  {
+   "speaker": "A",
+   "text": "That chairmanship is worth keeping an eye on. Singapore will be running the ASEAN defence track at a time when the South China Sea, Myanmar and great-power competition all crowd the agenda. Lining up support from Hanoi early, and backing Vietnam's co-chair role on the cyber security working group, is the sort of groundwork that makes the year go smoothly."
+  },
+  {
+   "speaker": "B",
+   "text": "To the region. The Asian market sell-off on Friday was brutal in the places most exposed to semiconductors. Taiwan's Taiex fell five point three per cent and South Korea's Kospi fell five point four, according to market reports. Japan's Nikkei was down three point eight per cent, and Australia's A-S-X two hundred fell two point four."
+  },
+  {
+   "speaker": "A",
+   "text": "The individual names tell the story. T-S-M-C dropped about four point seven per cent, Samsung Electronics nearly six, and S-K Hynix more than eight per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "For listeners heading to Taiwan, that's a market that has been one of the great beneficiaries of the AI build-out, so it is also the one that hurts most when investors start asking who pays for the data centres. And there's an irony: Korean data show December chip exports running well ahead of last year. The earnings are real; the question is the price people were paying for them."
+  },
+  {
+   "speaker": "A",
+   "text": "Political news from Thailand. Prime Minister Anutin Charnvirakul survived a no-confidence vote after four days of debate, according to the Taipei Times, citing wire reports. The tally was three hundred and forty-five votes in his favour, against one hundred and forty-eight. The opposition, led by the People's Party, had accused him of abusing power and leaning on independent watchdog agencies."
+  },
+  {
+   "speaker": "B",
+   "text": "So a comfortable margin, and all seventeen cabinet ministers under scrutiny survived too. The opposition needed two hundred and fifty-one votes and didn't come close. Whether the allegations about the watchdogs have legs outside parliament is a different matter, but for now the government is secure."
+  },
+  {
+   "speaker": "A",
+   "text": "And in Cambodia, the Supreme Court upheld an order that the Candlelight Party leader, Teav Vannol, pay one point five million US dollars to the ruling Cambodian People's Party. The case stems from a twenty twenty-four interview in which he said democracy was going backwards under Prime Minister Hun Manet."
+  },
+  {
+   "speaker": "B",
+   "text": "Which rather proves his point, some would say. He says the authorities have already seized some of his property, and he's vowed to keep going."
+  },
+  {
+   "speaker": "A",
+   "text": "To the wider world. President Trump says Vladimir Putin has agreed to holiday ceasefires in Ukraine, and that a prisoner exchange of some three thousand four hundred people is planned for next week. President Zelenskyy has said he supports the truce."
+  },
+  {
+   "speaker": "B",
+   "text": "The scepticism is earned. Russia has broken previous short truces, and the same day's news included reports of two Russian strikes on buses in the Zaporizhzhia region that killed twenty-five people, and a car bombing in Kyiv that killed four, reportedly including a Ukrainian brigadier general, though officials have not formally confirmed the names."
+  },
+  {
+   "speaker": "A",
+   "text": "So the prisoner exchange is the concrete deliverable to watch. A swap on that scale would be among the largest of the war, and it is the kind of thing both sides have generally followed through on, even when ceasefires collapse."
+  },
+  {
+   "speaker": "B",
+   "text": "In Israel, a change of government. Gadi Eisenkot, the former army chief of staff, has taken office as prime minister after the Knesset confirmed his government by fifty-eight votes to fifty. That ends Benjamin Netanyahu's tenure."
+  },
+  {
+   "speaker": "A",
+   "text": "A narrow majority, and the arithmetic of a fifty-eight seat coalition in a one hundred and twenty seat house is fragile. But it is a genuine turning of the page, and the first big tests will be Gaza, where a winter storm this week killed at least five people and damaged around a hundred and twenty thousand shelters, and relations with Washington."
+  },
+  {
+   "speaker": "B",
+   "text": "And a rare piece of good news from the eastern Mediterranean. UN Secretary-General Antonio Guterres announced that the two sides in Cyprus have agreed to open new crossing points across the island's dividing line. Reunification talks collapsed in twenty seventeen, but the election of a pro-unification leader in the north has revived some hope."
+  },
+  {
+   "speaker": "A",
+   "text": "Modest steps, but crossings matter to ordinary people in a way summit communiqués don't."
+  },
+  {
+   "speaker": "B",
+   "text": "Markets, and the week that changed the rate story. On Wednesday the Federal Reserve raised its benchmark rate by a quarter point, to a range of four to four and a quarter per cent, in a unanimous vote, and signalled more hikes next year. November's consumer inflation then came in at three point seven per cent headline, two point nine core, in line with expectations but not low enough to change minds."
+  },
+  {
+   "speaker": "A",
+   "text": "On Wall Street, Thursday was the bad day. The S&P five hundred fell two point nine per cent, with tech hit by doubts over how the AI build-out will be financed. Friday brought a partial rebound: the S&P closed up about a quarter of a per cent at seven thousand and sixty-six, and the Nasdaq gained just over one per cent, helped by a four per cent bounce in chip stocks. The Dow slipped a third of a per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "For the week, though, the damage is clear. The S&P was down about three point two per cent, the Dow three and a half, and the Nasdaq two and a half. Given the weight of US large caps in the FTSE All-World and M-S-C-I A-C-W-I, a global tracker like V-W-R-A or I-S-A-C will have had a poor week, and Asia's Friday losses compound that."
+  },
+  {
+   "speaker": "A",
+   "text": "Two partial offsets. Brent crude fell about six per cent on Friday, to roughly eighty-four dollars seventy-seven a barrel, its lowest since August, which eases the inflation pressure that forced the Fed's hand. And the ten-year Treasury yield eased to about four point eight eight per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "That oil move is large enough to matter. It is the one thing that could soften the Fed's path in the new year. But a ten-year near four point nine per cent is still a demanding hurdle for equity valuations, and especially for REITs, where the yield spread over government bonds has narrowed uncomfortably. For Singapore Savings Bond buyers, by contrast, a higher-for-longer world is quietly helpful."
+  },
+  {
+   "speaker": "A",
+   "text": "The thing to watch on Monday is whether Asia follows Friday's American rebound, or whether the bank selling here has further to run."
+  },
+  {
+   "speaker": "B",
+   "text": "Finally, AI and technology, which is very much tied to that market story. The Wall Street Journal reported that OpenAI fell short of its fourth-quarter revenue targets in nearly every segment in November, with its business product said to be well below plan."
+  },
+  {
+   "speaker": "A",
+   "text": "And separately, market reports cited a pause by the data-centre developer Nscale on a West Virginia project built for Anthropic. Taken together, these feed exactly the anxiety that hit chip stocks this week: not whether AI works, but whether the revenue can keep pace with the hundreds of billions going into infrastructure."
+  },
+  {
+   "speaker": "B",
+   "text": "Worth adding a note of caution there. One missed quarter and one paused project don't make a bust. But markets priced for perfection don't need a bust to fall; they only need doubt."
+  },
+  {
+   "speaker": "A",
+   "text": "And a quieter but genuinely significant piece of standards news. The RISC-V instruction set architecture, the open alternative to proprietary chip designs from Arm and Intel, has had its core manuals ratified as international ISO and I-E-C standards."
+  },
+  {
+   "speaker": "B",
+   "text": "That matters for the long game. An open, internationally standardised chip architecture lowers the barriers for countries and companies that want to design processors without licensing from a single Western firm. China has been an enthusiastic adopter, so expect this to feature in the export control debate."
+  },
+  {
+   "speaker": "A",
+   "text": "That's The Morning Briefing for Sunday the thirteenth of December. Markets reopen tomorrow, so we'll pick up the bank and tech story from there."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening. Have a good Sunday."
+  }
+ ]
+}
