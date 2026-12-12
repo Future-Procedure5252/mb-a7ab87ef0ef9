@@ -1,0 +1,10 @@
+{
+ "title": "The Morning Briefing",
+ "slug": "morning-briefing",
+ "author": "Lawrence Productions",
+ "description": "A private daily news conversation: Singapore first, then the region and the world.",
+ "voices": {"A": "en-GB-SoniaNeural", "B": "en-GB-RyanNeural"},
+ "hosts": {"A": "Clara", "B": "James"},
+ "rate": "+0%",
+ "keep_episodes": 14
+}

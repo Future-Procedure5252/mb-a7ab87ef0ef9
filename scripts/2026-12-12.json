@@ -1,0 +1,8 @@
+{"title": "The Morning Briefing, pilot", "summary": "A short test episode introducing the hosts.",
+ "lines": [
+ {"speaker": "A", "text": "Good morning, and welcome to The Morning Briefing. I'm Clara."},
+ {"speaker": "B", "text": "And I'm James. This is a short pilot episode, so there's no news today, just a sound check."},
+ {"speaker": "A", "text": "From tomorrow, each episode starts with Singapore, then moves out to the region and the wider world, with a look at markets and technology along the way."},
+ {"speaker": "B", "text": "About fifteen minutes, ready before half past seven. If you can hear us clearly in the car, everything's working."},
+ {"speaker": "A", "text": "That's all for now. See you tomorrow morning."}
+ ]}
