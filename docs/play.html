@@ -7,6 +7,6 @@ h1{font-size:20px;margin:0 0 16px}audio{width:min(90vw,420px)}</style></head><bo
 const d=(location.hash.slice(1)||"").replace(/[^0-9-]/g,"");
 const a=document.getElementById("a");
 if(d){document.getElementById("t").textContent="The Morning Briefing, "+d;
-a.src="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-"+d+"/morning-briefing-"+d+".mp3";
+a.src="audio/"+d+".mp3";
 a.play().catch(()=>{});}
 </script></body></html>

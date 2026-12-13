@@ -2,10 +2,11 @@ name: build-episode
 on:
   push:
     branches: [main]
-    paths: ["scripts/**"]
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency: build
 jobs:
   build:
@@ -22,3 +23,22 @@ jobs:
           git config user.email "episode-bot@users.noreply.github.com"
           git add docs
           git diff --cached --quiet || (git commit -m "Publish episode" && git push)
+      - name: Assemble site with audio (served as audio/mpeg so iPhone Safari plays it)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p _site/audio && cp -r docs/. _site/
+          for d in $(python3 -c "import json;print(' '.join(e['date'] for e in json.load(open('docs/episodes.json'))))"); do
+            gh release download "ep-$d" -p '*.mp3' -O "_site/audio/$d.mp3" --clobber
+          done
+          ls -la _site/audio
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
