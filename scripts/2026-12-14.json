@@ -1,0 +1,142 @@
+{
+ "title": "The Morning Briefing, 14 Dec 2026",
+ "summary": "Changi data breach; cyber incidents triple; Temasek-UMG Strait Music; Serbia blast; Belgian government falls; Putin's territorial claims; Fed hike and markets; Google Gemini agent hosts Claude",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Monday, the fourteenth of December, in Singapore. A Monday edition with a weekend catch-up feel: overnight wires were quiet, so we are taking stock of the stories that will shape the week."
+  },
+  {
+   "speaker": "B",
+   "text": "Top three: the fallout from the Changi Airport data breach, a new Temasek music venture with Universal, and a bruising week for global equities after the Fed raised rates."
+  },
+  {
+   "speaker": "A",
+   "text": "Start at Changi. Reuters reported late last week that Changi Airport is investigating unauthorised access to personal data linked to flight bookings, including passport details of about one point seven million passengers."
+  },
+  {
+   "speaker": "B",
+   "text": "The airport says it detected the intrusion on the sixth of December, in one of its cloud computing environments that hosts support systems. It says no credit card or banking details were taken, and that critical airport systems and flights were not affected."
+  },
+  {
+   "speaker": "A",
+   "text": "Passport data is not as immediately monetisable as card numbers, but it is far harder to change. The practical risk for travellers is phishing and identity fraud that uses those details to look credible."
+  },
+  {
+   "speaker": "B",
+   "text": "And it lands in a busy period for breaches here. Reuters noted the earlier incident at brokerage UOB-Kay Hian, which may have exposed data on roughly eighty-five thousand people."
+  },
+  {
+   "speaker": "A",
+   "text": "That links to our second Singapore story. Speaking on Friday night at the Cybersecurity Awards, Minister Josephine Teo said the average monthly number of cyber incidents reported to the Cyber Security Agency since September is three times the average for January to August."
+  },
+  {
+   "speaker": "B",
+   "text": "Her framing was careful: most attacks are opportunistic rather than aimed at Singapore specifically, but attackers are using AI to find vulnerabilities faster. The agency's upgraded National Cybersecurity Command Centre is meant to give it better sight of the internet-facing systems of critical infrastructure."
+  },
+  {
+   "speaker": "A",
+   "text": "There was also a talent point I found more interesting than the headline. She urged employers not to let AI wipe out entry-level roles, because that is where the next generation of defenders learns the trade."
+  },
+  {
+   "speaker": "B",
+   "text": "A fair worry. If junior analysts never triage alerts because a model does it, you eventually run out of senior analysts. The agency will also pilot a professional accreditation framework from the second quarter of next year."
+  },
+  {
+   "speaker": "A",
+   "text": "Third, Temasek. Temasek and Universal Music Group announced on Friday a joint venture called Strait Music, with an initial equity commitment of eight hundred million US dollars, about one billion Singapore dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "It will buy music catalogues from Greater China and the Chinese diaspora and hold them as investments, with Universal managing and distributing the recordings and its publishing arm administering the rights. It still needs regulatory approval."
+  },
+  {
+   "speaker": "A",
+   "text": "Catalogues have become a yield asset: long-lived royalty streams, somewhat uncorrelated with the economic cycle. For Temasek it reads as a bet on streaming growth in Chinese-language music rather than a cultural flourish."
+  },
+  {
+   "speaker": "B",
+   "text": "Though catalogue prices have been bid up globally in recent years, so the return depends heavily on what they pay. Worth watching which catalogues they actually land."
+  },
+  {
+   "speaker": "A",
+   "text": "Over to Europe. In Serbia, national mourning has begun after explosions at a factory in Baric, outside Belgrade. Euronews reports the death toll has risen to thirteen, with around one thousand eight hundred people injured."
+  },
+  {
+   "speaker": "B",
+   "text": "That injury figure is extraordinary for an industrial accident, and points to blast damage across a wide populated area. Expect pressure on the government over safety oversight, in a country already used to large street protests."
+  },
+  {
+   "speaker": "A",
+   "text": "In Belgium, Euronews reports that King Philippe has accepted the resignation of Prime Minister Bart De Wever, after budget talks within his coalition broke down. The government has collapsed."
+  },
+  {
+   "speaker": "B",
+   "text": "Belgium has a long record of running on caretaker governments, so day-to-day administration continues. The harder issue is the budget deficit, which falls foul of European fiscal rules and now has no one with a mandate to fix it."
+  },
+  {
+   "speaker": "A",
+   "text": "And on the war, Al Jazeera reports that Vladimir Putin has claimed Russian forces took more than eight thousand one hundred square kilometres of Ukrainian territory this year, citing his chief of staff, Valery Gerasimov."
+  },
+  {
+   "speaker": "B",
+   "text": "The Institute for the Study of War disputes that sharply, putting net Russian gains at a small fraction of it. Ukraine, meanwhile, says its counteroffensive retook about eight hundred and seventy-five square kilometres this year. The gap between those claims is itself the story: both sides are shaping the narrative ahead of any talks."
+  },
+  {
+   "speaker": "A",
+   "text": "Euronews also reports the European Union has backed a Christmas and New Year ceasefire initiative. Whether Moscow engages is another matter."
+  },
+  {
+   "speaker": "B",
+   "text": "Markets now. On Wall Street, Friday brought a partial rebound: CNBC reported the Nasdaq rose about one per cent as chip stocks rallied, led by Broadcom, but all three main indices still posted a losing week. The S and P 500 fell a little over three per cent on the week."
+  },
+  {
+   "speaker": "A",
+   "text": "The backdrop is the Federal Reserve, which on the ninth of December raised rates by a quarter point to a range of four to four and a quarter per cent, and signalled further increases next year, despite public pressure from President Trump for cuts."
+  },
+  {
+   "speaker": "B",
+   "text": "For a global equity holder, the point is valuation. With US stocks carrying most of the weight in the world indices, higher policy rates put pressure on the richly priced tech names, and that showed up in a sell-off around AI spending earlier in the week."
+  },
+  {
+   "speaker": "A",
+   "text": "For Singapore investors, a hawkish Fed tends to keep local rates firmer than hoped. That helps savers in Singapore Savings Bonds and T-bills, and is a headwind for REITs, which had been counting on lower funding costs in twenty-twenty-seven."
+  },
+  {
+   "speaker": "B",
+   "text": "The banks, DBS, OCBC and UOB, are the mirror image: higher-for-longer rates support their net interest margins. We will see how the STI opens this morning after the soft week in New York."
+  },
+  {
+   "speaker": "A",
+   "text": "AI and technology. The major story from last week was Google rolling out its Gemini agent for Workspace globally, after a private preview."
+  },
+  {
+   "speaker": "B",
+   "text": "Notably, Google's own announcements say administrators can switch on Anthropic's Claude models within the agent, with OpenAI's models due to follow in preview. Google is also introducing what it calls minis, personal and team assistants, with team minis given their own Workspace account and email address but no default access to private data."
+  },
+  {
+   "speaker": "A",
+   "text": "A Google product hosting its rivals' models is a telling admission. Enterprise buyers want choice of model, and the platform owner seems to have decided the agent and the data access are worth more than model exclusivity."
+  },
+  {
+   "speaker": "B",
+   "text": "For a subscriber to all three, the practical upshot is convergence: the same frontier models increasingly reachable through whichever workplace tool you already use."
+  },
+  {
+   "speaker": "A",
+   "text": "For commentary, a short one today, since we could not reach the usual opinion pages this morning. The framing worth weighing comes from the Teo speech itself: that AI raises the speed of attack more than its sophistication."
+  },
+  {
+   "speaker": "B",
+   "text": "I would push back a little. Speed is what matters for defenders, because patch windows shrink from weeks to days. The Changi breach, detected within days, is arguably the system working, not failing. The real test is whether operators fix the exposure faster than attackers find the next one."
+  },
+  {
+   "speaker": "A",
+   "text": "That is the Morning Briefing for Monday the fourteenth of December. A lighter edition after a quiet night on the wires."
+  },
+  {
+   "speaker": "B",
+   "text": "We will be back tomorrow with a fuller run. Have a good week."
+  }
+ ]
+}
