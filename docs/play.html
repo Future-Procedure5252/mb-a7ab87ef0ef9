@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>The Morning Briefing</title>
+<style>body{margin:0;font:16px -apple-system,system-ui,sans-serif;background:#12203a;color:#fff;display:grid;place-items:center;min-height:100vh;text-align:center}
+h1{font-size:20px;margin:0 0 16px}audio{width:min(90vw,420px)}</style></head><body><div>
+<h1 id="t">The Morning Briefing</h1><audio id="a" controls autoplay preload="auto"></audio></div>
+<script>
+const d=(location.hash.slice(1)||"").replace(/[^0-9-]/g,"");
+const a=document.getElementById("a");
+if(d){document.getElementById("t").textContent="The Morning Briefing, "+d;
+a.src="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-"+d+"/morning-briefing-"+d+".mp3";
+a.play().catch(()=>{});}
+</script></body></html>
