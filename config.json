@@ -5,6 +5,6 @@
  "description": "A private daily news conversation: Singapore first, then the region and the world.",
  "voices": {"A": "en-GB-SoniaNeural", "B": "en-GB-RyanNeural"},
  "hosts": {"A": "Clara", "B": "James"},
- "rate": "+0%",
+ "rate": "+10%",
  "keep_episodes": 14
 }
