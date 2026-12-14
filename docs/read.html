@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>The Morning Briefing transcript</title>
+<style>body{margin:0 auto;max-width:720px;padding:20px 16px 60px;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#fff;color:#111}
+@media(prefers-color-scheme:dark){body{background:#12141a;color:#eee}}h1{font-size:24px;line-height:1.2}p{margin:0 0 14px}b{color:#5a3873}
+@media(prefers-color-scheme:dark){b{color:#c29be0}}a{color:inherit}</style></head><body>
+<h1 id="t">The Morning Briefing</h1><p id="s"></p><div id="x">Loading…</div>
+<script>
+const d=(location.hash.slice(1)||"").replace(/[^0-9-]/g,"");const H={A:"Clara",B:"James"};
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+fetch("scripts/"+d+".json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
+document.getElementById("t").textContent=j.title;document.title=j.title;
+document.getElementById("s").innerHTML='<a href="play.html?v=2#'+d+'">▶ Listen</a> · '+esc(j.summary||"");
+document.getElementById("x").innerHTML=j.lines.map(l=>"<p><b>"+(H[l.speaker]||l.speaker)+":</b> "+esc(l.text)+"</p>").join("");
+}).catch(()=>{document.getElementById("x").textContent="Transcript not found."});
+</script></body></html>

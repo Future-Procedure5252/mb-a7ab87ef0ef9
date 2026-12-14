@@ -27,7 +27,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p _site/audio && cp -r docs/. _site/
+          mkdir -p _site/audio _site/scripts && cp -r docs/. _site/ && cp scripts/*.json _site/scripts/
           for d in $(python3 -c "import json;print(' '.join(e['date'] for e in json.load(open('docs/episodes.json'))))"); do
             gh release download "ep-$d" -p '*.mp3' -O "_site/audio/$d.mp3" --clobber
           done
