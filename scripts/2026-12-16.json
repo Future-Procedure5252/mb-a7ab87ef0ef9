@@ -1,0 +1,254 @@
+{
+ "title": "The Morning Briefing, 16 Dec 2026",
+ "summary": "Parking.sg and Changi data breaches, Akira ransomware seizure, MAS forecasters flag AI bubble, SATS corruption charges, Dyson damages, record December heat, Trump rejects global AI rules at G20, Russia-Ukraine POW swap, AfD premier in Saxony-Anhalt, Filipino recruits in Russia, Wall Street slide and Oracle, Nvidia China pause, OpenAI Skydive, NYT-Google deal, commentary on StarHub-M1 and cyberattacks",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "It's Wednesday, the sixteenth of December, in Singapore. Top of the news: the government tech agency behind Parking dot S G apologises for a data breach affecting nearly thirty-nine thousand vehicle numbers."
+  },
+  {
+   "speaker": "B",
+   "text": "Economists polled by the Monetary Authority now put Singapore's growth this year at six per cent, and name an A I bubble as the biggest risk for next year."
+  },
+  {
+   "speaker": "A",
+   "text": "And at the G20 in Florida, President Trump tells fellow leaders America totally rejects any global regime to regulate artificial intelligence. Wall Street, meanwhile, had another rough day."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's start at home, with that breach. Open Government Products, the team that builds many of the government's digital services, apologised on Tuesday over Parking dot S G."
+  },
+  {
+   "speaker": "A",
+   "text": "What happened, as O G P tells it, is that on Saturday evening a hacker got into the admin portal, the back office used by agencies such as the U R A, H D B and J T C, not the app motorists use. In a thirteen-minute window, from seven forty-seven to eight p m, the intruder pulled forty-seven thousand eight hundred and twenty parking session records."
+  },
+  {
+   "speaker": "B",
+   "text": "Those cover thirty-eight thousand six hundred and seventy-nine vehicle numbers. The records show where and when a car was parked and how much was paid. O G P says two security lapses made it possible, and that earlier the same day its team had already spotted and blocked two hundred and fifty-four suspicious requests from a single I P address."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is the uncomfortable part. The warning shot came at lunchtime, and the breach still happened in the evening. O G P says it has stepped up its defences."
+  },
+  {
+   "speaker": "B",
+   "text": "It lands in a bad week for Singapore's data. Changi Airport Group gave an update on its own incident on Tuesday. It says the stolen personal data, which included passport information tied to flight bookings, relates to flights completed before the first of August. Later flights weren't affected, and no image files were taken."
+  },
+  {
+   "speaker": "A",
+   "text": "C A G says it is working with the Cyber Security Agency, the Personal Data Protection Commission and the aviation authority, and is telling passengers to be wary of phishing calls and messages that claim to come from airlines or government bodies."
+  },
+  {
+   "speaker": "B",
+   "text": "There was one piece of better news on the cyber front. The Singapore Police Force says it seized locally hosted infrastructure believed to support the Akira ransomware group, as part of an international operation on the ninth of December coordinated by Europol and Eurojust."
+  },
+  {
+   "speaker": "A",
+   "text": "That operation took down more than three hundred servers and domains across a dozen or so countries, with one arrest in Romania. No arrests here. The police say Singapore has seen at least thirty-seven Akira cases since twenty twenty-three, with losses of at least one point eight three million dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "Small sums compared with Akira's global tally, but a reminder that Singapore's data centres make it an attractive place for criminals to rent infrastructure, not just a target."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the economy. The Monetary Authority's quarterly survey of professional forecasters, released on Tuesday, has twenty economists putting growth this year at six per cent, up from five per cent in September. That brings them into line with the government."
+  },
+  {
+   "speaker": "B",
+   "text": "For twenty twenty-seven they expect three point eight per cent, comfortably inside the official range of two point five to four point five per cent. They also trimmed their inflation forecasts for both years."
+  },
+  {
+   "speaker": "A",
+   "text": "The striking number is on risk. Eighty-seven and a half per cent of respondents flagged a possible bursting of the A I bubble, and its spillover into financial markets, as a downside risk. That's up from about sixty-five per cent in September. Roughly seven in ten called it their single biggest worry."
+  },
+  {
+   "speaker": "B",
+   "text": "A conflict in the Middle East, escalating or simply dragging on, came second, cited by about eighty-one per cent. Put those together and you have an economy that has done very well out of the A I build-out, with economists increasingly nervous about how dependent it has become on that one theme."
+  },
+  {
+   "speaker": "A",
+   "text": "Hold that thought, because it comes back in markets. Next, a corruption case. A former vice-president at SATS, the airport food and cargo group, was charged on Tuesday with eighteen offences, mostly corruption."
+  },
+  {
+   "speaker": "B",
+   "text": "The Corrupt Practices Investigation Bureau says Ang Chin Loong, forty-seven, worked at Country Foods, a wholly owned SATS subsidiary. Between twenty twenty-two and twenty twenty-three he allegedly got Country Foods to sell at least eleven million dollars of frozen food to a Hong Kong company, E M S Global, while hiding that he had a claim on half its profits."
+  },
+  {
+   "speaker": "A",
+   "text": "That company is said to have resold the food for at least twenty-six million dollars. Mr Ang is also alleged to have taken at least two million dollars in bribes. Four other men from other companies were charged alongside him."
+  },
+  {
+   "speaker": "B",
+   "text": "And a large commercial judgment. Dyson has won about one hundred and fifty-nine million Singapore dollars in damages at the Singapore International Commercial Court against Singapore Chemi-Con, which supplied capacitors for the motors of some of its cordless vacuums."
+  },
+  {
+   "speaker": "A",
+   "text": "The court heard that in September twenty twenty-one the supplier's Japanese factory cut the cleaning of a chemical bath from daily to weekly. The liquid thickened, some capacitors were poorly impregnated, overheated and failed early, and Dyson saw what it called a steep and unprecedented rise in complaints from early twenty twenty-three."
+  },
+  {
+   "speaker": "B",
+   "text": "A neat illustration of how a small cost saving deep in a supply chain can turn into a nine-figure bill, and of why firms choose Singapore's commercial court for this kind of fight."
+  },
+  {
+   "speaker": "A",
+   "text": "One more from home, which you may have felt. The Meteorological Service says the first two weeks of December were the warmest on record, with a mean temperature of twenty-nine point one degrees. The previous record start to December, in twenty twenty-four, averaged twenty-eight point one."
+  },
+  {
+   "speaker": "B",
+   "text": "The long-term December average is twenty-six point eight. Daily highs went above thirty-five degrees on ten of the fourteen days, peaking at thirty-five point eight on the eleventh. The Met Service points to weaker monsoon winds and patchy showers. This week it expects highs of thirty-two to thirty-four."
+  },
+  {
+   "speaker": "A",
+   "text": "To Europe and America. The G20 summit at the President's Doral resort near Miami wrapped up on Tuesday, and the headline, as A F P reports, was A I."
+  },
+  {
+   "speaker": "B",
+   "text": "Mr Trump told his counterparts that the United States totally rejects any attempt to build what he called a globalist regime to restrict or over-regulate super intelligence. He suggested instead that the two biggest economies, America and China, should take the lead."
+  },
+  {
+   "speaker": "A",
+   "text": "That puts him squarely at odds with Britain, Brazil and France, who called for international cooperation and tougher safety rules. Prime Minister Andy Burnham says Britain, which takes over the G20 presidency next year, will make global A I rules an urgent priority."
+  },
+  {
+   "speaker": "B",
+   "text": "So next year's chair and this year's host are pulling in opposite directions on the defining technology of the moment. I'd expect the British presidency to try anyway, and Washington to simply not turn up to that part."
+  },
+  {
+   "speaker": "A",
+   "text": "The summit's mood was set the night before. Hosting leaders for dinner at Mar-a-Lago on Monday, Mr Trump said most were great people, but that there were a few he did not like and did not respect in the slightest."
+  },
+  {
+   "speaker": "B",
+   "text": "He also teased Chancellor Friedrich Merz over his sharp attack on Vladimir Putin in the summit session. Mr Putin himself stayed away and sent Foreign Minister Sergei Lavrov, who, according to Russian foreign ministry photos, mingled comfortably with senior American officials."
+  },
+  {
+   "speaker": "A",
+   "text": "On the war itself, there was a concrete step. Russia and Ukraine each released five hundred prisoners of war on Tuesday, the first stage of what both sides describe as the largest swap of the nearly five-year conflict. It was agreed during direct talks in November."
+  },
+  {
+   "speaker": "B",
+   "text": "President Zelenskyy said those freed included seriously ill and badly wounded men, some held since twenty twenty-two. The exchange continues today. Separately, Mr Trump says Mr Putin has agreed to extend a holiday ceasefire to cover the twenty-fourth to the twenty-sixth of December, though we have only his account of that so far."
+  },
+  {
+   "speaker": "A",
+   "text": "Staying in Germany, but turning inward. Ulrich Siegmund, the first premier from the far-right Alternative for Germany to run a German state, used his first speech to the Saxony-Anhalt parliament to announce a so-called remigration office to speed up deportations."
+  },
+  {
+   "speaker": "B",
+   "text": "His hundred-day plan, as reported by Reuters and A P, also includes work requirements for asylum seekers, a budget freeze, curriculum changes and a move to pull the state out of the treaty that governs public broadcasting."
+  },
+  {
+   "speaker": "A",
+   "text": "The A f D sees Saxony-Anhalt as a test run for national power, and it leads Mr Merz's conservatives in national polls. Whatever one thinks of the programme, how a state of two million people is actually governed by them will be watched very closely in Berlin and well beyond."
+  },
+  {
+   "speaker": "B",
+   "text": "To the region, and a story linking Southeast Asia to the war in Ukraine. The Philippine foreign minister, Theresa Lazaro, told A F P that an envoy would meet Russia's defence minister in Moscow to seek the return of Filipinos serving in the Russian army."
+  },
+  {
+   "speaker": "A",
+   "text": "Recruits say they were promised jobs in safe areas. One shared a message, said to be from a commander, warning that unless he was removed by the seventeenth of December, which is tomorrow, he would be sent to the front and could not leave. Ms Lazaro said time is of the essence."
+  },
+  {
+   "speaker": "B",
+   "text": "Hundreds of Southeast Asians are now confirmed to be serving in the Russian army. It's a tough test of Manila's leverage, and a sign of how far Russia's recruitment net has reached."
+  },
+  {
+   "speaker": "A",
+   "text": "Now markets, and it was a bruising session on Wall Street. According to A P, the S and P five hundred fell one point three per cent on Tuesday to six thousand eight hundred and ninety-three. The Dow lost seven hundred and eighty-six points, or one point six per cent, and the Nasdaq dropped nine tenths of a per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "The weekly picture is worse. The S and P is down two point four per cent so far this week, and the Dow and Nasdaq have both slipped into the red for the year. The S and P is clinging to a gain of under one per cent for twenty twenty-six."
+  },
+  {
+   "speaker": "A",
+   "text": "The drivers, per A P, were the same worries that keep recurring: A I profits, inflation and rates. Nvidia, Apple and Microsoft were among the heaviest weights. Treasury yields slipped a little after a report showed wholesale inflation cooled slightly in November, though it remains high."
+  },
+  {
+   "speaker": "B",
+   "text": "The exception was Oracle, up about eleven per cent, Reuters says, after strong cloud growth and a clearer funding plan. It reported forty-two billion dollars in new cloud contracts in the quarter and finished its gigawatt-scale data centre in Abilene, Texas, early."
+  },
+  {
+   "speaker": "A",
+   "text": "But look at the other side of the ledger. Free cash flow was negative twenty-four point four billion dollars, and the stock had fallen about forty-nine per cent this year before Tuesday. One rally doesn't settle the argument."
+  },
+  {
+   "speaker": "B",
+   "text": "And the regulators are saying so out loud. Bank of Canada Governor Tiff Macklem warned on Tuesday that the way A I is being financed, with circular deals between tech firms, chipmakers and A I labs, and growing reliance on debt and contracts for data centres not yet built, could amplify a market correction. He called it leverage on leverage."
+  },
+  {
+   "speaker": "A",
+   "text": "For a VWRA holder, this matters. The U S is roughly two thirds of the global index, and the big tech names dominate that. When the A I trade wobbles, the global portfolio wobbles with it. Our forecasters' survey and the Bank of Canada are saying the same thing from different ends of the world."
+  },
+  {
+   "speaker": "B",
+   "text": "And locally, the three banks tend to trade with global risk appetite in sessions like this, so it's worth watching how the S T I and D B S, O C B C and U O B open this morning after Wall Street's slide. We couldn't confirm Tuesday's closing figures for the S T I from a primary source, so we'll leave the numbers there."
+  },
+  {
+   "speaker": "A",
+   "text": "In A I and technology, beyond the G20. Reuters reports that Nvidia has told Chinese customers it is pausing shipments of four A I chips it is still legally allowed to sell there, including the L twenty and versions of its R T X Pro cards."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a sharp reversal for a company that has fought hard to keep selling to China. It comes as Nvidia faces bipartisan scrutiny in Washington over alleged diversion of its most powerful chips. Nvidia didn't comment, and it's not clear how long the pause will last."
+  },
+  {
+   "speaker": "A",
+   "text": "From OpenAI, a product launch. The company has introduced Skydive, which lets ChatGPT operate a Mac in real time by voice or text, clicking and typing on your behalf. It's starting with eligible Pro and Business Premium subscribers on mac O S."
+  },
+  {
+   "speaker": "B",
+   "text": "Every major lab now has some version of an agent that drives your computer. The question is less whether it works in a demo and more whether people will trust it with their real accounts, which, given the week's cyber news, is not a small question."
+  },
+  {
+   "speaker": "A",
+   "text": "And Google. The New York Times said on Tuesday it has signed an expanded licensing deal allowing Google to use its journalism in A I products. Google says it has partnered with more than four hundred publishers in its news A I pilot."
+  },
+  {
+   "speaker": "B",
+   "text": "The pattern is clear: publishers are suing the firms that won't pay and signing with those that will. The Times is also closing off its programming interfaces to stop unauthorised scraping."
+  },
+  {
+   "speaker": "A",
+   "text": "Commentary now, and two pieces. The first is from Nicholas Fang, managing director of a strategic consultancy, writing for C N A Commentary on the proposed StarHub and M1 merger."
+  },
+  {
+   "speaker": "B",
+   "text": "His point is that the debate has fixated on whether mobile plans will get dearer. A merger would take Singapore back to three main operators, as a decade ago, when plans typically cost over twenty dollars a month for two to five gigabytes of data."
+  },
+  {
+   "speaker": "A",
+   "text": "He argues that the regulator, I M D A, which is consulting the public until the eleventh of January, should weigh more than price: network quality and reliability, five G coverage, and the telcos' ability to fight scams and security threats."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a fair argument, and it chimes with today's news. But I'd push back a little. Scale and resilience are the case every merging firm makes. The regulator will need hard commitments, not just the promise that a bigger firm will invest more."
+  },
+  {
+   "speaker": "A",
+   "text": "The second is by Catherine Thorbecke for Bloomberg Opinion, carried by C N A. Her headline: a cyberattack every six minutes, and that's just the beginning."
+  },
+  {
+   "speaker": "B",
+   "text": "She notes that Australia's cybersecurity agency already logged one cybercrime report every six minutes back in twenty twenty-three. What's new is A I lowering the bar for attackers. Woolworths, Australia's largest grocer, has reported around one hundred and eighty million Australian dollars in lost sales after its online services were disrupted."
+  },
+  {
+   "speaker": "A",
+   "text": "She also cites Microsoft's security response centre, which saw vulnerability reports surge by more than sixteen hundred per cent year on year in November. Her conclusion is that leaders can't say they weren't warned."
+  },
+  {
+   "speaker": "B",
+   "text": "Hard to disagree on a morning when we've covered Parking dot S G, Changi and Akira. The one quibble is that a surge in reported vulnerabilities partly reflects A I finding bugs faster on the defensive side too. It's an arms race, not a one-way flood."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the briefing for Wednesday. Expect the second half of the prisoner swap today, and watch how Asian markets take Wall Street's slide."
+  },
+  {
+   "speaker": "B",
+   "text": "Stay cool out there. We'll be back tomorrow."
+  }
+ ]
+}
