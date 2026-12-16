@@ -1,0 +1,262 @@
+{
+ "title": "The Morning Briefing, 17 Dec 2026",
+ "summary": "PM Wong on AI at the G20; private home sales; Meta scam crackdown; Chan Brothers breach; mammogram study; Carroll case at Supreme Court; BBC levy; EU-India deal; Ukraine; Xi-Trump chips; markets and the dollar; states sue AI labs; Jeffries on AI tests; Sullivan on AI security",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Good morning. It's Thursday, the seventeenth of December, here in Singapore."
+  },
+  {
+   "speaker": "B",
+   "text": "Today: Prime Minister Wong tells the G20 that the bigger AI risk may be moving too slowly. A Supreme Court case revives the E. Jean Carroll saga in Washington. And four US states take the major AI labs to court over safety."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus a bounce on Wall Street, a surging dollar, and Jake Sullivan on the AI security gap. Let's start at home."
+  },
+  {
+   "speaker": "B",
+   "text": "Prime Minister Lawrence Wong used his slot at the G20 summit in Florida to make an argument you don't often hear from a head of government. CNA reports he told leaders that alongside managing AI's risks, countries should worry just as much that they are not moving fast enough to use it."
+  },
+  {
+   "speaker": "A",
+   "text": "And he was candid about Singapore. Surveys suggest fewer than half of local enterprises use AI at all, and those that do mostly use it superficially. His phrase was roughly that a chatbot is just a supercharged Google search."
+  },
+  {
+   "speaker": "B",
+   "text": "His point was that the prize is not cost-cutting or headcount reduction, but raising revenue and building new businesses. He cited scam detection in finance and precision medicine in healthcare, done sector by sector."
+  },
+  {
+   "speaker": "A",
+   "text": "It's a useful corrective to the global conversation, which has drifted heavily towards safety. For a small open economy, the bigger danger is probably being a slow adopter while productivity gains accrue elsewhere."
+  },
+  {
+   "speaker": "B",
+   "text": "Though he also flagged the job disruption question, and suggested G20 members share their mistakes as well as their successes. That's an unusually modest framing for a summit speech."
+  },
+  {
+   "speaker": "A",
+   "text": "Mister Wong has since flown on to Ottawa. The Prime Minister's Office says this is his first visit to Canada, running from the sixteenth to the seventeenth, and he was due to meet Prime Minister Mark Carney. A framework on future bilateral ties is expected."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, property. Urban Redevelopment Authority flash estimates show developers sold three hundred and eighty-eight new private homes in November, excluding executive condominiums. That's up nineteen point four per cent year on year, in a month with no new launches at all."
+  },
+  {
+   "speaker": "A",
+   "text": "More than ninety per cent of those sales were outside the Core Central Region. The best seller was Thomson Reserve, which launched at the end of October, with a hundred and twenty-six units at a median of around two thousand eight hundred and fifty dollars per square foot."
+  },
+  {
+   "speaker": "B",
+   "text": "CNA notes 2026 will be the first year since 2022 that more new homes are sold than launched. Launches in the first eleven months were down nearly forty per cent on last year, so developers have been clearing stock."
+  },
+  {
+   "speaker": "A",
+   "text": "And the pipeline turns next year. Analysts expect up to thirteen thousand new private homes in 2027, roughly double this year, helped by a larger wave of HDB flats reaching their minimum occupation period, which frees owners to upgrade."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is the classic setup for prices to plateau once supply catches up. Worth watching if you hold residential-adjacent REITs or developers."
+  },
+  {
+   "speaker": "A",
+   "text": "On scams. Meta says it removed more than two hundred and forty-five thousand Facebook and Instagram accounts tied to scam centres, mainly operating out of Myanmar, after a joint operation in Bangkok earlier this month."
+  },
+  {
+   "speaker": "B",
+   "text": "The Singapore Police Force contributed intelligence that helped Meta disrupt more than twenty-one thousand seven hundred of those accounts, involved in investment and malware scams. Singapore was on Meta's list of countries targeted, along with the US, Thailand, South Korea, Taiwan, Japan and others."
+  },
+  {
+   "speaker": "A",
+   "text": "The scale is striking, but so is the asymmetry. Accounts are cheap to create. Removing a quarter of a million is meaningful only if the infrastructure behind them is hit too, which is what this operation claims to target."
+  },
+  {
+   "speaker": "B",
+   "text": "Staying with cyber: travel agency Chan Brothers says the personal data of about eighty thousand customers of Chan Brothers Travel and Chan's World Holidays was extracted from a server run by a third-party provider."
+  },
+  {
+   "speaker": "A",
+   "text": "Passport details, email addresses and phone numbers may have been exposed. The incident was discovered on the tenth of December, and the Personal Data Protection Commission says it is investigating."
+  },
+  {
+   "speaker": "B",
+   "text": "Customers only started hearing about it this week. The company told CNA it needed time to establish what was exposed and who was affected. Expect phishing that mentions Chan Brothers by name, so verify anything through official channels."
+  },
+  {
+   "speaker": "A",
+   "text": "And a health story. A study led by A-STAR's Genome Institute of Singapore suggests nearly nine in ten healthy women in their forties could safely defer mammograms, or move from annual to two-yearly screening, if their individual risk were assessed."
+  },
+  {
+   "speaker": "B",
+   "text": "That assessment combines genetic data, clinical risk factors and imaging. It drew on nearly nine thousand eight hundred women in Singapore and Malaysia, and the institute calls it one of the largest prospective studies of risk-based screening in Asian women."
+  },
+  {
+   "speaker": "A",
+   "text": "The context matters: Singapore currently recommends annual mammograms for women aged forty to forty-nine, and denser breast tissue in younger women produces more false alarms. Most existing risk models were built on European populations."
+  },
+  {
+   "speaker": "B",
+   "text": "Precision screening is a policy theme that will come back. It saves resources, but it also asks the public to trust a risk score over a fixed schedule, which is a harder sell than the science."
+  },
+  {
+   "speaker": "A",
+   "text": "To Europe and the United States. In Washington, the Supreme Court agreed on Wednesday to hear the Trump administration's bid to shield the president from an eighty-three point three million dollar defamation verdict won by writer E. Jean Carroll."
+  },
+  {
+   "speaker": "B",
+   "text": "The legal question is narrow but significant. The Justice Department argues that Mister Trump was acting within his federal employment when he denied her allegation in 2019, so the US government should be substituted as defendant. Lower courts rejected that."
+  },
+  {
+   "speaker": "A",
+   "text": "If the court agrees, the government, not Mister Trump personally, would stand in his place in the case. The justices declined, for now, to take up a separate presidential immunity argument from his personal lawyers."
+  },
+  {
+   "speaker": "B",
+   "text": "And earlier the court had already refused to overturn a separate five million dollar verdict in Carroll's favour. So this is a second front, not a reopening of the first."
+  },
+  {
+   "speaker": "A",
+   "text": "In Britain, the government has unveiled plans to replace the BBC licence fee with a charge on every household. At the moment, anyone watching live television pays a hundred and eighty pounds a year."
+  },
+  {
+   "speaker": "B",
+   "text": "Prime Minister Burnham, who replaced Keir Starmer in July, argues the BBC is needed more than ever because of Russian propaganda. Conservative leader Kemi Badenoch says he has no mandate to raise taxes without an election, and Reform's Nigel Farage called it extortion."
+  },
+  {
+   "speaker": "A",
+   "text": "The numbers explain the urgency. Licence fee income has fallen about a quarter in real terms since 2017, and the BBC is already cutting up to two thousand jobs. A universal levy solves the funding problem but makes the BBC look more like a tax-funded state broadcaster, which is exactly the attack line."
+  },
+  {
+   "speaker": "B",
+   "text": "On trade, India and the European Union signed their free trade agreement in Brussels on Wednesday, closing nearly two decades of talks. Narendra Modi called it the start of a golden chapter."
+  },
+  {
+   "speaker": "A",
+   "text": "The timing is pointed. It came a day after India and the US signed an interim deal at the G20, and a month after Washington announced broad new tariffs on the EU, India, China and others. Ursula von der Leyen's message was that partners need to stand together."
+  },
+  {
+   "speaker": "B",
+   "text": "For Singapore, a deeper EU-India corridor is a mixed blessing. It diverts some trade, but it also confirms that the rules-based, plurilateral model Singapore champions still has takers."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in Brussels, Ireland, which holds the EU presidency, proposed dropping Japan and South Korea from the list of countries eligible under planned Made in Europe rules for public support of electric vehicles. A vote among member states is due today."
+  },
+  {
+   "speaker": "B",
+   "text": "To the wider world, and Ukraine. Russian missile strikes on Kyiv on Tuesday evening killed at least seven people and injured twenty, Reuters reports, with further deaths in Dnipro, Zaporizhzhia and Kirovohrad. A prisoner exchange went ahead regardless."
+  },
+  {
+   "speaker": "A",
+   "text": "Volodymyr Zelenskyy says he would be willing to step down if Russia ended the war. He told reporters he declined a suggestion from President Trump to travel to Moscow, but would meet Vladimir Putin in a neutral country or by video."
+  },
+  {
+   "speaker": "B",
+   "text": "He is also signalling flexibility on a freeze along the current front line, while refusing to surrender the rest of Donbas. And he said the US has not supplied Patriot interceptors since September, which matters as Russian missile attacks have intensified."
+  },
+  {
+   "speaker": "A",
+   "text": "CNA's G20 takeaways piece makes the broader point: Russia was criticised in the room, notably by Friedrich Merz, but Moscow got the platform it wanted. Putin addressed the summit by video, and Sergei Lavrov was photographed chatting cordially with senior US officials."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile, Xinhua says Xi Jinping and Mister Trump agreed in Florida to cooperate in the semiconductor sector, and that Mister Trump expressed willingness to export more chips to China. Notably absent from Beijing's readout was any extension of the trade truce that expires on the tenth of January."
+  },
+  {
+   "speaker": "A",
+   "text": "On Taiwan, the Chinese readout says Mister Trump told Xi that US policy had not changed. Analysts told CNA they still expect the truce to be extended eventually, but rare earths and chips remain structural sticking points."
+  },
+  {
+   "speaker": "B",
+   "text": "And one from Manila. The Philippines sent an envoy to Moscow this week to discuss repatriating Filipinos recruited into the Russian army, AFP reports, with a rumoured deadline of today for their transfer to the front."
+  },
+  {
+   "speaker": "A",
+   "text": "Foreign Secretary Theresa Lazaro conceded some went willingly, but many say recruiters promised them construction jobs in safe areas. Hundreds of Southeast Asians are confirmed to be serving in Russia's army."
+  },
+  {
+   "speaker": "B",
+   "text": "Economics and markets. Wall Street snapped its slide on Wednesday. The Associated Press reports the S&P 500 rose one point two per cent to six thousand nine hundred and seventy-four, the Nasdaq gained one point five per cent, and the Dow rose zero point four per cent."
+  },
+  {
+   "speaker": "A",
+   "text": "Chipmakers led as investors bought back cheapened tech and AI names. But the bigger story is the dollar. Reuters' Trading Day column describes a turbo-charged rally on bets that the gap between US and other interest rates will widen."
+  },
+  {
+   "speaker": "B",
+   "text": "That's because the Federal Reserve is in tightening mode. Reuters also reports emerging market debt funds lost twenty-four point two billion dollars over five weeks before a modest one point four billion dollar inflow last week, with UBS warning of a difficult three months."
+  },
+  {
+   "speaker": "A",
+   "text": "For a VWRA holder, the read-across is straightforward. A strong dollar flatters US-dollar returns for a Singapore-based investor in the short run, but a hawkish Fed and a strong dollar are typically headwinds for emerging markets and for rate-sensitive assets such as S-REITs."
+  },
+  {
+   "speaker": "B",
+   "text": "The columnist's contrarian point is worth noting: if US equities keep sliding and financial stability risks rise, the Fed could be forced to reverse and cut next year. Not the consensus, but markets would move quickly if it became so."
+  },
+  {
+   "speaker": "A",
+   "text": "We don't have a confirmed close for the S-T-I or the local banks this morning. One local banking footnote: DBS says its new tokenised physical gold, each token backed by one gram in a Singapore vault, saw more than ten million dollars traded in its first three days."
+  },
+  {
+   "speaker": "B",
+   "text": "The World Gold Council's view, quoted by CNA, is sensible: blockchain changes the ownership record, not the asset. The questions are custody, regulation and your rights to the underlying metal."
+  },
+  {
+   "speaker": "A",
+   "text": "AI and technology. Four US states have sued Anthropic, OpenAI, Meta, SpaceX and Alphabet over AI safety concerns, CNBC and The Washington Post report. Details of the claims were still emerging as we went to air."
+  },
+  {
+   "speaker": "B",
+   "text": "It lands alongside a political shift in Washington. Reuters reports incoming House Speaker Hakeem Jeffries has backed mandatory independent safety testing for advanced models and a ban on AI-powered surveillance pricing, as Democrats prepare legislation for when they take control of Congress in January."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a sharp break from the current approach. President Trump has rejected new AI rules, preferring the voluntary agreement he reached in September with Anthropic, Google, OpenAI and others to use outside auditors. Any law would still need his signature."
+  },
+  {
+   "speaker": "B",
+   "text": "On Anthropic specifically, Reuters reports, citing a source, that the company is in talks to raise about seventeen billion dollars to buy Nvidia chips through Nvidia's five hundred billion dollar financing platform, with lenders including Blackstone, Apollo and Goldman Sachs. A deal is likely in the new year."
+  },
+  {
+   "speaker": "A",
+   "text": "It's another sign of how compute is now financed like infrastructure, with the chip supplier partly backstopping its own customers. That circularity is one reason markets have been jittery about AI valuations."
+  },
+  {
+   "speaker": "B",
+   "text": "And a security footnote that ties into our commentary. Reuters reports hackers broke into an emergency alert system at the US Justice Department, part of an AI-powered hacking wave exploiting vulnerable Microsoft systems at several agencies. The department says it was a legacy system being decommissioned."
+  },
+  {
+   "speaker": "A",
+   "text": "Which brings us to commentary. In CNA, Jake Sullivan, a professor at the Harvard Kennedy School, argues the biggest AI safety risk is one we are ignoring: the labs themselves are not secure."
+  },
+  {
+   "speaker": "B",
+   "text": "His argument runs like this. The usual case against slowing down is that China would catch up. But America's lead could be wiped out overnight if a rival state simply steals the models. Using a RAND framework of five security tiers, he notes no leading lab claims it can withstand state-backed hackers."
+  },
+  {
+   "speaker": "A",
+   "text": "So he proposes tying progress to security. Labs would have to hit verified security milestones, starting with defence against state actors, before unlocking the next tier of capability. Security becomes the pacing mechanism."
+  },
+  {
+   "speaker": "B",
+   "text": "It's clever politics, because it reframes safety as a competitiveness measure rather than a brake. My reservation is enforcement. Verifying that a lab can withstand a top-tier state campaign is very hard, and the labs have every incentive to declare success."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair, though the alternative is no milestone at all. And the Justice Department breach is a small reminder that even governments struggle with this. I'd also note he's careful to argue this is consistent with what the industry says it wants."
+  },
+  {
+   "speaker": "B",
+   "text": "Briefly, a second CNA commentary argues that with the ASEAN summit behind him, Philippine President Ferdinand Marcos Junior now needs to show economic gains at home, particularly in turning investment pledges into actual foreign direct investment."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the briefing for Thursday the seventeenth of December."
+  },
+  {
+   "speaker": "B",
+   "text": "Have a good day, and we'll be back tomorrow morning."
+  }
+ ]
+}
