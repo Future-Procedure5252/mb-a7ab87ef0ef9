@@ -4,8 +4,8 @@
  "author": "Lawrence Productions",
  "description": "A private daily news conversation: Singapore first, then the region and the world. Two editions: Claude (by 07:30) and Muse (by 08:00).",
  "voices": {
-  "A": "en-GB-SoniaNeural",
-  "B": "en-GB-RyanNeural"
+  "A": "en-AU-NatashaNeural",
+  "B": "en-AU-WilliamNeural"
  },
  "hosts": {
   "A": "Clara",
@@ -17,8 +17,8 @@
   "claude": {
    "label": "Morning Briefing - Claude",
    "voices": {
-    "A": "en-GB-SoniaNeural",
-    "B": "en-GB-RyanNeural"
+    "A": "en-AU-NatashaNeural",
+    "B": "en-AU-WilliamNeural"
    }
   },
   "muse": {
