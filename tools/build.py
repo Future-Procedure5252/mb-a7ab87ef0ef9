@@ -1,6 +1,10 @@
 """Voice new episode scripts, upload MP3s as releases, rebuild docs/feed.xml.
 
-Script format (scripts/YYYY-MM-DD.json):
+Two shows share one feed (17 Dec 2026):
+  scripts/YYYY-MM-DD.json       -> track "claude" ("Morning Briefing - Claude")
+  scripts/YYYY-MM-DD-muse.json  -> track "muse"   ("Morning Briefing - Muse")
+Each track sets its own episode label and voices in config.json "tracks".
+Script format:
 {"title": "...", "summary": "...", "lines": [{"speaker": "A"|"B", "text": "..."}]}
 """
 import asyncio, json, os, subprocess, sys, tempfile, datetime as dt
@@ -22,14 +26,29 @@ def sh(*a):
     return subprocess.run(a, check=True, capture_output=True, text=True).stdout
 
 
-async def synth(lines, out):
+def track_of(stem):
+    return "muse" if stem.endswith("-muse") else "claude"
+
+
+def label_title(stem, title):
+    t = CFG.get("tracks", {}).get(track_of(stem), {})
+    label = t.get("label")
+    if not label:
+        return title
+    for old in ("The Morning Briefing", "Morning Briefing"):
+        if title.startswith(old):
+            return label + title[len(old):]
+    return f"{label}: {title}"
+
+
+async def synth(lines, out, voices):
     tmp = Path(tempfile.mkdtemp())
     gap = tmp / "gap.mp3"
     sh("ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.35",
        "-b:a", "48k", str(gap))
     parts = []
     for i, ln in enumerate(lines):
-        voice = CFG["voices"][ln["speaker"]]
+        voice = voices[ln["speaker"]]
         p = tmp / f"{i:04d}.mp3"
         for attempt in range(4):
             try:
@@ -61,7 +80,9 @@ def main():
         s = json.loads(f.read_text())
         mp3 = Path(tempfile.gettempdir()) / f"{CFG['slug']}-{date}.mp3"
         print("voicing", date, flush=True)
-        asyncio.run(synth(s["lines"], mp3))
+        tr = CFG.get("tracks", {}).get(track_of(date), {})
+        asyncio.run(synth(s["lines"], mp3, tr.get("voices", CFG["voices"])))
+        s["title"] = label_title(date, s["title"])
         tag = f"ep-{date}"
         subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag"])  # replace any stale release
         sh("gh", "release", "create", tag, str(mp3), "--title", s["title"], "--notes", s.get("summary", ""))
