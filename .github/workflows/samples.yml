@@ -8,7 +8,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
-      - run: pip install -q edge-tts kokoro soundfile
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q edge-tts soundfile numpy
+      - run: pip install -q kokoro || echo KOKORO_INSTALL_FAILED
       - run: python tools/samples.py
       - uses: actions/upload-artifact@v4
         with:
