@@ -1,0 +1,16 @@
+name: voice-samples
+on:
+  push:
+    branches: [claude/voice-samples]
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: pip install -q edge-tts kokoro soundfile
+      - run: python tools/samples.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: samples
+          path: samples/*.mp3
