@@ -2,9 +2,31 @@
  "title": "The Morning Briefing",
  "slug": "morning-briefing",
  "author": "Lawrence Productions",
- "description": "A private daily news conversation: Singapore first, then the region and the world.",
- "voices": {"A": "en-GB-SoniaNeural", "B": "en-GB-RyanNeural"},
- "hosts": {"A": "Clara", "B": "James"},
+ "description": "A private daily news conversation: Singapore first, then the region and the world. Two editions: Claude (by 07:30) and Muse (by 08:00).",
+ "voices": {
+  "A": "en-AU-NatashaNeural",
+  "B": "en-AU-WilliamNeural"
+ },
+ "hosts": {
+  "A": "Clara",
+  "B": "James"
+ },
  "rate": "+10%",
- "keep_episodes": 14
+ "keep_episodes": 28,
+ "tracks": {
+  "claude": {
+   "label": "Morning Briefing - Claude",
+   "voices": {
+    "A": "en-AU-NatashaNeural",
+    "B": "en-AU-WilliamNeural"
+   }
+  },
+  "muse": {
+   "label": "Morning Briefing - Muse",
+   "voices": {
+    "A": "en-GB-LibbyNeural",
+    "B": "en-GB-ThomasNeural"
+   }
+  }
+ }
 }
