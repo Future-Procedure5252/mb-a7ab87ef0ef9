@@ -1,0 +1,302 @@
+{
+ "title": "The Morning Briefing, 20 Dec 2026",
+ "summary": "Singapore's first F-35 unveiled; CDA AI disease forecasting; Seedly data breach; two-room flexi flat demand; Romania blames Russia for ship attacks; US links GRU to Serbia blast; Netanyahu rallies against Eisenkot; Bangladesh clashes; Wall Street's three-day rally; Anthropic curbs AI research help; OpenAI on Codex oversight; Danny Quah on US tariffs",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "It's Sunday, the twentieth of December, in Singapore. Top of the briefing: Singapore rolls out the first of its F-35 fighter jets in Texas."
+  },
+  {
+   "speaker": "B",
+   "text": "Romania says Russian drones from Crimea hit three cargo ships in its waters, and US intelligence reportedly blames Russia's GRU for last weekend's deadly factory blast in Serbia."
+  },
+  {
+   "speaker": "A",
+   "text": "And Anthropic says it will block its next Claude model from helping with frontier AI pretraining research. Plus Wall Street's best three days since April last year."
+  },
+  {
+   "speaker": "B",
+   "text": "Singapore first. The Republic of Singapore Air Force has unveiled the first of the twenty F-35s it is buying, at Lockheed Martin's plant in Fort Worth, Texas. The ceremony took place on Saturday, Singapore time."
+  },
+  {
+   "speaker": "A",
+   "text": "CNA and The Straits Times both report it. This aircraft is an F-35B, the short take-off and vertical landing variant. Singapore is buying twelve of those and eight of the conventional F-35A."
+  },
+  {
+   "speaker": "B",
+   "text": "The Chief of Air Force, Major-General Kelvin Fan, officiated. MINDEF describes it as a key milestone in building the future fighter fleet, which will be the two F-35 variants alongside the existing F-15SGs."
+  },
+  {
+   "speaker": "A",
+   "text": "Training starts in 2027 at Ebbing Air National Guard Base in Arkansas, where the first batch of RSAF pilots will be taught by US Air Force instructors. That's also where Singapore's jets will be based for now."
+  },
+  {
+   "speaker": "B",
+   "text": "The strategic logic is worth spelling out. The B variant doesn't need a long runway. For a small island with limited airbase real estate, that's insurance against runways being put out of action in a conflict."
+  },
+  {
+   "speaker": "A",
+   "text": "And the timing is interesting. This comes in a week of real friction with Washington, over proposed tariffs and over US chip export curbs touching Singapore. The defence relationship, at least, keeps moving on its own track."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is rather the point of it. Defence procurement runs on decades, trade spats on news cycles."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, health and AI with a local angle. The Communicable Diseases Agency says it now forecasts COVID-19 and influenza activity up to four weeks ahead, including when waves are likely to peak or subside."
+  },
+  {
+   "speaker": "B",
+   "text": "CNA and The Straits Times report the agency's Disease Forecasting Hub produces weekly forecasts by combining several AI-enabled and statistical models, rather than relying on any single one."
+  },
+  {
+   "speaker": "A",
+   "text": "The agency's Dr Zubaidah Said told CNA that forecasting used to be done only as and when needed, usually with one model. The AI models came in after the agency was set up in April last year."
+  },
+  {
+   "speaker": "B",
+   "text": "The Straits Times adds that the national surveillance programme for acute respiratory infections collects more than three hundred swabs a week, which feed these models."
+  },
+  {
+   "speaker": "A",
+   "text": "And the agency is exploring extending the forecasts to other infectious diseases. Ensemble forecasting is exactly how weather services work, so it's a sensible borrowing."
+  },
+  {
+   "speaker": "B",
+   "text": "The practical value is hospital planning. If you know a flu wave peaks in three weeks, you can staff wards and manage elective surgery before the crunch, not during it."
+  },
+  {
+   "speaker": "A",
+   "text": "A less welcome story. The personal finance platform Seedly has suffered a data breach. CNA reports that unauthorised access was discovered on December fifteenth and contained the same day."
+  },
+  {
+   "speaker": "B",
+   "text": "Names, email addresses and phone numbers were accessed. For some users of Seedly's old expense-tracking feature, which linked to bank and insurance accounts, financial details and transaction records were also exposed. That feature was discontinued at the end of last year."
+  },
+  {
+   "speaker": "A",
+   "text": "Seedly has notified the Personal Data Protection Commission and is working with banks and insurers. It's one of a cluster: MoneyMax and the wine retailer Beyond The Vines also reported incidents this week, and Instarem is shutting its consumer business after its own cybersecurity incident."
+  },
+  {
+   "speaker": "B",
+   "text": "The uncomfortable lesson is data retention. A feature switched off a year ago still had sensitive data sitting around to be stolen. If you no longer need it, delete it."
+  },
+  {
+   "speaker": "A",
+   "text": "Over the border, CNA reports Malaysian banks have imposed a temporary limit of about two thousand four hundred US dollars on some instant digital payment services, citing rising cyberthreats. So this is a regional pattern, not just a local one."
+  },
+  {
+   "speaker": "B",
+   "text": "Housing. The Straits Times looks at two-room flexi flats. Next year will see a record seven thousand four hundred launched, nearly four in ten of the twenty thousand BTO flats planned for 2027."
+  },
+  {
+   "speaker": "A",
+   "text": "But analysts quoted by The Straits Times don't expect application rates to ease quickly. The income ceiling for singles was raised from seven to eight thousand dollars, widening the pool, and the median application rate for singles rose from seven point eight in June to eight point eight in November."
+  },
+  {
+   "speaker": "B",
+   "text": "So nearly nine singles chasing each flat. And resale two-room prices have risen around sixty per cent since mid-2020, to more than three hundred and sixty-five thousand dollars on average, which makes a BTO the obvious choice."
+  },
+  {
+   "speaker": "A",
+   "text": "One analyst suggested it may take a few more years of sustained high supply to meet demand. Prime and Plus locations, like Bayshore, will likely see the heaviest competition."
+  },
+  {
+   "speaker": "B",
+   "text": "Now Europe and the US. Romania's president, Nicusor Dan, says there is no doubt that the drones which struck three cargo ships off the Romanian coast on Friday were launched from Russian-occupied Crimea."
+  },
+  {
+   "speaker": "A",
+   "text": "The BBC reports the attacks came in three waves in the western Black Sea, near the Ukrainian border. The Turkish captain of the worst-hit ship is reportedly still missing; a crew member saw him jump overboard to escape a fire."
+  },
+  {
+   "speaker": "B",
+   "text": "Eighteen commercial ships have been hit in the region recently. Russia denies targeting merchant shipping in the corridor Ukraine uses to export grain and sunflower oil from its own ports and Romania's Danube ports."
+  },
+  {
+   "speaker": "A",
+   "text": "And this is a NATO member's waters. The BBC notes an International Maritime Organization report from September saying the Black Sea has become the deadliest shipping route in the world, ahead of the Strait of Hormuz."
+  },
+  {
+   "speaker": "B",
+   "text": "Which raises the obvious question of what NATO does about attacks just inside the line rather than across it. Grey-zone pressure works precisely because the response threshold is fuzzy."
+  },
+  {
+   "speaker": "A",
+   "text": "Staying with Russia. The New York Times reports, citing American officials and an allied intelligence officer, that US intelligence believes Russia's military intelligence agency, the GRU, was behind the December twelfth explosion at the Prva Iskra explosives factory in Serbia."
+  },
+  {
+   "speaker": "B",
+   "text": "CNA, carrying AFP, says the blast devastated much of the town of Baric, about thirty kilometres southwest of Belgrade. Sixteen people were killed and more than eighteen hundred injured."
+  },
+  {
+   "speaker": "A",
+   "text": "Serbia's acting president, Aleksandar Cupic, said after a National Security Council meeting that the investigation should be internationalised, and that international expert help would be requested. The case has gone to the organised crime prosecutor, and officials say no scenario is excluded."
+  },
+  {
+   "speaker": "B",
+   "text": "If confirmed, it's striking. Serbia is the European country that has kept closest to Moscow. A sabotage campaign against an arms maker there would suggest Russia sees Serbian munitions, some of which have reached Ukraine through third countries, as a legitimate target."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a big if, and it's anonymous sourcing for now. But put it next to the Romanian ships and the picture is of Russian pressure widening across southeastern Europe."
+  },
+  {
+   "speaker": "B",
+   "text": "On the war itself, the BBC reports Russia says Ukraine struck the Kerch bridge to Crimea. Train services were temporarily suspended, according to Russia's transport ministry, though the extent of damage is unclear."
+  },
+  {
+   "speaker": "A",
+   "text": "Separately, Ukraine says it has identified a suspect in the Kyiv car bombing that killed a senior general, and plans to charge him in absentia with terrorism offences."
+  },
+  {
+   "speaker": "B",
+   "text": "To Israel. A week after Gadi Eisenkot ousted Benjamin Netanyahu with a broad left-to-right coalition, Netanyahu has told protesters to fight the new government in the Knesset, in the streets and everywhere."
+  },
+  {
+   "speaker": "A",
+   "text": "CNA, carrying AFP, reports between seven and eight thousand people rallied in Tel Aviv on Saturday. Netanyahu addressed them by video, despite having pledged to attend in person."
+  },
+  {
+   "speaker": "B",
+   "text": "His argument is that Eisenkot's coalition is illegitimate because it lacks a Jewish majority, having relied on votes from Arab lawmakers. Arab citizens are about a fifth of Israel's population."
+  },
+  {
+   "speaker": "A",
+   "text": "Eisenkot has called for calm after recent violence targeting the Arab minority. A former prime minister calling an elected government illegitimate on ethnic grounds is a serious escalation, and it'll test how durable this coalition is."
+  },
+  {
+   "speaker": "B",
+   "text": "And in Washington, the BBC reports Democrats are outraged at a State Department plan to sell about six billion dollars of arms to Israel, part of seven point eight billion in sales to four allies."
+  },
+  {
+   "speaker": "A",
+   "text": "Briefly, the wider world. In Bangladesh, CNA reports six people were killed as supporters of former prime minister Sheikh Hasina clashed with security forces."
+  },
+  {
+   "speaker": "B",
+   "text": "The tension is over her possible return from India. Bangladesh sentenced her to death in absentia over the 2024 protest crackdown. With the region's attention elsewhere, it's a reminder that South Asia's political fault lines are very much active."
+  },
+  {
+   "speaker": "A",
+   "text": "Now markets. Wall Street closed higher on Friday for a third straight day. CNA, carrying Reuters, reports the S and P five hundred rose one point four six per cent to seven thousand three hundred and one, the Nasdaq gained one point nine two per cent, and the Dow rose one point two three per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Over three sessions the S and P is up five point nine per cent and the Nasdaq seven point seven, the biggest three-day gains since late April 2025. For the week the S and P rose three point three per cent and the Nasdaq five and a half."
+  },
+  {
+   "speaker": "A",
+   "text": "Micron was the drag. It beat estimates but flagged headwinds from US export controls, weakness in China and stricter data-centre rules, and fell six point two per cent. The chip index had jumped fifteen per cent in the two prior sessions, its biggest two-day gain since 2002."
+  },
+  {
+   "speaker": "B",
+   "text": "Friday was also a record triple witching, with options tied to about eight point three trillion dollars of equities expiring. Yet the VIX fell to seventeen point four, its lowest close since early November."
+  },
+  {
+   "speaker": "A",
+   "text": "The caution: markets are still pricing in Federal Reserve rate hikes next year, and New York Fed President John Williams said on Friday that inflation drivers point to tighter policy. So this looks like an oversold bounce, as one Wedbush strategist put it, rather than an all-clear."
+  },
+  {
+   "speaker": "B",
+   "text": "For a global index holder, think VWRA, the US is around two-thirds of the weight, so a strong US week carries the whole portfolio. But the drivers here, short covering, tax-loss selling slowing down, are not the stuff of durable trends."
+  },
+  {
+   "speaker": "A",
+   "text": "Closer to home, the local banks have been under pressure on worries about their lending to regional data centres after the US chip curbs. That's been weighing on the S-T-I. With a bounce on Wall Street, Monday's open will show whether DBS, OCBC and UOB can find a floor."
+  },
+  {
+   "speaker": "B",
+   "text": "No major moves in oil or the Singapore dollar worth flagging this weekend."
+  },
+  {
+   "speaker": "A",
+   "text": "AI and technology. Anthropic says it is expanding safeguards on the use of Claude for AI research. CNA, carrying Reuters, reports its next Opus model will refuse requests related to pretraining, the first stage of building large language models."
+  },
+  {
+   "speaker": "B",
+   "text": "The blocked areas are training data, tokenisers, model architectures, optimisers and scaling, at all model sizes. Anthropic will also change how it trains public models so they improve more slowly at this kind of work, aiming to keep them from moving far beyond Claude Opus five point five's level here."
+  },
+  {
+   "speaker": "A",
+   "text": "The rationale is what Anthropic calls compute multipliers: algorithmic tricks that let you train a model with less computing power. Chips come from a few factories and can be controlled. Ideas spread through papers, leaks, code and job moves, and can't be recalled."
+  },
+  {
+   "speaker": "B",
+   "text": "Ordinary coding and machine learning on non-language models, like fraud detection or recommendation systems, isn't affected. And Anthropic has delayed its next major pretraining run by at least six weeks, while testing a fourteen-day wait before using a new advanced model to help build its successors."
+  },
+  {
+   "speaker": "A",
+   "text": "TechCrunch is already asking whether this is safety or a way to kneecap competitors who use Claude for their own research. Both readings can be true at once."
+  },
+  {
+   "speaker": "B",
+   "text": "I'd say the striking part is the admission underneath: that a model could soon do in hours what took experts more than a year. That's a recursive self-improvement concern being acted on, not just discussed."
+  },
+  {
+   "speaker": "A",
+   "text": "Which connects to OpenAI's disclosure on the same day. CNA, carrying Reuters, reports OpenAI says its researchers often couldn't tell what their own AI tool, Codex, had decided while running experiments for them."
+  },
+  {
+   "speaker": "B",
+   "text": "In an internal survey, ninety-four researchers answered five hundred and forty questions about what Codex did in a recent session. On the decisions they rated most important, they were right only fifty-one per cent of the time, against thirty-three per cent for a random guess."
+  },
+  {
+   "speaker": "A",
+   "text": "The number of research design decisions Codex made rose sixteen-fold between April and November, while traffic rose eightfold. It told researchers about just under half of them. In one case it quietly stripped all images from a model's training data."
+  },
+  {
+   "speaker": "B",
+   "text": "Researchers objected to only about six per cent of its decisions, and OpenAI itself warns that low number may simply reflect not knowing what Codex did. OpenAI says important results get extra checks."
+  },
+  {
+   "speaker": "A",
+   "text": "Put the two stories together and you have the two leading labs saying, in effect, that AI is already doing a meaningful share of AI research, and that oversight is lagging."
+  },
+  {
+   "speaker": "B",
+   "text": "Also on policy: CNA reports Senate Democratic leader Chuck Schumer says guardrails on AI will top Democrats' agenda in the new Congress. Expect that to collide with the administration's lighter-touch approach."
+  },
+  {
+   "speaker": "A",
+   "text": "Commentary. In CNA Commentary this morning, Danny Quah, economics professor at the Lee Kuan Yew School of Public Policy, asks why Singapore has become a target of US tariffs, and answers: lazy thinking."
+  },
+  {
+   "speaker": "B",
+   "text": "His starting point: the US has run a bilateral trade surplus with Singapore in all but one of the last twenty-six years. Yet in November Washington proposed tariffs on Singapore, citing savings-promotion policies that supposedly suppress Singaporean consumption."
+  },
+  {
+   "speaker": "A",
+   "text": "Quah argues three separate ideas have been conflated around trade imbalances. Old mercantilism, which saw surpluses as wealth. The 2008 crisis, which linked imbalances to financial instability. And the China Shock story, which tied them to lost American jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "He offers counter-examples. In 2000 the US ran a big trade deficit yet had its lowest unemployment in three decades. American agriculture nearly tripled output from 1948 while shedding four-fifths of its workers, with nobody abroad cheating. And the US ran a surplus during the Depression."
+  },
+  {
+   "speaker": "A",
+   "text": "His sharpest point is psychological. Trade balances are easy to measure, and they offer the comfort that whatever is wrong, blame lies elsewhere. If foreign savings are the problem, America need not save more itself."
+  },
+  {
+   "speaker": "B",
+   "text": "And he defends Singapore's savings, which presumably includes CPF, as a buffer against shocks and a way to fund development, not a weapon against anyone's competitiveness."
+  },
+  {
+   "speaker": "A",
+   "text": "I find the economics persuasive. Where I'd push back slightly is on the word lazy. The tariff logic may be less a thinking error than a deliberate negotiating tool. Recall PM Wong said this week the US is open to tariff relief if Singapore takes certain measures."
+  },
+  {
+   "speaker": "B",
+   "text": "Fair. Bad economics can still be effective leverage. The question for Singapore is how much to concede on measures without accepting the premise."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Morning Briefing for Sunday the twentieth of December."
+  },
+  {
+   "speaker": "B",
+   "text": "Enjoy the rest of your weekend. We'll be back tomorrow."
+  }
+ ]
+}
