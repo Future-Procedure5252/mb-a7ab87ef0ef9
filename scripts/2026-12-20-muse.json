@@ -1,0 +1,230 @@
+{
+  "title": "Morning Briefing, 20 Dec 2026",
+  "summary": "Singapore's first F-35B rolls out; Seedly breach; AI flu forecasting; tax-savings row; BTS ticket scams; Japan defence build-up and Hokkaido quake advisory; Taiwan blacklist; Trump presses South Korea; Duterte accepts removal; Romanian ships struck; US arms for Israel; Mangione sentenced; Wall Street and oil weekly gains; Anthropic safeguards; post-quantum encryption race; Danny Quah on tariffs.",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Sunday, the twentieth of December, in Singapore. Our top three headlines: Singapore's first F thirty-five B fighter has rolled out in Texas, the start of a twenty-aircraft fleet. Japan has approved its biggest postwar military build-up, while warning of a possible major earthquake off Hokkaido. And Anthropic will stop its next Claude model helping with the research that builds large language models."
+    },
+    {
+      "speaker": "B",
+      "text": "We begin in Singapore. The Ministry of Defence says the air force rolled out its first F thirty-five B at Lockheed Martin's plant in Fort Worth, Texas, on Saturday, Singapore time, officiated by Chief of Air Force Major-General Kelvin Fan."
+    },
+    {
+      "speaker": "A",
+      "text": "It is the first of twelve F thirty-five Bs, the short take-off and vertical landing variant, alongside eight F thirty-five As. Training begins next year at Ebbing Air National Guard Base in the United States, with ageing F sixteens retired progressively from the mid twenty-thirties. A second batch of eight F thirty-five Bs is slated for delivery in twenty twenty-eight, so this is the start of a long induction, not a finished fleet."
+    },
+    {
+      "speaker": "B",
+      "text": "The B variant suits a land-scarce state, operating from far shorter strips. The trade-off is dependence: an American programme, training and supply chain for decades, which is both the capability and the commitment."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, another data breach, touching bank details. The Straits Times reports personal finance platform Seedly found unauthorised access on the fifteenth of December, contained it that day, and disclosed it on Friday."
+    },
+    {
+      "speaker": "B",
+      "text": "Names, emails and phone numbers were exposed, in some cases bank account details and transaction records. Seedly says no evidence passwords were accessed, has notified the Personal Data Protection Commission, and is working with banks and insurers. The Cyber Security Agency says it has sent remediation advice, and Seedly advises users to change reused passwords elsewhere."
+    },
+    {
+      "speaker": "A",
+      "text": "It joins a December list including MoneyMax, MyRepublic and Chan Brothers, where data on about eighty thousand customers was potentially compromised through a vendor. Together they suggest smaller firms, and their suppliers, are the soft underbelly."
+    },
+    {
+      "speaker": "B",
+      "text": "A constructive use of data: C N A reports the Communicable Diseases Agency using A I and statistical models to forecast Covid-nineteen and influenza up to four weeks ahead, including when waves may peak."
+    },
+    {
+      "speaker": "A",
+      "text": "Six models feed a weekly ensemble, using case numbers, test positivity and hospitalisations from more than two hundred and sixty clinics. Influenza positivity reached forty-one per cent in the week ending the fifth of December, then fell to twenty-eight."
+    },
+    {
+      "speaker": "B",
+      "text": "The agency warns forecasting degrades when patterns shift, and it tracks known diseases rather than detecting new pathogens. Four weeks is not prevention, but it is time to staff clinics and stock medicines."
+    },
+    {
+      "speaker": "A",
+      "text": "To tax, and a reputational fight. C N A reports authorities and tax experts rejecting claims that billions saved here by American multinationals prove artificial profit shifting."
+    },
+    {
+      "speaker": "B",
+      "text": "A coalition tally puts savings for ten American firms at nearly eleven billion U S dollars, led by Micron at about six billion and Apple at two point seven billion. The Finance Ministry says profit booked here does not itself prove shifting, and transfer pricing is audited on risk."
+    },
+    {
+      "speaker": "A",
+      "text": "Since twenty twenty-five Singapore also collects a top-up tax below the fifteen per cent global minimum. Headline savings and cash collected are different numbers; the real argument is whether substantive activity, Micron employs over ten thousand here, justifies the profit."
+    },
+    {
+      "speaker": "B",
+      "text": "A smaller story, familiar mechanism. The Straits Times reports at least five people lost at least five thousand dollars in total to scammers posing as buyers of B T S concert tickets."
+    },
+    {
+      "speaker": "A",
+      "text": "Victims shared their screens on video calls to prove they held Ticketmaster tickets, exposing logins that let scammers transfer them away. Police note resale is not permitted under Ticketmaster's terms."
+    },
+    {
+      "speaker": "B",
+      "text": "Screen-sharing as proof of ownership is handing over your house keys to show you own the house. Scarcity and a plausible buyer do the rest."
+    },
+    {
+      "speaker": "A",
+      "text": "To the region, and Japan's defence turn. Reuters reports cabinet approval of a record sixty-six point three trillion yen five-year plan, about four hundred and ten billion U S dollars from fiscal twenty twenty-seven, fifty-four per cent above the current plan."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports preparations for prolonged conflict, lessons from Ukraine: mass-produced drones, stockpiled munitions, civilian lines switching to military use, and a decision next fiscal year on nuclear-powered submarines. Broader security spending reaches about three per cent of G D P by twenty thirty-one, short of Washington's three and a half per cent ask."
+    },
+    {
+      "speaker": "A",
+      "text": "It is the second rewrite in four years, a year ahead of schedule, naming China as the central challenge. The constraint is finance, not strategy: annual budgets must fund it, just as the central bank has raised rates to a thirty-one-year high."
+    },
+    {
+      "speaker": "B",
+      "text": "Japan is also on earthquake watch. C N A reports warnings of possible further major quakes after a magnitude seven point two tremor off eastern Hokkaido on Friday night caused no reported casualties or damage."
+    },
+    {
+      "speaker": "A",
+      "text": "An advisory covers seven prefectures from Chiba to Hokkaido. Officials put a magnitude eight or stronger quake this week at around one per cent, up from nought point one normally, stressing it is no prediction or evacuation order. Nuclear facilities reported no abnormalities."
+    },
+    {
+      "speaker": "B",
+      "text": "One per cent is small until multiplied by the coastline at risk; the system is a lesson of twenty eleven, when a magnitude nine quake and tsunami killed or left missing about eighteen thousand five hundred."
+    },
+    {
+      "speaker": "A",
+      "text": "In Taiwan, Reuters reports the economy ministry will investigate local firms added to a new American trade blacklist, as Washington cracks down on chip smuggling to China."
+    },
+    {
+      "speaker": "B",
+      "text": "Commerce added forty-seven entities, including ten Taiwanese companies and two individuals, none well known, plus three Chinese firms. Taipei will analyse export data and act against illegal transshipment."
+    },
+    {
+      "speaker": "A",
+      "text": "For Taiwan this is protective: policing diversion is how its legitimate chip industry keeps American trust, even as each list widens suspicion around ordinary trade."
+    },
+    {
+      "speaker": "B",
+      "text": "On Korea, C N A, reporting Reuters, says President Trump pressed President Lee Jae-myung on Friday over the trade imbalance and troop costs, having threatened withdrawal unless Seoul pays more and ends its surplus."
+    },
+    {
+      "speaker": "A",
+      "text": "About twenty-eight thousand five hundred American troops are stationed there. Mr Trump cited a ninety billion dollar deficit; Seoul contributes about one point one billion this year, and Mr Lee targets defence spending of three and a half per cent of G D P. Mr Trump also plans to meet Kim Jong Un next year."
+    },
+    {
+      "speaker": "B",
+      "text": "Tying deterrence explicitly to a trade balance forces allies to price the conditions, not just the troops, though Congress restricts unilateral cuts."
+    },
+    {
+      "speaker": "A",
+      "text": "In Manila, Reuters reports Sara Duterte accepting the impeachment verdict removing her as vice president, urging supporters in Davao not to protest, while calling the trial rigged."
+    },
+    {
+      "speaker": "B",
+      "text": "The Senate convicted her Thursday, fifteen to four, on unexplained wealth, permanently barring her from office and ending her twenty twenty-eight presidential plan. President Marcos must nominate a replacement from Congress, confirmed by both chambers."
+    },
+    {
+      "speaker": "A",
+      "text": "Acceptance without concession: no confrontation, no legitimacy granted, a Supreme Court challenge not ruled out. His choice of successor will signal how he governs the rest of his term."
+    },
+    {
+      "speaker": "B",
+      "text": "To the world, and the Black Sea. Reuters reports Romania's President Nicusor Dan blaming Russia for drone strikes on three merchant ships in or near Romanian waters, launched from Crimea."
+    },
+    {
+      "speaker": "A",
+      "text": "Two were hit in Romanian waters, crews unharmed. The third, a nautical mile outside, has its captain missing and a sailor injured. All were near the Sulina Canal, Ukraine's primary grain export route to the Danube."
+    },
+    {
+      "speaker": "B",
+      "text": "Striking shipping in N A T O waters tests where harassment becomes escalation, and raises insurance costs on a route Ukraine depends on."
+    },
+    {
+      "speaker": "A",
+      "text": "In Washington, the New York Times, carried by The Straits Times, reports nearly seven billion dollars in weapons sales to Israel advancing over top Democrats' objections, notified to Congress on Friday before the holiday recess."
+    },
+    {
+      "speaker": "B",
+      "text": "It includes forty thousand heavy bombs, twenty thousand bunker-penetrating warheads, three point two billion in Boeing guided munitions and about a billion in interceptors. The State Department confirmed thirteen cases to four countries totalling nearly seven point eight billion."
+    },
+    {
+      "speaker": "A",
+      "text": "Timing is substance: Congress has fifteen days to block such sales, the clock runs through recess, and expires just before Democrats take both chambers on the third of January."
+    },
+    {
+      "speaker": "B",
+      "text": "Also in America, A F P reports Luigi Mangione sentenced to thirty-five years and five months for stalking and killing UnitedHealthcare chief executive Brian Thompson in twenty twenty-four."
+    },
+    {
+      "speaker": "A",
+      "text": "Prosecutors sought life, the defence at most twenty-five years, and a separate New York state trial follows in February. The court treated the health-insurance debate as background, not mitigation for a killing."
+    },
+    {
+      "speaker": "B",
+      "text": "To markets, ending the week far better than it began. The Business Times reports Wall Street up a third day Friday, the S and P five hundred rising one point four six per cent, the Nasdaq one point nine two, for weekly gains of three point three three and five point five one per cent."
+    },
+    {
+      "speaker": "A",
+      "text": "All eleven S and P sectors rose and volatility hit its lowest since early November. Options tied to about eight point three trillion dollars of equities expired in heavy trading. For a global holder of something like V W R A, America does most of the week's work; Singapore's banks remain the local drag after their December sell-off."
+    },
+    {
+      "speaker": "B",
+      "text": "Yet the Business Times cautions buying the dip got harder in twenty twenty-six: the S and P is heading for its weakest annual gain in four years, bonds lost money, gold fell sixteen per cent. Three days repair a week, not a year."
+    },
+    {
+      "speaker": "A",
+      "text": "Oil repriced risk too. The Business Times reports Brent settling at ninety dollars and one cent Friday, up over six per cent on the week, after Iran hit at least eight tankers in one day."
+    },
+    {
+      "speaker": "B",
+      "text": "But Brent had touched a four-month low on oversupply fears, and crude keeps flowing. The market is paying for risk, not yet for shortage."
+    },
+    {
+      "speaker": "A",
+      "text": "To A I, and notable self-restraint. Reuters reports Anthropic blocking pretraining research in its next Opus model: training data, tokenisers, architectures, optimisers and scaling."
+    },
+    {
+      "speaker": "B",
+      "text": "It will train public models to improve more slowly at such work, delay its next major pretraining run by at least six weeks, and test a fourteen-day wait before a new model helps build successors. Blocked requests will fall back to an earlier model, visibly. Non-language-model machine learning, from finance to fraud prevention, is not targeted."
+    },
+    {
+      "speaker": "A",
+      "text": "The target is compute multipliers, gains letting others train powerful models with far less computing. Whether one lab slowing slows the field, or cedes ground, is open; transparency after June's invisible safeguard is progress."
+    },
+    {
+      "speaker": "B",
+      "text": "Encryption is the other front. The Business Times, reporting Reuters, says J P Morgan chief Jamie Dimon told fellow bank chiefs it is racing to adopt post-quantum encryption in parts of its systems by next July, after National Security Agency warnings that A I may break today's cryptography sooner than expected."
+    },
+    {
+      "speaker": "A",
+      "text": "Microsoft likewise brought its post-quantum target for critical products forward to the end of twenty twenty-seven, from twenty twenty-nine. Data stolen today can be stored and decrypted later."
+    },
+    {
+      "speaker": "B",
+      "text": "That harvest-now risk is why waiting is unsafe. The hard part is finding every place old mathematics is embedded, across servers, devices and vendors."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, commentary. Danny Quah of the Lee Kuan Yew School argues in C N A that Singapore being targeted by American tariffs is lazy thinking."
+    },
+    {
+      "speaker": "B",
+      "text": "America, he notes, ran a bilateral surplus with Singapore in all but one of the last twenty-six years, yet November brought proposed tariffs over savings policies, under structural excess capacity. Three anxieties, mercantilism, imbalance fears and the China Shock, have made the trade balance shorthand for unfairness."
+    },
+    {
+      "speaker": "A",
+      "text": "A deficit, he argues, is not a diagnosis nor proof of cheating, and eliminating it need not restore a single job. He notes America ran a large deficit in two thousand while unemployment sat at a three-decade low. Singapore's savings are a safety buffer, not a trade weapon."
+    },
+    {
+      "speaker": "B",
+      "text": "Strong logic, but logic may not be the currency. If tariffs are negotiating leverage, refuting the economics does not remove it, which makes Singapore's January case in Washington the real test."
+    },
+    {
+      "speaker": "A",
+      "text": "That is Sunday, the twentieth of December. Markets are closed, Japan's earthquake advisory runs through the week, and we will watch both."
+    },
+    {
+      "speaker": "B",
+      "text": "Back tomorrow morning. Until then, take care."
+    }
+  ]
+}
