@@ -1,0 +1,282 @@
+{
+ "title": "The Morning Briefing, 21 Dec 2026",
+ "summary": "IKEA and the vendor data-breach wave; police probe AI-generated cyclist protest image; Singapore's second nuclear expert panel; AI heart-scan study; older condos lag; Crimean Bridge rail halted; France terror charges; Vance heckled; Congress renews surveillance tool; Eisenkot vs Netanyahu protests; Hezbollah rally; Singapore banks' data-centre rout; OpenAI lenders; Anwar's reprieve (CNA commentary)",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "It's Monday, the twenty-first of December, in Singapore. Top of the briefing: Ukraine says fresh strikes on the Crimean Bridge have completely halted rail traffic to the peninsula."
+  },
+  {
+   "speaker": "B",
+   "text": "In Israel, Prime Minister Gadi Eisenkot says his government will not surrender to violence after protests backed by Benjamin Netanyahu turned ugly in Tel Aviv. And in Beirut, Hezbollah puts well over a hundred thousand supporters on the streets in its sharpest stand-off with the Lebanese state in almost two decades."
+  },
+  {
+   "speaker": "A",
+   "text": "At home, IKEA becomes the latest Singapore brand caught up in the wave of data breaches, and police are investigating an AI-generated image of a cyclists' protest that never happened. Plus a CNA commentary on whether Anwar Ibrahim has bought himself enough time."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's start in Singapore, and with that run of cyber incidents, because it is starting to look less like a string of bad luck and more like a pattern."
+  },
+  {
+   "speaker": "A",
+   "text": "IKEA Singapore told The Straits Times it was notified on the fourteenth of December that Yotpo, the outside company that runs product reviews on its website and app, had suffered a breach. Someone got into Yotpo's systems and downloaded customer data. That includes first names and the first letter of surnames, email addresses, country, the reviews and ratings themselves, and IKEA order numbers and dates."
+  },
+  {
+   "speaker": "B",
+   "text": "IKEA says there's no indication that passwords or payment details were taken, the breach has been stopped, and it has reported the case to the authorities. It's warning customers to be wary of unexpected emails and links. CNA notes that Robinsons and fashion label Beyond The Vines have also reported incidents, and in Australia, Kmart apologised on Saturday after customers were hit in an attack also linked to Yotpo."
+  },
+  {
+   "speaker": "A",
+   "text": "And this follows Seedly over the weekend, where some users' bank account details and transaction records were exposed, and MoneyMax, which activated containment measures after its own breach. The common thread in several of these is a third-party vendor rather than the brand's own systems."
+  },
+  {
+   "speaker": "B",
+   "text": "Which is the uncomfortable lesson for any firm that thinks it has outsourced the risk along with the service. You can outsource the function, but you can't outsource the liability, or the reputational hit. The B-B-C reported on Friday that there's been an explosion of hacking worldwide in the past two months, so Singapore is hardly alone, but the local list is getting long."
+  },
+  {
+   "speaker": "A",
+   "text": "For listeners, the practical point is that the stolen data here is mostly the raw material for phishing. A convincing email quoting your real order number is exactly the kind of thing that gets people to click."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a story that sits at the meeting point of AI and public order. The police have confirmed they're investigating a social media post showing what's believed to be an AI-generated image of cyclists holding protest placards on Tanah Merah Coast Road."
+  },
+  {
+   "speaker": "A",
+   "text": "According to The Straits Times, the image was posted on the fourteenth of December on a Facebook page called Anywherenewsupdate. It showed more than a dozen cyclists by the roadside, with placards calling for wider lanes rather than narrow barricades, and, oddly, another calling for cyclists to pay road tax and pass a theory test."
+  },
+  {
+   "speaker": "B",
+   "text": "The context is what makes it sensitive. Tanah Merah Coast Road is where national triathlete Russell Lee died after an accident involving a tipper truck on the twelfth of November, and there was a spate of cyclist deaths that month. CNA reports that a Facebook user complained the image could mislead people into believing cycling advocates had joined an unauthorised public assembly."
+  },
+  {
+   "speaker": "A",
+   "text": "Which matters in Singapore, because under the Public Order Act, public assemblies need a permit. So a fake picture doesn't just misinform, it can imply that real people broke the law."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a neat illustration of how synthetic images get used in local debates. Not some grand deepfake of a politician, just a plausible scene dropped into an already emotional argument. We'll see what the police investigation turns up, and under which law, but it's likely to be cited in future discussions on online harms."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to energy policy. Singapore has appointed a second panel of experts as it prepares for a United Nations review in 2027 of its readiness to deploy nuclear energy, even though it hasn't decided to go nuclear."
+  },
+  {
+   "speaker": "B",
+   "text": "The Straits Times reports the panel has thirteen independent experts and five companies, disclosed on the government procurement site GeBiz on the eleventh of December. They include former staff of the International Atomic Energy Agency, such as Stanley Andrew Orrell, once the agency's section head for waste and environmental safety, and Gian Luigi Fiorini, formerly of the French Atomic Energy Commission."
+  },
+  {
+   "speaker": "A",
+   "text": "The first panel, announced in October, is mainly nuclear consultancies and law firms. The Energy Market Authority says this second group will provide specialist advice and independent perspectives to inform the government's assessments."
+  },
+  {
+   "speaker": "B",
+   "text": "The official line remains capability-building rather than commitment. The argument is that neighbours plan to build plants, so Singapore needs the expertise regardless. But the scaffolding being put up, a U-N review, two expert panels, is the sort of groundwork you lay if you want the option to be real rather than theoretical by the end of the decade."
+  },
+  {
+   "speaker": "B",
+   "text": "Staying with health and tech, a story with a Singapore angle from the National Heart Centre. Heart teams in Singapore and China have launched a study, called SONATA-A, to test whether AI can spot cardiac amyloidosis on routine ultrasound scans."
+  },
+  {
+   "speaker": "A",
+   "text": "Cardiac amyloidosis, sometimes called stiff heart syndrome, is where misfolded proteins build up in the heart muscle, making the walls thick and stiff until the heart struggles to fill properly. It can lead to heart failure. The Straits Times reports the study will enrol about five thousand people across nine centres, and it's the first large Asian trial of AI-assisted echocardiography for this condition."
+  },
+  {
+   "speaker": "B",
+   "text": "The co-principal investigator, Professor Carolyn Lam of the National Heart Centre Singapore, explained that doctors once treated it as a medical zebra, because it was rare and couldn't be treated. Now there are treatments, so the problem has shifted to finding patients early enough."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the right use case for AI in medicine. Not replacing the cardiologist, but screening scans that are already being done, for a condition that's easy to miss, at a point where catching it changes the outcome."
+  },
+  {
+   "speaker": "B",
+   "text": "And it pairs with Saturday's news that the Communicable Diseases Agency is using AI to forecast COVID-19 and flu activity up to four weeks ahead. Singapore's health system is clearly leaning into prediction and screening."
+  },
+  {
+   "speaker": "A",
+   "text": "One more from home, on property, and it's relevant to anyone thinking about the long-run value of leasehold. A study by Realion Research, reported by The Straits Times, finds that older leasehold condos are still rising in price, but far more slowly."
+  },
+  {
+   "speaker": "B",
+   "text": "Median resale prices for ninety-nine-year leasehold condos aged forty and above are up six per cent since 2022, against roughly thirty per cent for those in their thirties. The strongest growth was in condos aged twenty to under twenty-five years, up almost fifty per cent, from about eleven hundred and thirty-five dollars per square foot to about sixteen hundred and ninety-eight, comparing the first nine months of 2022 with the same period this year."
+  },
+  {
+   "speaker": "A",
+   "text": "And at the very old end, fifty years and above, the median barely moved: up about one point three per cent. That's lease decay showing up in the numbers, with financing limits on short leases adding to it."
+  },
+  {
+   "speaker": "B",
+   "text": "The counterweight is collective sales. Rule changes meant to make en bloc sales easier for ageing condos are expected to take effect in 2027. So older condos increasingly trade as a bet on redevelopment rather than as homes that hold their value on their own."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's turn to Europe, and the war in Ukraine. Ukraine's General Staff says a multi-stage overnight operation on the Crimean Bridge has completely halted rail traffic to the peninsula."
+  },
+  {
+   "speaker": "B",
+   "text": "The B-B-C reports Ukraine claims more than twenty hits on the railway section, with several of its Flamingo missiles striking where an arch column joins the bridge. The Russian-installed head of Crimea said Ukraine fired more than two hundred drones and missiles in the raid. Services are suspended while the structure is inspected."
+  },
+  {
+   "speaker": "A",
+   "text": "Russia's defence ministry, for its part, released images of what it said was a successful strike on one of the main bridges over the Dnipro in Zaporizhzhia. Ukraine hasn't commented on that."
+  },
+  {
+   "speaker": "B",
+   "text": "The Kerch bridge is the symbolic and logistical link between Russia and Crimea, and Kyiv's strategy has long been to make Crimea militarily useless by isolating it. A rail stoppage, if it lasts, pushes more supply onto roads and the sea, which are themselves vulnerable. The question, as always, is duration. Previous attacks caused real damage, and the bridge was repaired."
+  },
+  {
+   "speaker": "A",
+   "text": "It also comes days after Romania accused Russia of attacking three cargo ships in its waters, and reports that US officials blame Russian military intelligence for a factory explosion in Serbia that killed sixteen people. Serbia has now asked for international help with the investigation, while saying it's ruling nothing out."
+  },
+  {
+   "speaker": "B",
+   "text": "Taken together, the picture is of the war widening at its edges, hybrid pressure on NATO's eastern flank and on the Balkans, even as the front line itself grinds on."
+  },
+  {
+   "speaker": "A",
+   "text": "In France, prosecutors have charged two teenagers, aged seventeen and eighteen, with terror offences over a suspected plot targeting several sites, including the Paris headquarters of the hard-left party France Unbowed. That's according to a wire report carried by CNA."
+  },
+  {
+   "speaker": "B",
+   "text": "Details are thin so far, but it fits a worrying trend across Europe of very young suspects being drawn into political violence, often radicalised online. Political temperature in France is high, and a plot against a major party's headquarters is a serious escalation."
+  },
+  {
+   "speaker": "A",
+   "text": "Across the Atlantic, Vice-President J D Vance was booed and heckled repeatedly at a Turning Point conservative conference in Arizona on Saturday. The B-B-C reports the protesters were chanting against the war in Iran, which President Trump launched with Israel in February."
+  },
+  {
+   "speaker": "B",
+   "text": "Vance called them ankle-biters and invited one heckler onto the stage, who declined. The speech was meant to set a future vision for Republicans after heavy losses in last month's midterms, and is widely seen as an early audition for the 2028 nomination."
+  },
+  {
+   "speaker": "A",
+   "text": "What's striking is where the heckling came from. Not progressives, but the right. The Iran war has become a real fault line in conservative politics, between the restraint wing and the hawks, and Vance has to straddle it as the sitting vice-president."
+  },
+  {
+   "speaker": "B",
+   "text": "Also in Washington, CNA reports Congress has renewed a key intelligence surveillance programme that allows warrantless surveillance of non-US citizens abroad, backed by the intelligence agencies."
+  },
+  {
+   "speaker": "A",
+   "text": "For people outside America, that's the part that matters. The programme is explicitly about foreigners, and its renewal keeps the status quo for allied governments and tech firms that handle overseas data."
+  },
+  {
+   "speaker": "B",
+   "text": "To the Middle East, where two stories stand out. In Israel, Prime Minister Gadi Eisenkot told his cabinet the government will not surrender to violence after dozens of police officers were injured in anti-government protests."
+  },
+  {
+   "speaker": "A",
+   "text": "The B-B-C reports thousands of right-wing protesters took to the streets of Tel Aviv, some stamping on photos of the new prime minister, some chanting death to Arabs. Benjamin Netanyahu, now in opposition, has described the protests as a fight for their home and says the government should have a solid Jewish majority. Eisenkot's coalition was formed with the support of Arab parties."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the heart of it. The legitimacy argument is not about policy but about who is allowed to be part of a governing majority. It's a dangerous line for a former prime minister to push, and Eisenkot's appeal to the opposition to act responsibly suggests he knows how combustible it is."
+  },
+  {
+   "speaker": "A",
+   "text": "And in Lebanon, tens of thousands of Hezbollah supporters rallied in central Beirut. AFP, citing a security source, put the number at more than a hundred and fifty thousand. At least one person was killed when shots were fired as crowds were leaving."
+  },
+  {
+   "speaker": "B",
+   "text": "The trigger is the government's decision to disarm Hezbollah, and the US-brokered deal between Lebanon and Israel earlier this year, which the group condemned as capitulation. The president's office calls that accusation baseless. The B-B-C describes this as Hezbollah's worst confrontation with the Lebanese state in almost two decades."
+  },
+  {
+   "speaker": "A",
+   "text": "Briefly, two energy-related items with market relevance. CNA reports Yemen's Houthis claimed a drone strike on a Saudi gas company, and say they also attacked Jizan port and a pumping station on the east-west oil pipeline."
+  },
+  {
+   "speaker": "B",
+   "text": "And Iran will shut government offices and state-run centres nationwide on Tuesday to conserve fuel, with some banks open and university classes moving online. For a major oil producer to be closing offices to save energy tells you something about the state of its infrastructure after this year's war."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to the region, briefly, and we'll fold Malaysia into our commentary later. But first, markets."
+  },
+  {
+   "speaker": "B",
+   "text": "A quieter weekend for prices, but the backdrop for Singapore investors this week is not comfortable. Business Times reported on Friday that DBS, OCBC and UOB have together shed about forty-four billion US dollars in market value since the US tightened chip export rules in mid-November."
+  },
+  {
+   "speaker": "A",
+   "text": "The concern is their exposure to Southeast Asian data-centre developers. The three banks have led most syndicated loans to data-centre related firms in the region, and new US licensing requirements for advanced AI chip purchases in Singapore, Malaysia, Thailand and Indonesia have dented the region's appeal as a computing hub."
+  },
+  {
+   "speaker": "B",
+   "text": "That sell-off has whittled the S-T-I's gain for the year down to about one and a half per cent, and Business Times says it has pushed the index to the brink of a bear market. One strategist quoted expects selling pressure could extend into early 2027."
+  },
+  {
+   "speaker": "A",
+   "text": "A useful corrective for anyone who thought of the local banks as pure rate plays. Their valuations more than doubled between January 2024 and their August peak this year, according to Citigroup analysts, partly on the data-centre story. Now that same story is the source of the drawdown."
+  },
+  {
+   "speaker": "B",
+   "text": "For a passive investor with the banks inside an S-T-I sleeve, it's a reminder of concentration risk. The index is very heavy in three names that share the same exposure. On the global side, Wall Street went into the weekend on a three-day winning streak, which supports the VWRA end of things, though with chip stocks wobbling on Micron."
+  },
+  {
+   "speaker": "A",
+   "text": "The week ahead is shortened by Christmas, so expect thin volumes, where smaller amounts of news can move prices more than usual."
+  },
+  {
+   "speaker": "B",
+   "text": "On to AI and tech. The weekend's AI news was more about money than models. CNA, carrying a wire report on a Financial Times story, says OpenAI is facing harsher demands from lenders."
+  },
+  {
+   "speaker": "A",
+   "text": "We only have the headline-level detail on that, so we won't embellish it. But it fits a wider theme: the sheer scale of AI infrastructure spending means the big labs are now borrowers, and lenders are starting to price risk more carefully."
+  },
+  {
+   "speaker": "B",
+   "text": "Which connects neatly to the bank story we just discussed. Singapore's lenders bet on the data-centre build-out, and now the lenders to the AI labs themselves are tightening terms. The capital cycle is turning cautious at several points at once."
+  },
+  {
+   "speaker": "A",
+   "text": "Also from the wires via CNA, Alphabet, Google's parent, paid three hundred and sixty-two million dollars in EU tax outside Ireland despite around a hundred billion dollars in European sales. Expect that to feed straight into Europe's digital tax and competition arguments."
+  },
+  {
+   "speaker": "B",
+   "text": "And recall from Saturday that Anthropic expanded Claude's safeguards on AI research, with plans to block its next model from assisting with frontier pretraining research. The direction of travel across the big labs is toward more explicit limits on what their models will help with, and more scrutiny of how they're financed."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, a CNA business report says SpaceX has postponed a Starship test flight because of a launch-pad glitch. Not AI, but relevant given how much of the satellite-internet and space economy now rides on that vehicle."
+  },
+  {
+   "speaker": "B",
+   "text": "Our commentary today is from CNA. Ariel Tan of the S Rajaratnam School of International Studies argues that Malaysian Prime Minister Anwar Ibrahim ends a gruelling political year with a much-needed reprieve."
+  },
+  {
+   "speaker": "A",
+   "text": "The argument, as CNA summarises it, is that Anwar has avoided the collapse of his unity government, but has really only bought time. He needs to use it well before the next general election, GE16."
+  },
+  {
+   "speaker": "B",
+   "text": "I think that framing is right. Surviving is not the same as governing. Anwar came in on a reform platform, and coalition management has eaten much of his political capital. The test for 2027 is whether he can deliver visible gains on cost of living and governance before Malaysians vote again."
+  },
+  {
+   "speaker": "A",
+   "text": "I'd push back slightly. In a fragmented system, keeping the coalition intact is itself an achievement, and stability is precisely what investors in Johor and the wider region have wanted. The reprieve may be the policy."
+  },
+  {
+   "speaker": "B",
+   "text": "Fair, though stability without delivery tends to curdle. For Singapore, the stakes are practical: the Johor-Singapore Special Economic Zone and the rapid transit link depend on a government in Putrajaya that's secure enough to make long-term commitments. A reprieve helps, and a squandered one would hurt."
+  },
+  {
+   "speaker": "A",
+   "text": "And for completeness, an earlier CNA commentary worth reading if you missed it: Danny Quah of the Lee Kuan Yew School argued on Sunday that Singapore being targeted by US tariffs reflects lazy thinking in Washington, with goalposts shifting to chase imagined enemies."
+  },
+  {
+   "speaker": "B",
+   "text": "Read together, the two pieces say something about the region's position: neighbours with fragile domestic politics, and a superpower whose trade policy is hard to predict. Singapore's room for manoeuvre lies in being predictable itself."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the Morning Briefing for Monday, the twenty-first of December."
+  },
+  {
+   "speaker": "B",
+   "text": "Have a good start to the week. We'll be back tomorrow."
+  }
+ ]
+}
