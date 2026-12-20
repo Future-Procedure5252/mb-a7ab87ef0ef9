@@ -1,0 +1,230 @@
+{
+  "title": "Morning Briefing, 21 Dec 2026",
+  "summary": "Ukraine halts Crimean Bridge transport; US Senate blocks defence bill but passes AI chip controls; IKEA Singapore Yotpo breach; nuclear expert panel; fake cyclist protest image; office rents; Taiwan chip probe; China gallium shipment; Japan-China-Korea climate talks; Netanyahu protests; Serbia blast blamed on Russia; S-Reits, bank buybacks and Hong Kong listings; Nadella on cyber defence; AI air traffic control row; Raychaudhuri on concentration risk.",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Monday the twenty-first of December, in Singapore. Ukraine says fresh strikes have completely halted transport across the Crimean Bridge; the United States Senate has blocked the annual defence policy bill while passing tougher artificial intelligence chip controls aimed at China; and IKEA Singapore is the latest retailer caught in a third-party data breach."
+    },
+    {
+      "speaker": "B",
+      "text": "We begin at home, where the pattern is becoming familiar. Channel NewsAsia reports that IKEA Singapore was told on the fourteenth of December that Yotpo, which handles product reviews and ratings on its website, had been breached and some customer data downloaded."
+    },
+    {
+      "speaker": "A",
+      "text": "The data included first names, the first letter of last names, email addresses, country, reviews, ratings, order numbers and order dates. IKEA says the breach is contained, with no indication that payment details or passwords were affected, and affected customers are being contacted directly."
+    },
+    {
+      "speaker": "B",
+      "text": "The significance is the vendor, again. Beyond The Vines and Robinsons had already reported incidents involving Yotpo, which supports their loyalty programmes, and the Cyber Security Agency has sent IKEA remediation advice. A review widget sounds peripheral until it becomes a phishing list."
+    },
+    {
+      "speaker": "A",
+      "text": "That is the right way to read it. The direct loss may be limited, but names, emails and order details are exactly the raw material for convincing scams."
+    },
+    {
+      "speaker": "B",
+      "text": "A longer-term Singapore decision is taking shape in the Straits Times. A second expert panel, thirteen independent experts and five companies, has been appointed ahead of the United Nations atomic agency assessment of Singapore's readiness to deploy nuclear energy in twenty twenty-seven."
+    },
+    {
+      "speaker": "A",
+      "text": "No decision to deploy has been made. The panel includes former International Atomic Energy Agency officials covering waste, installation safety, the fuel cycle and nuclear law, and the Energy Market Authority says they will provide specialist advice and independent perspectives."
+    },
+    {
+      "speaker": "B",
+      "text": "The contracts run to November twenty thirty-one, well beyond the review itself. Safety, waste, regulation, talent and public trust all have to be built before any reactor choice is credible."
+    },
+    {
+      "speaker": "A",
+      "text": "Especially for a city-state considering small modular reactors. The prime minister told the Group of Twenty summit that Singapore is seriously studying nuclear energy as those designs advance, while Vietnam and the Philippines move ahead in the region. The option is being kept open, deliberately."
+    },
+    {
+      "speaker": "B",
+      "text": "Artificial intelligence produced a very Singaporean policing problem on Sunday. Channel NewsAsia reports that police are investigating a suspected artificial-intelligence-generated image showing cyclists holding protest placards along Tanah Merah Coast Road."
+    },
+    {
+      "speaker": "A",
+      "text": "The image has since disappeared from the Facebook page where it appeared, and a member of the public flagged that it looked generated and could mislead people into thinking an unauthorised demonstration had taken place."
+    },
+    {
+      "speaker": "B",
+      "text": "The government is considering a physical barrier for cycling lanes and double yellow zigzag lines after two cyclists died there in November, so a fake protest image lands on a real safety argument, which is precisely why it spreads."
+    },
+    {
+      "speaker": "A",
+      "text": "In property, the Business Times says prime Central Business District office rents beat expectations in twenty twenty-six and are set to climb further. Colliers puts its premium and Grade A basket at twelve dollars ninety-two cents per square foot a month, up nine point three per cent year on year."
+    },
+    {
+      "speaker": "B",
+      "text": "The forecasts for twenty twenty-seven range from about three per cent to ten per cent, depending on the basket. The drivers are tight supply, no core premium or Grade A completion this year, only Newport Tower due next year, and demand from finance, technology and artificial intelligence occupiers."
+    },
+    {
+      "speaker": "A",
+      "text": "Rising rents signal headquarters demand, but raise the cost of keeping high-value jobs here."
+    },
+    {
+      "speaker": "B",
+      "text": "To the region. Taiwan will investigate local companies added to a United States trade blacklist over artificial intelligence chip diversion, the Business Times reports, citing Bloomberg. Ten entities and two individuals in Taiwan were placed on the Entity List on Friday."
+    },
+    {
+      "speaker": "A",
+      "text": "Taiwan's Ministry of Economic Affairs says it will visit the companies and examine their exports, and that some of those named have already been indicted locally."
+    },
+    {
+      "speaker": "B",
+      "text": "There is a small counter-signal on trade. Reuters, via the Business Times, reports that China sent five hundred and five kilograms of gallium to the United States in November, its first such shipment since June twenty twenty-three."
+    },
+    {
+      "speaker": "A",
+      "text": "Beijing imposed export controls on gallium in twenty twenty-three and effectively banned shipments to the United States in December twenty twenty-four, after Washington tightened advanced chip controls. One shipment does not end the technology contest, but it does suggest a negotiated thaw at the margin."
+    },
+    {
+      "speaker": "B",
+      "text": "China is the dominant gallium supplier, and total exports in November were seven and a half tonnes, the highest since December twenty twenty-five."
+    },
+    {
+      "speaker": "A",
+      "text": "Japan, China and South Korea, meanwhile, agreed in Yokohama to strengthen cooperation on climate damage and plastic pollution, according to NHK. Their joint statement looks ahead to a possible first global plastics treaty at a conference in Kenya next March."
+    },
+    {
+      "speaker": "B",
+      "text": "The politics were visible in the seating plan. China sent a director-general rather than a minister-level official, the joint news conference was cancelled, and relations remain strained after Japan's prime minister spoke last year about a possible Taiwan contingency."
+    },
+    {
+      "speaker": "A",
+      "text": "Functional cooperation can survive a freeze at the top, but only just."
+    },
+    {
+      "speaker": "B",
+      "text": "In world news, Reuters reports that Ukraine says more than twenty strikes on the railway portion of the Crimean Bridge damaged an arch, a support pillar, a structural joint and the tracks, completely halting transport to occupied Crimea."
+    },
+    {
+      "speaker": "A",
+      "text": "The road portion was destroyed in attacks last month, so the railway was the remaining link. Russia had not publicly commented on Sunday's reported strikes, and Ukraine's defence minister said Kyiv is steadily moving towards putting the bridge at the bottom of the Black Sea."
+    },
+    {
+      "speaker": "B",
+      "text": "Every strike raises the cost of sustaining Russian forces in Crimea and the south. As the war approaches five years, infrastructure is the battlefield."
+    },
+    {
+      "speaker": "A",
+      "text": "In Washington, Reuters via the Straits Times reports that the Senate voted fifty-six to forty-two against advancing the National Defense Authorization Act, four votes short of the sixty needed, before Democrats take control of Congress on the third of January."
+    },
+    {
+      "speaker": "B",
+      "text": "The one point one five trillion United States dollar bill has been renewed every year since nineteen sixty-one, and the House has also stalled over its cost and the Iran war. Yet the Senate did pass, seventy-three to twenty-five, a reauthorisation of Section seven hundred and two foreign surveillance powers."
+    },
+    {
+      "speaker": "A",
+      "text": "Lawmakers agreed on foreign surveillance, despite civil-liberties concerns, but not on Pentagon policy."
+    },
+    {
+      "speaker": "B",
+      "text": "In Israel, Agence France-Presse via Channel NewsAsia reports that Benjamin Netanyahu told seven to eight thousand right-wing protesters in Tel Aviv to fight Gadi Eisenkot's new government in the streets and everywhere."
+    },
+    {
+      "speaker": "A",
+      "text": "Eisenkot ousted Netanyahu a week ago with a broad left-to-right coalition that relied on Arab lawmakers' votes. Netanyahu argues that means the government lacks a Jewish majority; Eisenkot has called for calm after recent attacks on Arab Israelis."
+    },
+    {
+      "speaker": "B",
+      "text": "A government formed to repair Israel's standing abroad now faces a legitimacy fight at home, in explicitly communal terms."
+    },
+    {
+      "speaker": "A",
+      "text": "And the New York Times, reported by Channel NewsAsia, says United States intelligence believes Russia's military spy agency, the G R U, was responsible for the twelfth of December explosives factory blast in Serbia that killed sixteen people and injured more than one thousand eight hundred."
+    },
+    {
+      "speaker": "B",
+      "text": "Serbia has not announced a cause, says no scenario is excluded, and will seek international expert help. Russia's foreign ministry spokeswoman dismissed speculation before the Times article appeared. If proven, it would be sabotage against a traditional Russian ally whose factories have quietly supplied weapons that reached Ukraine."
+    },
+    {
+      "speaker": "A",
+      "text": "Economics and markets, after a weekend with no Singapore trading. The Business Times reports that Singapore real estate investment trusts trade at a price-to-book ratio of nought point eight, below a ten-year average around one, while yielding about six per cent."
+    },
+    {
+      "speaker": "B",
+      "text": "That compares with a ten-year Singapore government bond yield around two point two per cent, and retail investors have put more than two billion Singapore dollars net into the sector this year. The caution is that United States rates rose again on the ninth of December, with more hikes expected."
+    },
+    {
+      "speaker": "A",
+      "text": "Distribution growth at Keppel D C Reit and CapitaLand Integrated Commercial Trust has been resilient, but higher funding costs separate strong balance sheets from the merely cheap."
+    },
+    {
+      "speaker": "B",
+      "text": "The banks are returning capital while their shares recover from a rough quarter. The Business Times says D B S bought back six hundred and fifty thousand shares for thirty-nine point eight million Singapore dollars, and O C B C bought one point two million shares for twenty-nine point eight million, over five sessions to the seventeenth of December."
+    },
+    {
+      "speaker": "A",
+      "text": "Together they accounted for most of the eighty-three point nine million dollars of buybacks that week."
+    },
+    {
+      "speaker": "B",
+      "text": "Hong Kong's listing boom is cooling, Bloomberg via the Business Times reports. Initial public offerings have raised fifty-two point eight billion United States dollars this year, the most since twenty ten, but proceeds this quarter are just over three billion, down from twenty-two point four billion in the previous quarter."
+    },
+    {
+      "speaker": "A",
+      "text": "Nine of the year's ten largest first-time share sales are trading below their offer prices, and more than six hundred companies are waiting to list. As the artificial intelligence trade falters, investors are demanding valuation discipline and a credible path to profit."
+    },
+    {
+      "speaker": "B",
+      "text": "Artificial intelligence and technology now, and the chip controls are moving from threats to law. Bloomberg reports that the Senate passed export-control legislation by unanimous consent early on Sunday, combining versions of the Artificial Intelligence Overwatch, Chip Security and Match Acts."
+    },
+    {
+      "speaker": "A",
+      "text": "The package aims to block sales of advanced Blackwell-class chips to China and other countries of concern, restrict chipmaking tools that firms such as A S M L and Tokyo Electron can sell to China, and require tracking or inventory monitoring for advanced chips sent abroad."
+    },
+    {
+      "speaker": "B",
+      "text": "The House is expected to take it up on Monday on a fast track needing a two-thirds majority. Coming after the controversy around Nvidia and Jensen Huang, the direction is unmistakable: diversion through third countries is now the central enforcement problem."
+    },
+    {
+      "speaker": "A",
+      "text": "Microsoft's Satya Nadella is warning about the defensive side of the same race. Bloomberg reports that he urged early, cheaper access to advanced artificial intelligence for cyber defenders, because the technology is exposing software flaws faster than companies can patch them."
+    },
+    {
+      "speaker": "B",
+      "text": "His argument is that every frontier model release should not force every business to pay more merely to stay as secure as it was the day before. Restrict the most harmful tools, he says, but give defenders the best capabilities early and at lower cost."
+    },
+    {
+      "speaker": "A",
+      "text": "If attackers gain capability faster than defenders can afford it, small vendors become the soft underbelly."
+    },
+    {
+      "speaker": "B",
+      "text": "And in aviation, the New York Times reports that Federal Aviation Administration officials have pushed for artificial intelligence to take over some air-traffic-control duties, a story the agency refuted on Saturday as categorically false."
+    },
+    {
+      "speaker": "A",
+      "text": "The Times said one proposal would let artificial intelligence direct aircraft at high altitudes, with humans taking over in emergencies. The agency says it will not replace controllers, and points to its hiring drive, while existing artificial intelligence tools already recommend rerouting around weather and delays."
+    },
+    {
+      "speaker": "B",
+      "text": "In safety-critical work, a confident wrong answer is worse than no answer."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, commentary. Manishi Raychaudhuri, writing in Reuters Open Interest, argues that the Asian equity investor's New Year resolution for twenty twenty-seven should be to cut concentration risk, particularly in United States stocks and artificial intelligence."
+    },
+    {
+      "speaker": "B",
+      "text": "He notes that foreigners owned more than thirty per cent of the United States equity market in October, almost double their share twenty years ago, while United States rates and the dollar have risen. If yields dip in the second half of next year, Asia could attract reallocation."
+    },
+    {
+      "speaker": "A",
+      "text": "His Asia is divergent: India growing fast, China unreformed, Korea and Indonesia possible rate-cut beneficiaries, and Taiwan and Singapore positioned for high-dividend inflows."
+    },
+    {
+      "speaker": "B",
+      "text": "I would add the caution he ends with: if United States inflation delays the Federal Reserve's peak, or the Middle East worsens, the dollar firms again and investors crowd back into cash-rich technology exporters and high-yielding state-backed shares. Diversification is a resolution that markets test early."
+    },
+    {
+      "speaker": "A",
+      "text": "That is the briefing for Monday the twenty-first of December. Watch the House vote on chip controls, and whether the Crimean Bridge stays closed."
+    },
+    {
+      "speaker": "B",
+      "text": "And in Singapore, check any unexpected IKEA, Robinsons or Beyond The Vines message twice before you tap. We will be back tomorrow."
+    }
+  ]
+}
