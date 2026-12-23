@@ -17,6 +17,7 @@ jobs:
       - run: pip install edge-tts
       - run: python tools/build.py
         env:
+          GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           GH_TOKEN: ${{ github.token }}
       - run: |
           git config user.name "episode-bot"
