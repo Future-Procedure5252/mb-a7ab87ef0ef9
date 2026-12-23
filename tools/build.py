@@ -7,10 +7,14 @@ Each track sets its own episode label and voices in config.json "tracks".
 A track may push its own finished audio as scripts/<same name>.mp3 next to the
 .json (then "lines" may be omitted); it is published as is, and the workflow
 removes the .mp3 from the repo after uploading it as a release.
+A track with "google_voices" is voiced by Google Cloud Text-to-Speech when the
+GOOGLE_TTS_KEY secret is set. If the key is missing or Google fails, the whole
+episode falls back to the edge-tts "voices", so an episode always comes out.
 Script format:
 {"title": "...", "summary": "...", "lines": [{"speaker": "A"|"B", "text": "..."}]}
 """
-import asyncio, json, os, subprocess, sys, tempfile, datetime as dt
+import asyncio, base64, json, os, subprocess, sys, tempfile, time, datetime as dt
+import urllib.error, urllib.request
 from pathlib import Path
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
@@ -22,6 +26,8 @@ CFG = json.loads((ROOT / "config.json").read_text())
 REPO = os.environ["GITHUB_REPOSITORY"]
 PAGES = f"https://{REPO.split('/')[0].lower()}.github.io/{REPO.split('/')[1]}"
 STATE = ROOT / "docs" / "episodes.json"
+GOOGLE_KEY = os.environ.get("GOOGLE_TTS_KEY", "").strip()
+GOOGLE_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 KEEP = CFG.get("keep_episodes", 14)
 
 
@@ -44,7 +50,54 @@ def label_title(stem, title):
     return f"{label}: {title}"
 
 
-async def synth(lines, out, voices):
+def google_line(text, voice, path):
+    rate = 1 + float(CFG.get("rate", "+0%").rstrip("%")) / 100
+    body = json.dumps({
+        "input": {"text": text},
+        "voice": {"languageCode": "-".join(voice.split("-")[:2]), "name": voice},
+        "audioConfig": {"audioEncoding": "MP3", "sampleRateHertz": 24000,
+                        "speakingRate": round(rate, 2)},
+    }).encode()
+    req = urllib.request.Request(GOOGLE_URL, body, {
+        "Content-Type": "application/json", "X-Goog-Api-Key": GOOGLE_KEY})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                path.write_bytes(base64.b64decode(json.load(r)["audioContent"]))
+            return
+        except urllib.error.HTTPError as e:
+            if attempt == 3 or (e.code < 500 and e.code != 429):
+                raise RuntimeError(f"Google TTS {e.code}: {e.read().decode()[:300]}") from None
+        except OSError:
+            if attempt == 3:
+                raise
+        time.sleep(5 * (attempt + 1))
+
+
+async def edge_line(text, voice, path):
+    for attempt in range(4):
+        try:
+            await edge_tts.Communicate(text, voice, rate=CFG.get("rate", "+0%")).save(str(path))
+            return
+        except Exception:  # transient service errors
+            if attempt == 3:
+                raise
+            await asyncio.sleep(3 * (attempt + 1))
+
+
+def voice_episode(lines, out, track):
+    google = track.get("google_voices")
+    if google and GOOGLE_KEY:
+        try:
+            return asyncio.run(synth(lines, out, google, google=True))
+        except Exception as e:
+            print(f"::warning::Google voices failed, using backup voices. {e}", flush=True)
+    elif google:
+        print("::warning::GOOGLE_TTS_KEY is not set, using backup voices.", flush=True)
+    asyncio.run(synth(lines, out, track.get("voices", CFG["voices"])))
+
+
+async def synth(lines, out, voices, google=False):
     tmp = Path(tempfile.mkdtemp())
     gap = tmp / "gap.mp3"
     sh("ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.35",
@@ -53,14 +106,10 @@ async def synth(lines, out, voices):
     for i, ln in enumerate(lines):
         voice = voices[ln["speaker"]]
         p = tmp / f"{i:04d}.mp3"
-        for attempt in range(4):
-            try:
-                await edge_tts.Communicate(ln["text"], voice, rate=CFG.get("rate", "+0%")).save(str(p))
-                break
-            except Exception as e:  # transient service errors
-                if attempt == 3:
-                    raise
-                await asyncio.sleep(3 * (attempt + 1))
+        if google:
+            google_line(ln["text"], voice, p)
+        else:
+            await edge_line(ln["text"], voice, p)
         parts += [p, gap]
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{p}'\n" for p in parts))
@@ -88,7 +137,7 @@ def main():
             mp3.write_bytes(own.read_bytes())
         else:
             tr = CFG.get("tracks", {}).get(track_of(date), {})
-            asyncio.run(synth(s["lines"], mp3, tr.get("voices", CFG["voices"])))
+            voice_episode(s["lines"], mp3, tr)
         s["title"] = label_title(date, s["title"])
         tag = f"ep-{date}"
         subprocess.run(["gh", "release", "delete", tag, "-y", "--cleanup-tag"])  # replace any stale release

@@ -19,6 +19,10 @@
    "voices": {
     "A": "en-AU-NatashaNeural",
     "B": "en-AU-WilliamNeural"
+   },
+   "google_voices": {
+    "A": "en-GB-Chirp3-HD-Kore",
+    "B": "en-GB-Chirp3-HD-Charon"
    }
   },
   "muse": {
