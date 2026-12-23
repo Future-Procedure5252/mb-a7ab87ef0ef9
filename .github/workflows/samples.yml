@@ -1,0 +1,30 @@
+name: voice-samples
+on:
+  push:
+    branches: [claude/project-thread-cb9ao8]
+    paths: ["samples/make.py", ".github/workflows/samples.yml"]
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox
+      - name: Qwen
+        run: |
+          python -m venv /tmp/q && /tmp/q/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/q/bin/pip install -q qwen-tts soundfile
+          /tmp/q/bin/python samples/make.py qwen
+      - name: Chatterbox
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/c && /tmp/c/bin/pip install -q "setuptools<81" chatterbox-tts soundfile
+          /tmp/c/bin/python samples/make.py chatterbox
+      - if: always()
+        run: |
+          git config user.name episode-bot; git config user.email episode-bot@users.noreply.github.com
+          git add samples/out && git commit -m "Voice samples" && git push
