@@ -1,0 +1,182 @@
+{
+  "title": "Morning Briefing, 25 Dec 2026",
+  "summary": "NHG Health breach apology; Megaspeed to face criminal-proceeds charges; COE bidding postponed; public sector to miss emissions peak; safeguards for vocational drivers; Malaysia king orders BN ministers to stay as UMNO insists they resigned; Turkey to transfer S-400s to Indonesia; Pakistan funeral bombing; Ukraine-Russia Christmas ceasefire largely holding amid violation claims; UK drone zones over defence sites; Trump targets white-collar offshoring; France moves 2027 election; STI and Wall Street rise on Christmas Eve; SGX ETF inflows; Trump to sign chip export controls; Dutch court halts Meta smart-glasses sales; BOJ on AI-driven inflation; Annie Tan on Punch and selective empathy.",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Friday the twenty-fifth of December, Christmas Day in Singapore. Our top three headlines: the health minister apologises after personal data on about one point one million people was accessed at NHG Health; Malaysia's king orders resigned Barisan Nasional ministers to stay, and UMNO says they have already quit; and Ukraine and Russia accuse each other of violating a Christmas ceasefire that both leaders say is largely holding. It is a quieter news day than the headlines suggest, but several stories carry into next week."
+    },
+    {
+      "speaker": "B",
+      "text": "Also ahead, Megaspeed faces charges on Monday, President Trump says he will sign chip export controls, and Wall Street rises on Christmas Eve. Christmas is a public holiday here, markets are shut, and much of the news is the consequence of decisions taken on Christmas Eve."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA reports Health Minister Ong Ye Kung has apologised for the NHG Health data breach. Personal information relating to about one point one million people was accessed without authorisation, through what he described as a feedback survey application. Singapore has now seen a run of breaches across healthcare, retail and transport, which is why each new disclosure lands harder than the last."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters says the system was an administrative customer-relationship platform. Names, contact details, identity card numbers, ages and chronic-disease codes may have been accessed three times in August and September; it was detected on the twenty-second of December. Initial checks found no similar intrusion in the customer systems of SingHealth or the National University Health System, which at least bounds the immediate problem."
+    },
+    {
+      "speaker": "A",
+      "text": "Mr Ong said there is no evidence data was downloaded or tampered with, and no ransom demand. The affected account was disabled, surveys suspended, regulators notified and a police report filed. The distinction between administrative data and medical records will matter to patients, but identity card numbers and chronic-disease codes are sensitive enough on their own."
+    },
+    {
+      "speaker": "B",
+      "text": "The question is the gap between access and December detection. Reuters describes a suspected attack using artificial intelligence tools. Suspected is the operative word, and access is not the same as exfiltration. The minister's apology was prompt once the breach was disclosed, and the sequence from detection on Monday to disclosure on Thursday is comparatively tight."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA reports Megaspeed International is to be charged on Monday with offences linked to handling criminal proceeds: two charges covering converting or transferring benefits from criminal conduct. Senior Minister Shanmugam had already said the Attorney-General's Chambers found a legal basis for further action, so Monday is the next step in a signalled escalation."
+    },
+    {
+      "speaker": "B",
+      "text": "Conviction could bring a fine of up to one million dollars, or twice the proceeds. Megaspeed is at the centre of allegations advanced Nvidia chips were diverted to China. That is not a conviction, and Reuters says the transactions concerned are unclear. Singapore is moving from investigation to a criminal courtroom. Court will also test how Singapore frames proceeds offences when the underlying conduct is alleged to have happened across borders."
+    },
+    {
+      "speaker": "A",
+      "text": "The Straits Times reports certificate of entitlement bidding from January to March is postponed by a week, for system changes. The first exercise moves to the eleventh to thirteenth of January. For buyers, the practical effect is a longer wait and less certainty over total cost, just as dealer order books are being written for the new year."
+    },
+    {
+      "speaker": "B",
+      "text": "That follows Wednesday's Category B premium falling about thirty per cent to ninety thousand and one dollars. Dealers warn prices could rebound at the next tender, now after the Motorshow, as electric-vehicle incentives expire on the thirty-first. Electric vehicles face higher taxes as incentives scale down, so January pricing will reveal how much demand was pulled forward into December."
+    },
+    {
+      "speaker": "A",
+      "text": "The Straits Times also reports the public sector is unlikely to peak emissions around twenty twenty-five, blaming service growth and delays to low-carbon imports and carbon capture. The report still commits the public sector to its other twenty thirty targets, so this is a slipped peak rather than an abandoned programme."
+    },
+    {
+      "speaker": "B",
+      "text": "Emissions were three point six million tonnes to March, down nought point six per cent. The government is reviewing the trajectory, keeping net zero around twenty forty-five. Candour is welcome; a dated replacement peak is now needed."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA's mental-health experts, after Wednesday's expressway incident, urge stronger safeguards for vocational drivers, not blanket bans. A diagnosis alone does not make someone unfit to drive. The experts were careful not to turn one catastrophic incident into a general exclusion of people with mental-health histories from transport work."
+    },
+    {
+      "speaker": "B",
+      "text": "They want individualised relapse-risk assessment, employer training and clearer reassessment pathways, as aviation pairs medical checks with continuous support. Avoid a snapshot system, strict on paper and blind between examinations."
+    },
+    {
+      "speaker": "A",
+      "text": "In the region, Nikkei Asia, reporting Reuters, says Malaysia's king ordered resigned Barisan Nasional ministers to remain, for stability. The coalition had withdrawn confidence in Prime Minister Anwar Ibrahim."
+    },
+    {
+      "speaker": "B",
+      "text": "By evening, CNA reported UMNO insisting its seven ministers and five deputies had formally resigned under the constitution. A royal instruction to stay, a party instruction to leave, and Anwar claiming the numbers without them. In practical terms, the question for Malaysia is not only who holds office, but whose signature carries authority while the dispute runs. Anwar's majority without Barisan Nasional is the arithmetic that makes a reshuffle possible, even if the politics remain messy."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports Turkey is set to transfer Russian S-four-hundred missile systems to Indonesia, with parts being packed on Thursday. Ankara confirmed relinquishing them, not the destination."
+    },
+    {
+      "speaker": "B",
+      "text": "Removing them paves Ankara's way back to American F-thirty-five jets. For Indonesia it is a major capability step, with sanctions and interoperability consequences. Well-sourced, but unconfirmed on the record. Air defence is also a long-tail commitment: training, spares and munitions will bind the buyer to the supplier for years."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports a suspected suicide bombing at a funeral in Pakistan's Khyber district killed at least nineteen people and wounded more than a dozen."
+    },
+    {
+      "speaker": "B",
+      "text": "No group claimed it, and the Pakistani Taliban disassociated itself, despite police blame. Hold early tolls lightly; the Afghan-border funeral attack shows how exposed the province remains. Funeral attacks are designed to maximise both casualties and communal anger, which is why attribution claims need particular care."
+    },
+    {
+      "speaker": "A",
+      "text": "The Associated Press reports Russia and Ukraine accused each other of violating their two-day Christmas ceasefire, begun after a barrage killed at least seventeen. It expires late today, with New Year and Orthodox Christmas pauses planned."
+    },
+    {
+      "speaker": "B",
+      "text": "President Zelenskyy reported no missile or large drone strikes, but front-line violations with deaths. President Putin called violations minor. Ukraine wants a continuous two weeks; the Kremlin agreed only to three short pauses. A real reduction in violence, not yet a breakthrough. The United States has begun monitoring compliance through European Command, giving Washington a direct read on who breaks the pause. European leaders called the pause an opportunity to move towards a more permanent peace, which is precisely what Moscow has not accepted."
+    },
+    {
+      "speaker": "A",
+      "text": "The BBC reports Britain introduced drone restrictions over more than one hundred and fifty additional defence sites, joining forty-four restricted in February."
+    },
+    {
+      "speaker": "B",
+      "text": "Guards can now destroy a threatening drone without police support. Father Christmas got an exemption. Behind the joke, incidents have risen sharply, and Britain is moving to standing airspace control. The sites range from air bases to defence-industry plants, so the map now covers much of the estate a hostile drone operator would target."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports President Trump directed officials to find ways to discourage white-collar offshoring by federal contractors, with recommendations in ninety days. Federal contracting is the lever here, because the government can attach conditions to its own spending more readily than it can ban private outsourcing."
+    },
+    {
+      "speaker": "B",
+      "text": "India's Nasscom says count the benefits: innovation and American artificial intelligence leadership. Washington sees leakage; industry sees its operating model. The ninety-day deadline matters. Nasscom noted American firms employ about two million people in Indian global capability centres, so the stakes are not marginal."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA reports France moved its twenty twenty-seven presidential election to the eleventh and twenty-fifth of April. Over thirty candidates seek to succeed President Macron; Marine Le Pen leads first-round polling."
+    },
+    {
+      "speaker": "B",
+      "text": "A fragmented field, strained finances, and a fixed calendar for an already crowded twenty twenty-seven. The run-off timing matters in France, where a holiday weekend can depress turnout and distort the mandate of the winner."
+    },
+    {
+      "speaker": "A",
+      "text": "In markets, The Business Times reports the Straits Times Index gained nought point four per cent to four thousand eight hundred and twenty-five point seven in Thursday's half-day session."
+    },
+    {
+      "speaker": "B",
+      "text": "DBS rose nought point five per cent, OCBC nought point three, UOB nought point four. Gainers beat losers two hundred and ninety-five to one hundred and seventeen. A quiet green close, not a verdict on the bank sell-off. Seatrium was the index's worst performer after leading it the previous day, a reminder of how thin festive trading amplifies single-stock moves. Bank shares remain well below their peaks despite the festive recovery, and results season will test whether the sell-off was overdone."
+    },
+    {
+      "speaker": "A",
+      "text": "The Business Times also reports Singapore-listed exchange-traded fund trading reached eleven point two billion dollars in eleven months, with assets of eighteen point seven billion."
+    },
+    {
+      "speaker": "B",
+      "text": "Net creations were two point three billion, led by gold and Straits Times Index funds. Gold funds have had thirty-one straight months of inflows: local equity rebuilt, alongside a mechanical bid for gold. Exchange-traded funds are also a quiet measure of retail and adviser behaviour, and this year's flows point to caution alongside participation."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports Wall Street rose on Christmas Eve on megacaps and the extended United States-China truce. The Dow gained nought point eight six per cent, the S and P five hundred nought point seven one, the Nasdaq nought point six three."
+    },
+    {
+      "speaker": "B",
+      "text": "Weekly gains were about one point eight per cent for the S and P, on thin volume. Bloomberg put the ten-year yield near five point nought three per cent; Europe rose too. Direction and breadth are the signal, not precision. The Dow closed above fifty thousand five hundred, and the S and P five hundred finished the week back within about five per cent of its record. Breadth was strong, with advancers beating decliners by roughly four to one in New York, even as chip shares were mixed."
+    },
+    {
+      "speaker": "A",
+      "text": "In technology, Reuters reports President Trump will sign sweeping chip export controls soon, cracking down on Chinese access after the Nvidia scandal."
+    },
+    {
+      "speaker": "B",
+      "text": "Beijing has threatened retaliation, and allies including the Netherlands and Japan are affected. The truce caps tariffs while the technology contest hardens underneath. The bill also pressures allies to tighten their own controls or face unilateral American restrictions on their equipment makers. Beijing is weighing broader rare-earth curbs in response, according to Reuters sources, which would widen the contest beyond chips."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters also reports a Dutch court halted Meta smart-glasses sales in the Netherlands over covert filming, and barred using Dutch recordings to train artificial intelligence, with daily penalties from January."
+    },
+    {
+      "speaker": "B",
+      "text": "Meta will appeal. Interim and Dutch, but a template for European regulators: a recording light bystanders do not notice may not count as notice. Consumer and rights groups brought the case, arguing recording without knowledge or consent breaches European privacy law. The court dismissed claims against EssilorLuxottica, so the legal pressure sits with Meta as the platform and data controller."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA reports Bank of Japan Governor Ueda said global artificial intelligence demand is driving domestic inflation, through memory-chip and copper prices, and will shape rate-hike timing."
+    },
+    {
+      "speaker": "B",
+      "text": "Artificial intelligence as a present-tense inflation input, linking Tokyo's tightening to the same chip cycle. Governor Ueda still framed policy as gradual adjustment, raising rates in line with economic, price and financial developments. A weak yen amplifies imported hardware costs, giving the Bank of Japan an inflation channel it cannot simply look through."
+    },
+    {
+      "speaker": "A",
+      "text": "For commentary, Annie Tan in CNA writes on Punch, the Japanese macaque who died aged one, and whether our empathy is selective."
+    },
+    {
+      "speaker": "B",
+      "text": "Singapore has culled six hundred long-tailed macaques since twenty twenty-four, while sympathy for bullied children or struggling adults is contested. Is empathy easier when it demands nothing of us? Tan's point is not that Punch mattered too much, but that the compassion he drew might be available more widely. That is a fitting note for Christmas morning, provided it survives the return to ordinary routines."
+    },
+    {
+      "speaker": "A",
+      "text": "That is Christmas Day's briefing. The next test is whether the ceasefire, chip bill and Malaysia's standoff clear by Monday."
+    },
+    {
+      "speaker": "B",
+      "text": "Merry Christmas, and we will be back tomorrow morning. Thank you for listening, and take care if you are travelling over the holiday."
+    }
+  ]
+}
