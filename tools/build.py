@@ -44,6 +44,8 @@ def label_title(stem, title):
     label = t.get("label")
     if not label:
         return title
+    if title.startswith(label):
+        return title
     for old in ("The Morning Briefing", "Morning Briefing"):
         if title.startswith(old):
             return label + title[len(old):]
