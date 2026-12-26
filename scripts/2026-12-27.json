@@ -1,0 +1,406 @@
+{
+ "title": "Morning Briefing - Claude, 27 Dec 2026",
+ "summary": "New MRT stations complete the Thomson-East Coast Line; Mount Alvernia IT incident; bus driver's family; Malaysia checkpoint outage; AI and jobs; drink cartons; SpaceX in Singapore; Kyiv after the truce; Poland and Finland; Serbia votes; Cuba build-up; Hezbollah strike and Beirut airport; Sabah; Ebola; 2027 market outlooks, China bonds and SRS; YouGov on AI, German dubbing actors and Sakana AI; commentaries on phone noise and luxury in China",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "It's Sunday, the twenty-seventh of December. Three new MRT stations have opened in the east, and the Thomson-East Coast Line is finally complete as planned. Another Singapore hospital is dealing with an IT security incident."
+  },
+  {
+   "speaker": "B",
+   "text": "Israel says it has struck Hezbollah's top military commander, near a Beirut whose airport is now shut by protest. And President Zelensky warns that Russia may be preparing a massive strike before the next ceasefire, which is due on New Year's Eve."
+  },
+  {
+   "speaker": "A",
+   "text": "We begin in Singapore, with the trains. Bedok South, Xilin and Sungei Bedok opened to passengers at noon yesterday. The Straits Times found more than fifty people waiting at Bedok South, counting down the last twenty seconds before the shutters went up. There was confetti."
+  },
+  {
+   "speaker": "B",
+   "text": "For a train station. I say that with admiration. Few cities can get a crowd to cheer a shutter."
+  },
+  {
+   "speaker": "A",
+   "text": "The substance is worth the confetti. Bedok South and Sungei Bedok complete the fifth and final planned stage of the Thomson-East Coast Line, which now has twenty-nine operating stations over nearly forty-three kilometres. Xilin and Sungei Bedok extend the Downtown Line to thirty-seven stations, and Sungei Bedok is where the two lines meet."
+  },
+  {
+   "speaker": "B",
+   "text": "So the east gets a second link between lines, and not only a longer one. The Land Transport Authority's example is Havelock to Changi Business Park, which falls from about seventy minutes to about forty-five."
+  },
+  {
+   "speaker": "A",
+   "text": "It's late, of course. The original target was 2024, then 2025, with the pandemic taking part of the blame. The larger point is what comes next. The line already runs to Woodlands North, where the rail link to Johor Bahru will connect, and it is due to be extended to Changi's Terminal Five. The L-T-A expects about a million commuters a day in the longer term."
+  },
+  {
+   "speaker": "B",
+   "text": "My favourite detail is from CNA. A couple aged eighty-five and seventy-eight had just sold their car and given up driving. For them the station isn't about saving ten minutes. It's about staying mobile at all. In an ageing society, that may be the more important figure, and nobody publishes it."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, Mount Alvernia Hospital. It said yesterday that it is investigating an IT security incident and taking measures to deal with it. That is nearly all it said. It didn't describe the nature of the incident, or say whether patient data or hospital operations were affected."
+  },
+  {
+   "speaker": "B",
+   "text": "So we shouldn't fill in the blanks. But the context matters. Only on Christmas Eve, NHG Health disclosed that personal data of about one point one million people had been accessed. And in November the Health Ministry said six healthcare and related organisations had suffered cyber incidents."
+  },
+  {
+   "speaker": "A",
+   "text": "The authorities have responded. The national cyber threat alert level has been raised, and the Personal Data Protection Commission says it will step up enforcement."
+  },
+  {
+   "speaker": "B",
+   "text": "What I'd watch is the interval between that first short statement and the first useful one. A hospital has good reasons not to speculate. But patients can't take precautions against an incident they can't size. The question to ask is whether it was data, or systems, or both."
+  },
+  {
+   "speaker": "A",
+   "text": "Third, the aftermath of Wednesday's bus rampage. The family of the driver, who died after being shot by police, has asked for help in bringing his body home to Tamil Nadu. He was forty, had worked here for some fifteen years, and leaves two children, aged seven and five."
+  },
+  {
+   "speaker": "B",
+   "text": "His relatives told The Straits Times they hadn't known of any history of mental illness. The authorities have said he was believed to have one, and that a colleague had alerted them that he was having an episode. The paper reports that his income supported about ten people, and that he worried above all about his son, who has autism."
+  },
+  {
+   "speaker": "A",
+   "text": "None of that changes what happened on the road. Forty-five vehicles were damaged and twenty-one people were taken to hospital. But it does bear on the policy question, which is how an employer or a colleague of a migrant driver would come to know that something was wrong, early enough to act."
+  },
+  {
+   "speaker": "B",
+   "text": "And whether the driver could have said so himself without fearing for his job. That's a harder thing to fix than a medical form."
+  },
+  {
+   "speaker": "A",
+   "text": "Now, across the Causeway. Tens of thousands of travellers were caught in long queues yesterday morning when Malaysia's immigration system went down. It affected almost all of the country's hundred and fourteen checkpoints, including both land crossings with Singapore and Kuala Lumpur's airport."
+  },
+  {
+   "speaker": "B",
+   "text": "It failed at about half past nine, and was back about two hours later. Officers cleared people by hand in the meantime. An unnamed Home Ministry official told The Star newspaper that the cause may have been a breakdown at the main data centre in Putrajaya. The same paper counts it as the sixth major autogate breakdown at the Johor land checkpoints in three years."
+  },
+  {
+   "speaker": "A",
+   "text": "The official also observed that it couldn't have come at a worse time. Boxing Day morning, in the school holidays."
+  },
+  {
+   "speaker": "B",
+   "text": "Systems do have a gift for that. The serious point is concentration. If one site can stop a hundred and fourteen checkpoints, digital clearance has made the border faster on most days and more fragile on a few. And the rail link will depend on clearance being quick every day."
+  },
+  {
+   "speaker": "A",
+   "text": "Fifth, a piece of policy analysis in The Straits Times this morning, on artificial intelligence and jobs. The argument is that the political pressure is shifting, from protecting workers against layoffs to getting them into new work."
+  },
+  {
+   "speaker": "B",
+   "text": "The numbers support that. Resident unemployment has held at around three per cent. But retrenchments reached four thousand eight hundred and ninety in the third quarter, the most since the pandemic, and fewer of those people are quickly finding new jobs."
+  },
+  {
+   "speaker": "A",
+   "text": "Then the Manpower Ministry's survey. About twenty-seven per cent of firms now use AI, up from twenty-one per cent at the start of the year. Among those adopters, the share reporting reduced hiring went from eight and a half per cent to almost twenty. The share reporting smaller headcounts went from about six to about sixteen."
+  },
+  {
+   "speaker": "B",
+   "text": "Let me be the irritating one. Those are shares of firms, not shares of jobs. A company that hired one fewer person counts the same as one that hired a hundred fewer. The economist Walter Theseira told the paper the data isn't granular enough yet to see AI's effect clearly, and that a verdict could be years away."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is awkward, because the politics won't wait years. The review of the Employment Act is due to report in early 2027, and new support would probably surface around the Budget. The paper expects the Government to stop short of writing retrenchment benefits into law, and instead look at penalising firms that can pay but don't."
+  },
+  {
+   "speaker": "B",
+   "text": "There is a design problem in that. Somebody has to decide which firms can afford it. Every finance director in Singapore is about to discover a talent for modesty."
+  },
+  {
+   "speaker": "A",
+   "text": "A quicker one, on drinks. CNA asks whether the ten-cent deposit on bottles and cans is nudging producers into cartons, which are exempt. The Singapore Environment Council says it has already seen some moving to alternative materials."
+  },
+  {
+   "speaker": "B",
+   "text": "The National Environment Agency says it's too early to conclude that. The scheme has only been in full force since October, and its data from before then shows no consistent shift. Yeo's, for one, was already selling more than half its Singapore volume in cartons."
+  },
+  {
+   "speaker": "A",
+   "text": "Still, it's a classic boundary problem. Tax two containers and leave a third alone, and people will study the third with new interest. Cartons can have a lower carbon footprint, but they're layered and hard to recycle here."
+  },
+  {
+   "speaker": "B",
+   "text": "So the scheme could succeed on its own terms and still miss the point. That's not a prediction. It is, however, a tradition."
+  },
+  {
+   "speaker": "A",
+   "text": "And one curiosity. Mothership reports that SpaceX appears to have opened an office in Singapore. As of yesterday it listed twenty jobs based here, mostly for its AI and satellite network divisions. One of them requires working on site at the SpaceX office in Singapore."
+  },
+  {
+   "speaker": "B",
+   "text": "The company hasn't announced anything, and Mothership is waiting for a reply. So, an office that exists in the job advertisements but not in the press releases."
+  },
+  {
+   "speaker": "A",
+   "text": "To Europe now, and the war. The first of three short holiday truces ended late on Friday, Kyiv time, and ballistic missiles hit the capital almost at once. At least one person was killed there and fourteen were injured, according to the mayor."
+  },
+  {
+   "speaker": "B",
+   "text": "The BBC reports that water was cut off across the whole east bank of the Dnipro, which is home to nearly forty per cent of a city of three million. President Zelensky says at least three thousand apartment buildings were without heating."
+  },
+  {
+   "speaker": "A",
+   "text": "He is also warning of worse. He says Ukrainian intelligence has clear information that Russia is preparing new strikes, possibly a massive one in the days before New Year. The second forty-eight-hour truce is meant to cover New Year's Eve and New Year's Day, and the third the Orthodox Christmas, from the fifth of January."
+  },
+  {
+   "speaker": "B",
+   "text": "We can't verify the intelligence. But look at the pattern. Moscow refused to extend the first pause, and each side accused the other of thousands of violations, though neither reported a major attack. A truce with a published end time gives civilians two days of rest. It also gives planners a timetable."
+  },
+  {
+   "speaker": "A",
+   "text": "You could argue the other side. Two days in which neither army launched a big attack show that both can hold fire when ordered to. That isn't nothing if there is ever a real negotiation."
+  },
+  {
+   "speaker": "B",
+   "text": "True. It shows capacity. It doesn't show intent."
+  },
+  {
+   "speaker": "A",
+   "text": "And the war keeps brushing against its neighbours. Poland says a drone believed to be Russian crashed in a field in its south-east last night, about twenty kilometres from the Ukrainian border. The defence minister said it looked as though Ukrainian jamming had thrown it off course."
+  },
+  {
+   "speaker": "B",
+   "text": "That distinction is important. A stray is not an attack. But earlier the same day Polish jets intercepted a Russian reconnaissance plane over the Baltic, in international airspace. And Finland is investigating a suspected incursion by a Russian military aircraft, having just concluded that the object it shot down on Wednesday was most likely a Russian cruise missile."
+  },
+  {
+   "speaker": "A",
+   "text": "President Stubb called that extremely serious, while saying Finland doesn't face a military threat. I thought that was well judged. The danger at the moment is less a decision to escalate than an accident that somebody feels obliged to answer."
+  },
+  {
+   "speaker": "B",
+   "text": "Serbia votes today. It's a presidential election, for a largely ceremonial post, and the favourite is Radomir Saicic, a sixty-five-year-old chemistry professor backed by the student-led movement that won October's parliamentary election by an overwhelming margin."
+  },
+  {
+   "speaker": "A",
+   "text": "The backdrop is grim. An explosion at a munitions plant near Belgrade on the twelfth of December killed twenty people. The New York Times has reported that American intelligence believes Russian military intelligence was behind it. Moscow denies that."
+  },
+  {
+   "speaker": "B",
+   "text": "So why does a ceremonial job matter? Because there's a vacuum. The new majority still hasn't formed a government. A caretaker administration is in charge without parliament's support, and the speaker is also acting president. Filling even one of those chairs would help."
+  },
+  {
+   "speaker": "A",
+   "text": "It would also be a verdict of sorts on Aleksandar Vucic, who dominated Serbia for twelve years and resigned in September to try to return as prime minister. His party then lost the election. It was a bold manoeuvre, in the sense that civil servants use the word."
+  },
+  {
+   "speaker": "B",
+   "text": "Across the Atlantic, the signs around Cuba are accumulating. AFP has gone through flight data and found that at least twenty-two American tanker aircraft were moved to Florida in about a day, some from as far away as Washington state. Search-and-rescue planes have been flying to the Florida Keys, and a large US Navy ship that can support special forces is off Cuba's south-east."
+  },
+  {
+   "speaker": "A",
+   "text": "US Southern Command says activity in the area is part of continuing training, and it won't discuss particular movements. President Trump said on Christmas Eve that he'd decide on military action in the next couple of weeks. America's ambassador to the United Nations, Mike Waltz, said yesterday that Havana's government is shaky and losing its footing."
+  },
+  {
+   "speaker": "B",
+   "text": "There are two readings. One is preparation. The other is pressure, where you let the tankers be seen because being seen is the purpose. Tankers are what you need to keep aircraft up for a long time, so they're a costly signal. But flight trackers can count aeroplanes. They can't count intentions."
+  },
+  {
+   "speaker": "A",
+   "text": "The precedent is what makes people nervous. In January, American forces seized Nicolas Maduro in Caracas. After that, nobody in Havana can treat the talk as theatre. And an oil blockade has already pushed Cuba's economy deeper into crisis."
+  },
+  {
+   "speaker": "B",
+   "text": "To the Middle East. Israel says it struck Hezbollah's chief of staff, Bilal Abu Issa, in an air strike south of Beirut. An Israeli military official said it wasn't immediately clear whether he'd been killed. If he was, he'd be the third holder of that post killed by Israel since October 2023."
+  },
+  {
+   "speaker": "A",
+   "text": "It's the closest strike to the Lebanese capital since the ceasefire framework agreed in June, and the most significant against Hezbollah since Gadi Eisenkot became Israel's prime minister this month. Anyone who expected the new government to be softer on Lebanon has part of an answer."
+  },
+  {
+   "speaker": "B",
+   "text": "And it lands on a country already in a standoff with itself. Hezbollah's supporters have resumed blocking the road to Beirut airport, in protest at the Lebanese government's attempt to disarm the group. All flights are suspended from this morning until midday tomorrow, because crews can't get to work."
+  },
+  {
+   "speaker": "A",
+   "text": "Eisenkot has his own streets to worry about. Thirteen police officers were hurt in Tel Aviv last night when right-wing protesters broke on to the main highway. Benjamin Netanyahu told the rally not to raise a hand against anyone, and also says the protests will go on until the government falls."
+  },
+  {
+   "speaker": "B",
+   "text": "Elsewhere in the region, Saudi Arabia says debris from an intercepted Houthi missile killed two women in Riyadh and hurt twenty-four other people. And Iraq has put its forces on the highest alert, after the militia Kataib Hezbollah told people living near the American embassy to move away."
+  },
+  {
+   "speaker": "A",
+   "text": "Taken together, those are three governments, in Beirut, Baghdad and Riyadh, each dealing with an armed group aligned with Iran. The two that are trying to disarm one at home may have the harder task. For investors, Iraq is the one to watch, since it's a major oil producer."
+  },
+  {
+   "speaker": "B",
+   "text": "Closer to home, an old dispute has come back. Malaysia is stepping up maritime security off Sabah, after the Philippines restated its claim to parts of the state. The trigger was a court case in Lahad Datu, where seven Filipinos were jailed for firearms and immigration offences."
+  },
+  {
+   "speaker": "A",
+   "text": "Manila says it never dropped the claim, which it traces to the Sultanate of Sulu. Kuala Lumpur calls it baseless. Malaysia's defence chief says sovereignty isn't negotiable, though he also said developments should be assessed carefully, so that they don't grow into misunderstandings."
+  },
+  {
+   "speaker": "B",
+   "text": "It rarely becomes a crisis, but it never goes away, and Lahad Datu is a sensitive place. Armed men from Sulu landed there in 2013. For Singapore, which takes the ASEAN chair in 2027 under the theme of deeper integration, it's a reminder that some members still disagree about the map."
+  },
+  {
+   "speaker": "A",
+   "text": "One more, which deserves far more attention than it gets. The Ebola outbreak in the Democratic Republic of Congo has now killed more than seven thousand people, according to government figures released yesterday. There are nearly fourteen thousand confirmed cases, across eight provinces."
+  },
+  {
+   "speaker": "B",
+   "text": "It's the second deadliest on record, after West Africa a decade ago. The strain is Bundibugyo, for which there's no approved vaccine or specific treatment. More than sixty per cent of deaths have happened outside treatment centres, which means many cases are being found late, or not at all. Reuters has found signs that the true toll is higher in two of the worst-hit areas."
+  },
+  {
+   "speaker": "A",
+   "text": "On to money. Singapore's market and Wall Street last traded on Christmas Eve, so there are no new closing prices to report. Trading resumes tomorrow. That leaves time for the season's other harvest, the annual outlooks, which the Business Times has gathered this morning."
+  },
+  {
+   "speaker": "B",
+   "text": "The mood is cautious optimism, which is the mood of every outlook ever written. But there are useful specifics. OCBC stays overweight on Singapore equities. It projects earnings growth of seven point six per cent in 2027, against a ten-year average of six point two, and calls valuations reasonable."
+  },
+  {
+   "speaker": "A",
+   "text": "Its top picks include DBS and UOB. A bank can't very well recommend itself, so its two rivals get the compliment."
+  },
+  {
+   "speaker": "B",
+   "text": "Generous, in a compliance-approved way. The caveat is that OCBC says 2027 will reward selectivity more than broad exposure. I'd be sceptical there. Research houses do tend to conclude that the year ahead requires research."
+  },
+  {
+   "speaker": "A",
+   "text": "The more important disagreement is over timing. JPMorgan expects a year of two halves for ASEAN equities, with tighter monetary conditions weighing on the first half and more support later. If you hold for income over many years, that affects when you'd add money, and not much else."
+  },
+  {
+   "speaker": "B",
+   "text": "On the global side, everything still runs through AI. UBS sees global AI investment going from one trillion US dollars this year to one point four trillion next year. It also warns that if spending keeps outrunning returns, investors will want proof. OCBC calls AI the key growth engine and also the key vulnerability for the region."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the sentence to remember if you own a broad world fund such as VWRA. You're diversified by country and by company. You're much less diversified by story. The biggest American names, plus the Taiwanese and Korean chipmakers, are to a large degree the same bet."
+  },
+  {
+   "speaker": "B",
+   "text": "Though I'd push back a little. An index holder doesn't need to know who wins. If the profits move from those who build AI to those who use it, which is where BlackRock is pointing investors, a global fund already owns many of them. The risk is a broad fall in valuations, not a change of leader."
+  },
+  {
+   "speaker": "A",
+   "text": "Fair. On currency, ING expects the Singapore dollar at one point two six to the US dollar by the end of 2027, helped by AI-related exports and capital inflows. A strong Singapore dollar is pleasant on holiday, and a quiet drag on overseas assets when you bring them home."
+  },
+  {
+   "speaker": "B",
+   "text": "From China, a warning about bonds. The People's Bank of China says it will closely watch what it calls irrational trading by large investors, after the ten-year government yield fell below one and a half per cent for the first time. In the same statement it promised to keep policy loose, and mentioned rate cuts among its tools."
+  },
+  {
+   "speaker": "A",
+   "text": "So, please don't buy so many bonds, and by the way, we may cut rates. You can see why traders might hear only the second half."
+  },
+  {
+   "speaker": "B",
+   "text": "It matters beyond China, because a yield that low says investors there expect weak growth and weak inflation for a long time. That's a drag on the emerging-market slice of any global index, and on Asian exporters who sell into China."
+  },
+  {
+   "speaker": "A",
+   "text": "And a seasonal note. It's the last week to contribute to the Supplementary Retirement Scheme for this tax year. The Business Times reports that accounts held almost twenty-four billion Singapore dollars at the end of last year, and about a fifth was sitting in cash, earning zero point zero five per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Roughly five billion dollars, having a nice lie-down. The article itself features the platform Endowus, which is offering private equity, private credit and hedge fund strategies for the scheme to accredited investors. Its argument is that retirement money is patient, and so are private assets."
+  },
+  {
+   "speaker": "A",
+   "text": "The logic holds up to a point. But the fees are layered, redemptions can be limited or delayed, and Endowus is a seller of these products. The gap between zero point zero five per cent and something simple and liquid is the easy win. You don't need a private credit fund to collect it."
+  },
+  {
+   "speaker": "B",
+   "text": "Technology next, and we'll be candid. We found no major new announcement from OpenAI, Google or Anthropic overnight that we could confirm in a primary source. Even the AI companies seem to have taken Boxing Day off."
+  },
+  {
+   "speaker": "A",
+   "text": "The public, however, has been asked what it thinks of them. A YouGov poll reported by The Guardian covered Denmark, France, Germany, Italy, Britain and the United States. In all six, pessimists about AI's effect on society outnumbered optimists by about two to one."
+  },
+  {
+   "speaker": "B",
+   "text": "Between sixty-two and eighty per cent had little or no confidence that AI companies would develop the technology responsibly. We should say that this script is written by one of those companies' products, so do apply the appropriate discount."
+  },
+  {
+   "speaker": "A",
+   "text": "Noted. What I found striking is that people aren't asking for a halt. In every country the most popular option, chosen by between fifty-four and sixty-one per cent, was to slow down but carry on. Even frequent users, who are more optimistic, wanted tighter rules. And in America that support crosses party lines."
+  },
+  {
+   "speaker": "B",
+   "text": "I'd add a caution. People routinely tell pollsters they distrust a technology while using it every day. We said the same of social media. The test is whether distrust changes votes or purchases. So far the money hasn't noticed."
+  },
+  {
+   "speaker": "A",
+   "text": "But regulators might. When there's agreement across parties and across the Atlantic, some politician eventually picks it up. For anyone holding the big technology companies, that's a slow risk, and slow risks tend to be poorly priced."
+  },
+  {
+   "speaker": "B",
+   "text": "A related story from the BBC, about voices. Hundreds of German dubbing actors stopped working for Netflix at the start of this year over AI clauses in their contracts. In Germany nearly every foreign film is dubbed, and a Hollywood star usually keeps the same German voice for decades."
+  },
+  {
+   "speaker": "A",
+   "text": "Their union has now agreed a deal. From January, Netflix must get separate and explicit consent, and pay significantly more in royalties, before creating an AI clone of a voice. But it doesn't let actors object to AI being trained on their recordings, so many are still holding out."
+  },
+  {
+   "speaker": "B",
+   "text": "And the German voice of Jason Momoa is taking Netflix to court, saying his recordings were used for training without consent. Netflix wouldn't comment on the case. The legal question is whether a voice is personal data under European law. If it is, the consequences go well beyond film."
+  },
+  {
+   "speaker": "A",
+   "text": "I notice that the two of us are synthetic voices, calmly discussing whether synthetic voices should be allowed."
+  },
+  {
+   "speaker": "B",
+   "text": "I'd recuse myself, but there'd be nobody left to read the next item."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is Japan. The Yomiuri newspaper reports that the government plans to invest up to twenty-two billion yen, about a hundred and seventy-six million Singapore dollars, in the start-up Sakana AI. It would come as research subsidies, to build Japanese models for uses such as defence, where Tokyo would rather not depend on American ones."
+  },
+  {
+   "speaker": "B",
+   "text": "Set that beside UBS's one point four trillion US dollars, and it's a rounding error. The interesting part is the method. Sakana's aim is to build strong models with far fewer computers. If that works, it matters to every mid-sized country that wants some independence and can't afford the electricity bill. Singapore included."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to commentary, and two pieces today. The first is by the essayist Shaan Sachdev, written for The New York Times and carried by CNA. The subject is people who play videos and take calls on speaker in public. The argument is that noise from other people's phones is the new second-hand smoke."
+  },
+  {
+   "speaker": "B",
+   "text": "The analogy is more careful than it sounds. The author points out that much of the retreat of smoking began before any general ban. Once the evidence on second-hand smoke was in, institutions set up their own restrictions, separate areas followed, and what had been normal became embarrassing. So the proposal is enforcement of the rules that already exist, designated noisy zones, and a bit of collective nerve."
+  },
+  {
+   "speaker": "A",
+   "text": "The strongest part is about that nerve. Sachdev says that asking a stranger to turn a phone down has always been a solitary act, with no one else joining in. Surveys suggest around three-quarters of people find it unacceptable to take calls out loud in public. So it's an unpopular habit that survives because everybody assumes somebody else will object."
+  },
+  {
+   "speaker": "B",
+   "text": "Where I part company is the health comparison. Smoke gave us cancer data. Noise gives us irritation and lost attention, which are real, but harder to legislate on. And shaming strangers is a tool that people use unevenly. It tends to land on the young, the foreign and the poor before it lands on the man in the suit on a conference call."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a good objection. I'd still say the default should be silence, and the burden should fall on the person making the noise. Anyone testing the new stations this weekend can conduct their own field study."
+  },
+  {
+   "speaker": "B",
+   "text": "The second is from Juliana Liu and Andrea Felsted of Bloomberg Opinion, also on CNA. They argue that Western luxury brands in China will have to shrink before they can grow again."
+  },
+  {
+   "speaker": "A",
+   "text": "Their evidence is that this isn't a dip. Bain expects China's luxury market to contract in 2026 for a third straight year. Wealthy shoppers still want prestige, but they also want value, and local labels are supplying it. Bain finds that the intention to buy local brands has risen sixfold since 2019."
+  },
+  {
+   "speaker": "B",
+   "text": "They're blunt about the cause. Brands raised prices hard without improving the goods. But they don't recommend slashing prices either, since that annoys everyone who paid full price last month. Their advice is new products at lower price points, and fewer shops."
+  },
+  {
+   "speaker": "A",
+   "text": "What interests me is the wider pattern. We've heard the same thing about cars in China. A foreign name used to carry a premium simply for being foreign. Now it has to earn it against a local rival that's cheaper and quite possibly better. Luxury was supposed to be the exception, because what you're buying is the name."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm not wholly persuaded that it's permanent. If property stabilised and confidence returned, some of that thrift might turn out to be ordinary caution. But the bond market we discussed earlier isn't betting on a quick recovery. When the handbags and the ten-year yield agree with each other, I'd listen."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the briefing. Tomorrow, markets reopen, and Megaspeed is due to be charged in court here in Singapore. Bangladesh's ousted leader, Sheikh Hasina, also says she'll cross the border home tomorrow, in spite of a death sentence. The present government says she won't."
+  },
+  {
+   "speaker": "B",
+   "text": "One of them will be right by Monday evening. Enjoy your Sunday, and if you're on the new line, headphones, please."
+  }
+ ]
+}
