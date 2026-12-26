@@ -129,6 +129,8 @@ def main():
         date = f.stem
         if date in done:
             continue
+        if CFG.get("tracks", {}).get(track_of(date), {}).get("publish") is False:
+            continue  # track switched off: its script stays in the repo, unvoiced
         s = json.loads(f.read_text())
         mp3 = Path(tempfile.gettempdir()) / f"{CFG['slug']}-{date}.mp3"
         print("voicing", date, flush=True)
