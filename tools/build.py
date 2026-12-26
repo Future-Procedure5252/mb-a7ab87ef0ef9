@@ -44,6 +44,8 @@ def label_title(stem, title):
     label = t.get("label")
     if not label:
         return title
+    if title.startswith(label):
+        return title
     for old in ("The Morning Briefing", "Morning Briefing"):
         if title.startswith(old):
             return label + title[len(old):]
@@ -129,8 +131,9 @@ def main():
         date = f.stem
         if date in done:
             continue
-        if CFG.get("tracks", {}).get(track_of(date), {}).get("publish") is False:
-            continue  # track switched off: its script stays in the repo, unvoiced
+        if (CFG.get("tracks", {}).get(track_of(date), {}).get("publish") is False
+                and not f.with_suffix(".mp3").exists()):
+            continue  # track not voiced here: publish only when its finished MP3 arrives
         s = json.loads(f.read_text())
         mp3 = Path(tempfile.gettempdir()) / f"{CFG['slug']}-{date}.mp3"
         print("voicing", date, flush=True)
