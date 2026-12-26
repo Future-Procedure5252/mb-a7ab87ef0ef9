@@ -4,9 +4,11 @@
 h1{font-size:20px;margin:0 0 16px}audio{width:min(90vw,420px)}</style></head><body><div>
 <h1 id="t">The Morning Briefing</h1><audio id="a" controls autoplay preload="auto"></audio></div>
 <script>
-const d=(location.hash.slice(1)||"").replace(/[^0-9-]/g,"");
+const d=(location.hash.slice(1)||"").replace(/[^0-9a-z-]/g,"");
 const a=document.getElementById("a");
 if(d){document.getElementById("t").textContent="The Morning Briefing, "+d;
+// A plain date falls back to that day's Muse-voiced Claude edition.
+if(/^\d{4}-\d\d-\d\d$/.test(d))a.addEventListener("error",()=>{a.src="audio/"+d+"-claude.mp3";a.play().catch(()=>{});},{once:true});
 a.src="audio/"+d+".mp3";
 a.play().catch(()=>{});}
 </script></body></html>
