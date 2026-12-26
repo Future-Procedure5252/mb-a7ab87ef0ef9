@@ -31,7 +31,8 @@
    "voices": {
     "A": "en-GB-LibbyNeural",
     "B": "en-GB-ThomasNeural"
-   }
+   },
+   "publish": false
   }
  }
 }
