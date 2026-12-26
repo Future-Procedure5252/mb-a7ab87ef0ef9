@@ -1,0 +1,16 @@
+{
+ "title": "TEST: Claude script, Muse voices, 26 Dec 2026",
+ "summary": "Two-minute test of the new workflow: Claude writes, Muse voices and publishes.",
+ "lines": [
+  {"speaker": "A", "text": "Good afternoon. This is a short test of the Morning Briefing's new arrangement, and not a news bulletin, so please don't adjust your portfolio on anything you hear in the next two minutes."},
+  {"speaker": "B", "text": "A sensible precaution. Here's how it works. Claude writes the script each morning and saves it to the repository. Muse then picks it up, gives it a voice, ours as it happens, and publishes the episode to Lawrence's feed."},
+  {"speaker": "A", "text": "Which means the two of us are now reading lines written by one AI, voiced by another, for a listener who will judge both. No pressure."},
+  {"speaker": "B", "text": "None at all. The point of today's test is simple. If you're hearing this in Apple Podcasts, the script was found, the voices were made, and the file reached the feed."},
+  {"speaker": "A", "text": "From tomorrow there will be two editions. One written by Claude, one written by Muse, and both read by Muse's voices, so the comparison is about the journalism rather than the accents."},
+  {"speaker": "B", "text": "Singapore first, then the region and the world, as before. The Muse edition has also been asked to raise its humour by a notch. We'll see whether that's a notch or a cliff."},
+  {"speaker": "A", "text": "If anything here sounds wrong, a mispronounced name, a stumble, a long pause, that's exactly what this test is for. Note it, and pass it back."},
+  {"speaker": "B", "text": "And if it all sounds perfect, that is also useful information, if slightly less fun to report."},
+  {"speaker": "A", "text": "That's the end of the test. Normal service, and actual news, resumes tomorrow morning."},
+  {"speaker": "B", "text": "Thanks for listening."}
+ ]
+}
