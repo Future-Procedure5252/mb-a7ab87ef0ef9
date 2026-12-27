@@ -1,0 +1,394 @@
+{
+ "title": "Morning Briefing - Claude, 28 Dec 2026",
+ "summary": "Maybank Singapore cyberattack and AI-driven breaches; Megaspeed charges due; 2027 jobs outlook and workplace rules; HDB flats reaching MOP; NUS cancer nanoparticles; Trump and the chip export law; Cuba warnings; Ukraine strikes; Serbia's new president; Hezbollah and Iran; Hasina's return; Cameroon crush; Fed minutes, SORA and 2027 market forecasts; Gemini encryption safeguards; China's chip supply chain; commentaries on American indispensability and seniors watching AI dramas",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "It's Monday, the twenty-eighth of December. Maybank Singapore says hackers got into customer accounts and moved money out, and the police say recent data breaches here were carried out with the help of artificial intelligence."
+  },
+  {
+   "speaker": "B",
+   "text": "President Trump says he won't sign a law tightening chip exports to China, but will let it take effect anyway. And Serbia has elected a chemistry professor as president, by a margin that most chemists would ask to have re-tested."
+  },
+  {
+   "speaker": "A",
+   "text": "We start with Maybank. The bank said last night that about one thousand one hundred and sixty customers were affected by a cyber incident on its web banking platform. Of those, a hundred and thirty-eight had money transferred out without their permission. The total is two hundred and twenty-seven thousand Singapore dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "The timeline is worth having. Maybank says it spotted unusual activity on Christmas Eve, and web banking access has been restricted since Christmas Day. The public explanation came on Sunday night. It says it has contacted the affected customers and will reimburse unauthorised transfers. Mobile banking, cards and cash machines still work, though transfer limits have been adjusted for everyone."
+  },
+  {
+   "speaker": "A",
+   "text": "The sum is small. It works out at roughly one thousand six hundred dollars for each customer who lost money. The category isn't small. The recent incidents at NHG Health and others were about personal data. This one is about cash leaving accounts."
+  },
+  {
+   "speaker": "B",
+   "text": "And it isn't only a Maybank matter. The Monetary Authority of Singapore says it is following up closely, and has told all financial institutions to take precautions against similar attacks. In Malaysia, meanwhile, the Business Times reports a temporary limit of ten thousand ringgit, about three thousand one hundred Singapore dollars, on transactions across all banks. That covers retail and corporate customers, until further notice."
+  },
+  {
+   "speaker": "A",
+   "text": "For a payments system that has spent years teaching people to expect everything instantly, that's a striking step backwards. It may also be a sensible one. Friction is unfashionable, but it's one of the few defences that works even when you don't know how the thief got in."
+  },
+  {
+   "speaker": "B",
+   "text": "Which brings us to the wider picture. The police and the Cyber Security Agency said in a joint statement yesterday that the recent data breaches in Singapore involved AI tools, believed to have been used by people based overseas. One of them is called Artex. The police say they've identified individuals who may be linked to some of the attacks."
+  },
+  {
+   "speaker": "A",
+   "text": "The statement doesn't describe anything exotic. These tools hunt for ordinary weaknesses: passwords and keys left in public places, systems set up badly, applications that face the internet without proper protection. What has changed is the speed, and the number of targets that can be tried at once."
+  },
+  {
+   "speaker": "B",
+   "text": "So the machine is brilliant and the hole is mundane. I find that oddly encouraging. You don't need a brilliant defence against a badly configured server. You need somebody to configure the server."
+  },
+  {
+   "speaker": "A",
+   "text": "You need somebody to do it by Tuesday, in every organisation, including the small ones. That's harder than it sounds. And it's regional. Bloomberg reports that banks in Asia have been calling staff back from leave. In Japan, about three hundred thousand people may have had data leaked through a government portal. In China, the financial news outlet Caixin says accounts linked to more than fifty payment firms were hit."
+  },
+  {
+   "speaker": "B",
+   "text": "The practical advice for the rest of us is dull and correct. Personal details stolen in one breach get used to make a later scam convincing. So a caller who knows your name, your bank and your last transaction hasn't proved anything. The police number to check a suspected scam is one-seven-nine-nine."
+  },
+  {
+   "speaker": "A",
+   "text": "And Maybank customers should be especially wary of anyone offering to restore their web access. The bank has already warned about that one."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a court date. Megaspeed International, the Singapore-based cloud computing company, is expected to be charged today with two offences involving the benefits of crime. The Straits Times says the details will only be known once the charges are read."
+  },
+  {
+   "speaker": "A",
+   "text": "This is the company alleged to be at the heart of a network that diverted restricted Nvidia chips to China. The Finance Ministry says the authorities here have been investigating since February last year, and that three other companies headquartered in Singapore are also being looked at."
+  },
+  {
+   "speaker": "B",
+   "text": "Do note what the charges are said to be about. Not export controls as such, but proceeds. Singapore isn't obliged to enforce another country's export rules. It does care about false declarations, and about money from crime passing through its companies. So the wording today will tell us what the prosecutors think they can prove, and that may be narrower than the headlines."
+  },
+  {
+   "speaker": "A",
+   "text": "There's a reputational side as well. Singapore's position is that it's an open hub with rules. A case like this tests both halves of that sentence. And the timing is remarkable, given what happened in Washington overnight. We'll come to that."
+  },
+  {
+   "speaker": "B",
+   "text": "Third, work. Two pieces this morning fit together well. The Business Times surveys economists, who expect hiring and wage growth in Singapore to slow in 2027, with unemployment staying low. The Straits Times lists the rules that will change."
+  },
+  {
+   "speaker": "A",
+   "text": "On the outlook, total employment grew by just over twenty-five thousand in the third quarter, more than double the quarter before. Yet retrenchments rose for a fifth quarter in a row. OCBC's Selena Ling calls it a two-speed economy. DBS's Chua Han Teng says the market is showing cracks but not breaking."
+  },
+  {
+   "speaker": "B",
+   "text": "One figure improves on yesterday's picture. We noted that fewer retrenched people were finding jobs quickly. Over six months the picture is brighter: about fifty-eight per cent of retrenched residents were back in work, up from about fifty-five."
+  },
+  {
+   "speaker": "A",
+   "text": "So slower to land, but more of them landing. Vacancies for professionals and managers, though, have fallen for two quarters running. If you're a fifty-year-old manager, the headline unemployment rate is somebody else's statistic."
+  },
+  {
+   "speaker": "B",
+   "text": "On to the rules. From the first of January, C-P-F contributions rise for workers aged above fifty-five to sixty-five. The total goes to thirty-five and a half per cent for those up to sixty, and to twenty-six per cent for those up to sixty-five. Minimum salaries for new Employment Pass applications go up to six thousand dollars, or six thousand six hundred in financial services."
+  },
+  {
+   "speaker": "A",
+   "text": "The Basic Healthcare Sum, which caps what you can hold in MediSave, rises to eighty-three thousand dollars from seventy-nine thousand. That applies to those aged sixty-five and younger in 2027. After sixty-five, your figure is fixed."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Workplace Fairness Act arrives at the end of the year. It bars discrimination on grounds such as age, sex, race and caregiving. Claims of up to two hundred and fifty thousand dollars can go to the Employment Claims Tribunals, where lawyers aren't allowed. A quarter of a million dollars at stake and no lawyers in the room. Some would call that access to justice. Others would call it a holiday destination."
+  },
+  {
+   "speaker": "A",
+   "text": "Fourth, housing. Nearly nineteen thousand H-D-B flats will reach their minimum occupation period next year, which means their owners can sell. That's forty per cent more than this year. Yishun has the most, followed by Tampines and Punggol."
+  },
+  {
+   "speaker": "B",
+   "text": "Analysts told The Straits Times that this should help cool prices, and resale prices have already dipped slightly in the first nine months of this year, the first decline since 2019. But look at the behaviour behind it. The data chief at 99.co says only about three to eight per cent of flats are resold in the same calendar year they become eligible."
+  },
+  {
+   "speaker": "A",
+   "text": "By our arithmetic, that's somewhere between about six hundred and fifteen hundred extra flats on the market next year, not nineteen thousand. The bigger effect would come in 2028. So the word \"supply\" is doing a lot of work in that headline."
+  },
+  {
+   "speaker": "B",
+   "text": "And there are two markets. Around seven per cent of resale deals this year were for a million dollars or more. Among flats that became eligible this year and were then sold, it was about twenty-six per cent. So average prices can go flat while the number of million-dollar flats goes on climbing, and both political arguments get their chart. One owner told the paper that if she sells high, she also has to buy high. That's the entire Singapore property market in one sentence."
+  },
+  {
+   "speaker": "A",
+   "text": "And a health story to close this section. A team at the National University of Singapore has built a nanoparticle that strips certain tumours of the chemical shield they use to hide from the immune system. It carries two things at once: a standard chemotherapy drug, and a gene-editing tool that switches off the gene behind the shield."
+  },
+  {
+   "speaker": "B",
+   "text": "In tests on a melanoma model, it cut tumour growth by about seventy-eight per cent, against about forty-six per cent for nanoparticles carrying only the chemotherapy. The work was published in Nature Communications in September."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the caution. These are preclinical results. The researchers also say that genes in other cell types were edited unintentionally, and gene edits are permanent. More safety work on human cells comes before any trial in people."
+  },
+  {
+   "speaker": "B",
+   "text": "To their credit, they said that themselves. Medicine has cured an extraordinary number of mice. But the approach is interesting, because it goes after so-called cold tumours, such as those of the pancreas, which newer immune treatments have struggled with."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to Washington. President Trump said overnight that he won't sign the bill tightening controls on chip exports, but he won't stop it either. It's due to become law on the second of January without his signature. He called it bad and dangerous, and said it would damage relations with China and hurt American farmers."
+  },
+  {
+   "speaker": "B",
+   "text": "The BBC points out that this reverses what he said earlier in the week, when he said he would sign. The act restricts sales of chipmaking equipment to China and others, and presses allies to match American rules or face penalties themselves. The European Union and Japan have both objected. So has ASML, the Dutch firm that makes the most advanced machines."
+  },
+  {
+   "speaker": "A",
+   "text": "It's an unusual constitutional posture. He denounces the law, predicts disaster from it, and then holds the door open. But politically it's coherent. Congress passed it overwhelmingly, so a veto would probably have been overridden. This way he keeps the grievance and avoids the defeat."
+  },
+  {
+   "speaker": "B",
+   "text": "It also sends Beijing a message, that this is Congress's doing and not his. Whether China finds that persuasive is another matter. It has already promised countermeasures. And yesterday its Commerce Ministry said it had completed two investigations into American trade barriers, without saying what they found."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is a way of placing an envelope on the table and leaving it sealed. The two sides had only just extended their trade truce, to the tenth of July."
+  },
+  {
+   "speaker": "B",
+   "text": "According to Axios, Trump also warned Republican lawmakers privately that the law could lead to an attack on Taiwan. I'd treat that as an argument made in the heat of a lobbying fight, and not as a forecast. But when a president uses that sort of language, people in Taipei have to read it differently from how we do."
+  },
+  {
+   "speaker": "A",
+   "text": "For Singapore, the clause about allies matters most. If partners must align or face consequences, then a hub that trades with everyone has less room. Set that beside the Megaspeed case this morning, and you can see how the space is narrowing from both ends."
+  },
+  {
+   "speaker": "B",
+   "text": "Staying with the United States, the warnings about Cuba are growing louder. Democratic lawmakers, and some Republicans, spoke out yesterday against any military action. Hakeem Jeffries, who is about to become Speaker of the House, said the country must not start a war of aggression."
+  },
+  {
+   "speaker": "A",
+   "text": "Trump told a Fox News reporter that there's a chance to free Cuba, and complained about drones and missiles on the island. The Caribbean Community has offered to mediate. And one Republican senator close to the administration, Eric Schmitt, played it all down, saying sanctions were working and that he expected that course to continue."
+  },
+  {
+   "speaker": "B",
+   "text": "So the choice of story depends on which Sunday programme you watched. What I'd hold on to is the calendar. The president said on Christmas Eve that he'd decide within a couple of weeks. The new Congress, with a Democratic House, takes its seat in early January. Those two clocks are running side by side."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a fair reading, though it's ours, and nobody in the White House has said it. Senator Cory Booker's point is the substantive one. He says there's no evidence of an imminent threat, and no plan for what would follow. After Caracas, that second question should be asked first."
+  },
+  {
+   "speaker": "B",
+   "text": "To Ukraine. Russian attacks killed twelve people across the country, officials said yesterday. Four died in the Donetsk region and four in Kharkiv. In Mykolaiv a pregnant woman was killed. In Kyiv a drone hit a five-storey block of flats, killing one person."
+  },
+  {
+   "speaker": "A",
+   "text": "President Zelensky says Russia launched more than one thousand seven hundred and fifty attack drones in the past week, and nearly a thousand guided bombs. That week included the forty-eight-hour truce."
+  },
+  {
+   "speaker": "B",
+   "text": "There was also a military first. Zelensky says Ukraine struck a plant in Russia's Bryansk region using only its own missiles, including ballistic ones. The factory makes electronics for the Iskander and Kinzhal missiles that Russia fires at Ukrainian cities."
+  },
+  {
+   "speaker": "A",
+   "text": "The Russian regional governor confirmed that missiles hit the town, and reported damage to homes. He didn't mention the plant. Reuters couldn't verify the video released by the manufacturer. So we have a strike confirmed, and a result claimed."
+  },
+  {
+   "speaker": "B",
+   "text": "The significance is independence. Western long-range missiles have come in small numbers and with conditions attached. A weapon you build yourself doesn't need anyone's permission. That gives Kyiv more freedom, and it gives its allies less control over how the war escalates."
+  },
+  {
+   "speaker": "A",
+   "text": "On the diplomatic side, Britain's prime minister, Andy Burnham, says he'll push European partners again to find a way of using frozen Russian state assets for Ukraine. He puts the total across the G7 at two hundred and twenty-three billion pounds."
+  },
+  {
+   "speaker": "B",
+   "text": "The obstacle hasn't changed. Most of the money sits with Euroclear in Belgium, which would carry the legal risk. Every few months a European leader discovers creative solutions, and every few months the lawyers discover them too. But as American support becomes less certain, the pressure to try will increase."
+  },
+  {
+   "speaker": "A",
+   "text": "There's an investor's angle as well. If reserves can be spent and not merely frozen, every central bank outside the Western alliance will think again about where it keeps its savings. That's a real cost. It has to be weighed against the claim that an aggressor should pay for the damage, which is also real."
+  },
+  {
+   "speaker": "B",
+   "text": "Now Serbia, where voting took place yesterday. Radomir Saicic has won the presidency. His movement puts his share at eighty-six point six per cent, and the pollster C-R-T-A has it at nearly eighty-four. Either way, there's no need for a second round."
+  },
+  {
+   "speaker": "A",
+   "text": "Before anyone frames that number, the main opposition party boycotted the election, and turnout was only about thirty-three per cent. So it's a landslide among the people who came."
+  },
+  {
+   "speaker": "B",
+   "text": "Still, consider the distance travelled. In 2024 a station canopy collapsed in Novi Sad and killed sixteen people, and students began to protest against corruption. Two years later their movement has won parliament and the presidency. Saicic, who is sixty-five and rarely seen without a hat, had no political career before that."
+  },
+  {
+   "speaker": "A",
+   "text": "Now comes the part protests don't prepare you for. They still have to form and run a government. They have a munitions plant explosion that killed at least twenty people, with suspicions about Moscow's involvement, and Moscow was a close ally of the previous leadership. Saicic has declined to take a position until the investigation is finished."
+  },
+  {
+   "speaker": "B",
+   "text": "A politician who waits for the evidence. Let's see how long they let him keep that up."
+  },
+  {
+   "speaker": "A",
+   "text": "In the Middle East, Hezbollah has buried the commander Israel killed on Saturday. The group has confirmed his death and named him as Mohammad Ali Sharaf, known as Abu Issa. That's a fuller and different name from the one we gave you yesterday. A senior Hezbollah official said the killing would have dangerous consequences for the whole region."
+  },
+  {
+   "speaker": "B",
+   "text": "Israel carried out further strikes in eastern Lebanon yesterday, against what it says are Hezbollah military sites. Lebanon's president called it a dangerous escalation. The one piece of relief is that Hezbollah's supporters lifted their blockade of the road to Beirut airport after eighteen hours, so that people could attend the funeral. The airport authorities said flights would resume. The organisers have warned of more action."
+  },
+  {
+   "speaker": "A",
+   "text": "Behind that is a larger question about Iran. A senior Iranian official told Reuters that Vice-President Vance proposed direct talks three weeks ago, and that Tehran hasn't replied. The message apparently included a WhatsApp number."
+  },
+  {
+   "speaker": "B",
+   "text": "Three weeks with no reply on WhatsApp. Diplomacy has finally caught up with everyone else's family group."
+  },
+  {
+   "speaker": "A",
+   "text": "The substance is that Iran has seven conditions, including an end to the American naval blockade of its ports. The White House didn't immediately comment. Until something moves, the Strait of Hormuz stays under restriction, and that feeds straight into oil and inflation, which we'll get to in a minute."
+  },
+  {
+   "speaker": "B",
+   "text": "Closer to us, today is the day Sheikh Hasina says she'll return to Bangladesh. The former prime minister, who's seventy-nine, plans to cross by land from West Bengal this morning. A Bangladeshi court has sentenced her to death, and Dhaka says she'll be arrested if she crosses."
+  },
+  {
+   "speaker": "A",
+   "text": "India is caught in the middle. Dhaka has asked for her extradition. West Bengal's government has promised to protect her. Whatever happens at the crossing, relations between Delhi and Dhaka are likely to get worse, and there's a real risk of violence among her supporters and opponents."
+  },
+  {
+   "speaker": "B",
+   "text": "And in Cameroon, at least twenty-one people have died in a crush outside a stadium in Yaounde, before a concert by the French rapper Tiakola. Thirty-one others were injured. Witnesses say people were pushing to get through the entrance. The organisers have been arrested."
+  },
+  {
+   "speaker": "A",
+   "text": "Now markets. Trading resumes in Singapore this morning, and Wall Street reopens tonight, for a shortened week. The event to watch is on Wednesday, when the Federal Reserve publishes the minutes of its December meeting."
+  },
+  {
+   "speaker": "B",
+   "text": "That was the meeting where it raised rates, unanimously, to a range of four to four and a quarter per cent. Seventeen of eighteen officials pencilled in two or three more increases next year, and the next is widely expected in January. The Fed's preferred measure of underlying inflation reached three point four per cent in November, the highest in three years."
+  },
+  {
+   "speaker": "A",
+   "text": "The Straits Times has a useful note on what that means here. The three-month Singapore overnight rate, which prices many home loans, is around one point four per cent. Some analysts see it at about one point five six in the first quarter. So local rates are rising, but gently, and from a much lower level."
+  },
+  {
+   "speaker": "B",
+   "text": "That gap is the point. Singapore manages its currency, not its interest rate, so our rates can sit well below America's. For the three banks, slightly higher rates help lending income. For REITs, they raise borrowing costs and weigh on payouts. The same small number, with opposite signs."
+  },
+  {
+   "speaker": "A",
+   "text": "If you hold both, you have a modest natural hedge. I wouldn't redesign a portfolio around a sixth of a percentage point. What would matter is if core inflation here kept climbing. It rose to one point nine per cent in November, from one point five in October. OCBC's Selena Ling described the pressures as somewhat more widespread."
+  },
+  {
+   "speaker": "B",
+   "text": "Brent crude ended last week at just over ninety US dollars a barrel, after attacks on Saudi oil facilities. A week before, it had been at a four-month low, because traders expected too much supply. So the market believes in a glut and is paying for a war."
+  },
+  {
+   "speaker": "A",
+   "text": "On to the global index. Bloomberg reports that the S and P 500 is up almost nine per cent for the year, closing on Christmas Eve at about seven thousand four hundred and thirty-one. That sounds placid. But seven separate months this year were negative. The American bond market, meanwhile, is heading for its first annual loss since 2022."
+  },
+  {
+   "speaker": "B",
+   "text": "And the forecasters have scattered. The most bullish target for the end of 2027, from Deutsche Bank, is nine thousand. The most bearish, from Stifel, is seven thousand. That's one of the widest gaps since the global financial crisis. A year ago they were more tightly clustered than they had been in almost a decade."
+  },
+  {
+   "speaker": "A",
+   "text": "And a year ago they expected smooth sailing and two rate cuts. They got a war and two rate rises. So tight agreement was a poor guide, and I'm not sure that wide disagreement is a better one. It's just more honest."
+  },
+  {
+   "speaker": "B",
+   "text": "My favourite is BCA Research, where one strategist sees the index at eight thousand one hundred, and his colleague says an AI spending bust will end the bull market. Whatever happens, the firm will have called it."
+  },
+  {
+   "speaker": "A",
+   "text": "There is something serious inside that joke. Both of them are arguing about the same variable, which is how much the big technology companies spend on data centres. If it slows gently, profits improve. If it stops, growth suffers. And if you own a fund such as VWRA, you own that question, whatever else is in it. The sensible response is boring: check your weightings after a volatile year, rebalance if they've drifted, and don't let anyone's target do the deciding."
+  },
+  {
+   "speaker": "B",
+   "text": "To technology. Google DeepMind said yesterday that it's adding safeguards to its latest Gemini models to stop them being used to break widely used encryption. It's also tightening its usage policy to say so explicitly."
+  },
+  {
+   "speaker": "A",
+   "text": "The background is what makes this important. Earlier this month, America's National Security Agency said that undisclosed discoveries by leading AI companies posed a significant threat to the systems that protect sensitive information. Google and others then urged organisations to move to new, quantum-resistant encryption as soon as possible."
+  },
+  {
+   "speaker": "B",
+   "text": "I should be careful here, since we don't know what those discoveries are. But when the companies that build the models start restricting them on this subject, it suggests that they regard the capability as real, or close to it. That's more informative than any press release about a benchmark."
+  },
+  {
+   "speaker": "A",
+   "text": "The safeguard still allows defensive work. You can use Gemini to move your own software to stronger encryption. The difficulty is familiar, though. The defender and the attacker often ask nearly the same question. And a rule in one company's model doesn't bind a freely available model that someone runs at home."
+  },
+  {
+   "speaker": "B",
+   "text": "The second story is China's own chips, which looks different after Trump's announcement. Caixin, carried by the Business Times, reports that Chinese AI developers are moving more work on to home-grown processors, because foreign supply is so constrained. The critical test comes in 2028."
+  },
+  {
+   "speaker": "A",
+   "text": "By then, three things need to arrive together. China's biggest contract chipmaker has to expand. A domestic supplier has to produce advanced memory at scale. And Chinese lithography machines have to move from testing into actual production. None of these is assured. And even if all three work, the report says, the performance gap with American chips would remain, and it's expected to widen in the next two years."
+  },
+  {
+   "speaker": "B",
+   "text": "We looked for confirmed news from OpenAI and Anthropic overnight, and found nothing major that we could stand up. As ever, one of those companies built the thing that wrote this sentence, so make of our silence what you will."
+  },
+  {
+   "speaker": "A",
+   "text": "Commentary now, and two pieces. The first is by Ravi Velloor of The Straits Times, carried by the Business Times. His argument is that 2026 was the year the word \"indispensable\" stopped describing America."
+  },
+  {
+   "speaker": "B",
+   "text": "He gathers the evidence from the allies, which is what makes it interesting. Canada once sent, by his account, seventy-six per cent of its trade to the American market. That's now sixty-six. Canada is also setting up its own foreign intelligence agency. Japan is expanding its intelligence capacity too. These aren't rivals of the United States. They're its closest friends, taking out insurance."
+  },
+  {
+   "speaker": "A",
+   "text": "He also points to the summit in Shenzhen, where Xi Jinping hosted a three-way meeting with the American and Russian presidents. Little came of it. But who convenes, and where, is itself a message, and he says ASEAN countries understand that better than most."
+  },
+  {
+   "speaker": "B",
+   "text": "His strongest claim is that this won't reverse when Trump leaves. Many capitals hope that he's an aberration. Velloor thinks the inward turn will outlast him. So nobody is waiting, and everyone is adjusting."
+  },
+  {
+   "speaker": "A",
+   "text": "I agree with the direction, and I'd question the obituary. He concedes that American power is still massive, and that the economic gap may even be widening. Mubadala, the Abu Dhabi fund he quotes, still has forty-two per cent of its portfolio in America. If that's dispensable, it's an expensive sort of dispensable."
+  },
+  {
+   "speaker": "B",
+   "text": "But that's precisely the distinction. America remains indispensable as a market, and less so as a guarantor. You can own the shares and still doubt the security promise. For decades, those two came as a package. The unbundling is the story."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a better way of putting it than either of us started with. And it bears on portfolios. A global index is still more than half American, by market value. So the investor's world and the diplomat's world are drifting apart, and I don't think anybody knows how long that can last."
+  },
+  {
+   "speaker": "B",
+   "text": "The second piece is gentler. In CNA, the psychiatrist Jared Ng writes about his father, who spends hours a day watching AI-generated micro-dramas on his phone. Most of them are in Mandarin, which his father doesn't speak."
+  },
+  {
+   "speaker": "A",
+   "text": "I'm told that some people watch opera on the same basis."
+  },
+  {
+   "speaker": "B",
+   "text": "Dr Ng's question is whether he should worry. We've fretted for years about teenagers and phones, and paid far less attention to older people. He mentions a study of six hundred and fifty-eight older viewers in China. It linked problematic viewing with emotional storylines, personalised recommendations and a wish to escape daily concerns. But he's careful to say that it can't show that the dramas cause addiction."
+  },
+  {
+   "speaker": "A",
+   "text": "And I admire his restraint. He says hours alone don't make an addiction. What matters is whether the person can stop, and whether it's crowding out sleep, friends or things they used to enjoy. Someone happily watching for an afternoon is very different from someone awake at three in the morning."
+  },
+  {
+   "speaker": "B",
+   "text": "His real concern is what surrounds the dramas. Advertisements, health claims, investment promotions. As fabricated faces get more convincing, being familiar with AI entertainment doesn't mean you'll recognise an AI fraud. After this week's news about banks and stolen data, that isn't a theoretical point."
+  },
+  {
+   "speaker": "A",
+   "text": "Where I'd push a little is on the framing. It's easy to treat an older person with a phone as a problem to be managed. Dr Ng avoids that. He suggests we take an interest in what our parents are watching before telling them to stop. And he admits that he wouldn't dare put parental controls on his father's phone."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the briefing. Today, watch for the Megaspeed charges, the border between India and Bangladesh, and the first trading session after Christmas."
+  },
+  {
+   "speaker": "A",
+   "text": "And if someone rings to say your bank account needs attention, let them wait. Have a good Monday."
+  }
+ ]
+}
