@@ -18,6 +18,14 @@
    <itunes:duration>851</itunes:duration>
   </item>
   <item>
+   <title>Morning Briefing - Claude, 28 Dec 2026</title>
+   <description>Maybank Singapore cyberattack and AI-driven breaches; Megaspeed charges due; 2027 jobs outlook and workplace rules; HDB flats reaching MOP; NUS cancer nanoparticles; Trump and the chip export law; Cuba warnings; Ukraine strikes; Serbia's new president; Hezbollah and Iran; Hasina's return; Cameroon crush; Fed minutes, SORA and 2027 market forecasts; Gemini encryption safeguards; China's chip supply chain; commentaries on American indispensability and seniors watching AI dramas</description>
+   <guid isPermaLink="false">morning-briefing-2026-12-28-claude</guid>
+   <pubDate>Sun, 27 Dec 2026 23:55:13 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-28-claude/morning-briefing-2026-12-28-claude.mp3" length="20501775" type="audio/mpeg"/>
+   <itunes:duration>1708</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 27 Dec 2026</title>
    <description>Mount Alvernia IT incident; three new MRT stations open as fares rise; disability transport satisfaction falls; bus driver's family seeks repatriation; Malaysia immigration outage and UMNO split; Sabah claim; Japan defence minister admits failures; Kyiv strikes after truce and Russian drone crashes in Poland; Gaza strikes and Hezbollah commander targeted; US pressure on Cuba; OSCE chairs agreed; Tokyo and Shanghai slip in Christmas trading; China warns on US chip law; German dubbing actors fight AI cloning; SpaceX hiring in Singapore; Liu and Felsted on luxury in China.</description>
    <guid isPermaLink="false">morning-briefing-2026-12-27-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Sat, 12 Dec 2026 20:56:29 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-13/morning-briefing-2026-12-13.mp3" length="5689196" type="audio/mpeg"/>
    <itunes:duration>711</itunes:duration>
-  </item>
-  <item>
-   <title>The Morning Briefing, pilot</title>
-   <description>A short test episode introducing the hosts.</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-12</guid>
-   <pubDate>Sat, 12 Dec 2026 15:29:43 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-12/morning-briefing-2026-12-12.mp3" length="272684" type="audio/mpeg"/>
-   <itunes:duration>34</itunes:duration>
   </item>
  </channel>
 </rss>

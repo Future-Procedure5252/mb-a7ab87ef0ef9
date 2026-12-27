@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "title": "The Morning Briefing, pilot",
-  "summary": "A short test episode introducing the hosts.",
-  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-12/morning-briefing-2026-12-12.mp3",
-  "bytes": 272684,
-  "seconds": 34,
-  "pub": "Sat, 12 Dec 2026 15:29:43 +0000"
- },
- {
   "date": "2026-12-13",
   "title": "The Morning Briefing, 13 Dec 2026",
   "summary": "STI and bank sell-off; Trump cites Singapore on drugs; Desmond Choo in Vietnam; Taiwan and Korea plunge; Thailand no-confidence vote; Cambodia ruling; Ukraine holiday truce; Eisenkot takes office in Israel; Cyprus crossings; Fed hike and market week; OpenAI targets and AI financing doubts; RISC-V ISO standard",
@@ -241,6 +232,15 @@
   "bytes": 10002447,
   "seconds": 833,
   "pub": "Sat, 26 Dec 2026 23:33:32 +0000"
+ },
+ {
+  "date": "2026-12-28-claude",
+  "title": "Morning Briefing - Claude, 28 Dec 2026",
+  "summary": "Maybank Singapore cyberattack and AI-driven breaches; Megaspeed charges due; 2027 jobs outlook and workplace rules; HDB flats reaching MOP; NUS cancer nanoparticles; Trump and the chip export law; Cuba warnings; Ukraine strikes; Serbia's new president; Hezbollah and Iran; Hasina's return; Cameroon crush; Fed minutes, SORA and 2027 market forecasts; Gemini encryption safeguards; China's chip supply chain; commentaries on American indispensability and seniors watching AI dramas",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-28-claude/morning-briefing-2026-12-28-claude.mp3",
+  "bytes": 20501775,
+  "seconds": 1708,
+  "pub": "Sun, 27 Dec 2026 23:55:13 +0000"
  },
  {
   "date": "2026-12-28-muse",
