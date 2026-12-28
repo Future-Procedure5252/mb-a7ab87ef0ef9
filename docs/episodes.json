@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "title": "The Morning Briefing, 14 Dec 2026",
-  "summary": "G20 in Miami with PM Wong; Sgcarmart data breach; Ukraine bus strike and holiday truces; data centre green rules; mpox high; Kashkari on AI bubble; Anthropic joins Nasdaq 100; OpenAI device delay; commentary on toxic stars and the Ganges treaty",
-  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-14/morning-briefing-2026-12-14.mp3",
-  "bytes": 4847660,
-  "seconds": 605,
-  "pub": "Sun, 13 Dec 2026 23:47:19 +0000"
- },
- {
   "date": "2026-12-15",
   "title": "The Morning Briefing, 15 Dec 2026",
   "summary": "Singapore at the G20 amid US tariff threat; vape importer jailed; Singaporeans hurt in Bangkok ferry crash; Russia sets holiday ceasefire dates; UK blames FSB for energy cyber attack; Serbia blast toll; US stopgap and defence bill fight; S&P 500 back in correction; Anthropic shares and Nasdaq-100 entry; commentary on G20 invite versus tariffs.",
@@ -241,6 +232,15 @@
   "bytes": 10224495,
   "seconds": 851,
   "pub": "Sun, 27 Dec 2026 23:37:42 +0000"
+ },
+ {
+  "date": "2026-12-29-claude",
+  "title": "Morning Briefing - Claude, 29 Dec 2026",
+  "summary": "Megaspeed charges; Mount Alvernia breach, Maybank queues and StanChart outage; MediShield Life overseas suspension; November factory output; US strikes on Cuba; Putin's regret to Finland; Ukraine truces and Russian LNG ban; Hasina turned back; markets, record US goods deficit and idle SRS cash; AI researchers' sworn statements; chatbots and medical advice; CXMT delisted; commentaries on Cuba and small states, Asia's AI-led escape, and AI safety",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-29-claude/morning-briefing-2026-12-29-claude.mp3",
+  "bytes": 19847439,
+  "seconds": 1653,
+  "pub": "Mon, 28 Dec 2026 23:55:46 +0000"
  },
  {
   "date": "2026-12-29-muse",

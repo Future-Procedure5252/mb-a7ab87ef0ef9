@@ -18,6 +18,14 @@
    <itunes:duration>886</itunes:duration>
   </item>
   <item>
+   <title>Morning Briefing - Claude, 29 Dec 2026</title>
+   <description>Megaspeed charges; Mount Alvernia breach, Maybank queues and StanChart outage; MediShield Life overseas suspension; November factory output; US strikes on Cuba; Putin's regret to Finland; Ukraine truces and Russian LNG ban; Hasina turned back; markets, record US goods deficit and idle SRS cash; AI researchers' sworn statements; chatbots and medical advice; CXMT delisted; commentaries on Cuba and small states, Asia's AI-led escape, and AI safety</description>
+   <guid isPermaLink="false">morning-briefing-2026-12-29-claude</guid>
+   <pubDate>Mon, 28 Dec 2026 23:55:46 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-29-claude/morning-briefing-2026-12-29-claude.mp3" length="19847439" type="audio/mpeg"/>
+   <itunes:duration>1653</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 28 Dec 2026</title>
    <description>Maybank Singapore cyber breach and AI tools in data breaches; nearly 19,000 HDB flats reach MOP in 2027; condo package ruling; Malaysia BN stays after King's decree; Taiwan condemns China maritime operations; Hokkaido snow strands 3,900; Queensland cyclone forecast; Ahmad's Fried Chicken closes; Serbia student movement wins presidency; Ukraine claims domestic-missile strike; Israel strikes Lebanon; US lawmakers warn on Cuba; London rejects border-poll basis; China withholds trade-probe findings, industrial profit growth slows; SMFG plans Yes Bank majority; Fed minutes and January hike risk; Trump lets chip law take effect unsigned; Google Gemini safeguards; Anthropic outage; Stiglitz on 2027 turmoil.</description>
    <guid isPermaLink="false">morning-briefing-2026-12-28-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Mon, 14 Dec 2026 23:00:35 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-15/morning-briefing-2026-12-15.mp3" length="6755180" type="audio/mpeg"/>
    <itunes:duration>844</itunes:duration>
-  </item>
-  <item>
-   <title>The Morning Briefing, 14 Dec 2026</title>
-   <description>G20 in Miami with PM Wong; Sgcarmart data breach; Ukraine bus strike and holiday truces; data centre green rules; mpox high; Kashkari on AI bubble; Anthropic joins Nasdaq 100; OpenAI device delay; commentary on toxic stars and the Ganges treaty</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-14</guid>
-   <pubDate>Sun, 13 Dec 2026 23:47:19 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-14/morning-briefing-2026-12-14.mp3" length="4847660" type="audio/mpeg"/>
-   <itunes:duration>605</itunes:duration>
   </item>
  </channel>
 </rss>
