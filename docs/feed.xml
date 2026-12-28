@@ -10,6 +10,14 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Morning Briefing - Muse, 29 Dec 2026</title>
+   <description>US strikes Havana as Macron and Thornberry condemn them; Maybank queues and Mount Alvernia records after Christmas Eve breaches; Megaspeed charged over Nvidia-chip servers; Singapore hiring and wage growth to moderate; SIA and Scoot power-bank ban; Malaysia king orders status quo; Nikkei panel on Taiwan rare-earth shock; Zelenskiy warns of mass missile attack; Fico meets Putin; STI flat as Wall Street slips and yen hits five-month low; AI safety declarations against OpenAI and Anthropic; Kevin Chen on a year bookended by US missiles.</description>
+   <guid isPermaLink="false">morning-briefing-2026-12-29-muse</guid>
+   <pubDate>Mon, 28 Dec 2026 23:34:52 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-29-muse/morning-briefing-2026-12-29-muse.mp3" length="10642959" type="audio/mpeg"/>
+   <itunes:duration>886</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 28 Dec 2026</title>
    <description>Maybank Singapore cyber breach and AI tools in data breaches; nearly 19,000 HDB flats reach MOP in 2027; condo package ruling; Malaysia BN stays after King's decree; Taiwan condemns China maritime operations; Hokkaido snow strands 3,900; Queensland cyclone forecast; Ahmad's Fried Chicken closes; Serbia student movement wins presidency; Ukraine claims domestic-missile strike; Israel strikes Lebanon; US lawmakers warn on Cuba; London rejects border-poll basis; China withholds trade-probe findings, industrial profit growth slows; SMFG plans Yes Bank majority; Fed minutes and January hike risk; Trump lets chip law take effect unsigned; Google Gemini safeguards; Anthropic outage; Stiglitz on 2027 turmoil.</description>
    <guid isPermaLink="false">morning-briefing-2026-12-28-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Sun, 13 Dec 2026 23:47:19 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-14/morning-briefing-2026-12-14.mp3" length="4847660" type="audio/mpeg"/>
    <itunes:duration>605</itunes:duration>
-  </item>
-  <item>
-   <title>The Morning Briefing, 13 Dec 2026</title>
-   <description>STI and bank sell-off; Trump cites Singapore on drugs; Desmond Choo in Vietnam; Taiwan and Korea plunge; Thailand no-confidence vote; Cambodia ruling; Ukraine holiday truce; Eisenkot takes office in Israel; Cyprus crossings; Fed hike and market week; OpenAI targets and AI financing doubts; RISC-V ISO standard</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-13</guid>
-   <pubDate>Sat, 12 Dec 2026 20:56:29 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-13/morning-briefing-2026-12-13.mp3" length="5689196" type="audio/mpeg"/>
-   <itunes:duration>711</itunes:duration>
   </item>
  </channel>
 </rss>
