@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-12-15",
-  "title": "The Morning Briefing, 15 Dec 2026",
-  "summary": "Singapore at the G20 amid US tariff threat; vape importer jailed; Singaporeans hurt in Bangkok ferry crash; Russia sets holiday ceasefire dates; UK blames FSB for energy cyber attack; Serbia blast toll; US stopgap and defence bill fight; S&P 500 back in correction; Anthropic shares and Nasdaq-100 entry; commentary on G20 invite versus tariffs.",
-  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-15/morning-briefing-2026-12-15.mp3",
-  "bytes": 6755180,
-  "seconds": 844,
-  "pub": "Mon, 14 Dec 2026 23:00:35 +0000"
- },
- {
   "date": "2026-12-16",
   "title": "The Morning Briefing, 16 Dec 2026",
   "summary": "Parking.sg and Changi data breaches, Akira ransomware seizure, MAS forecasters flag AI bubble, SATS corruption charges, Dyson damages, record December heat, Trump rejects global AI rules at G20, Russia-Ukraine POW swap, AfD premier in Saxony-Anhalt, Filipino recruits in Russia, Wall Street slide and Oracle, Nvidia China pause, OpenAI Skydive, NYT-Google deal, commentary on StarHub-M1 and cyberattacks",
@@ -250,5 +241,14 @@
   "bytes": 10642959,
   "seconds": 886,
   "pub": "Mon, 28 Dec 2026 23:34:52 +0000"
+ },
+ {
+  "date": "2026-12-30-muse",
+  "title": "Morning Briefing - Muse, 30 Dec 2026",
+  "summary": "Britain and France break with US over Cuba at UN as evidence questioned; Zelenskiy warns of mass attack as prisoner exchange set; Singapore Pools and Endowus breaches, Action for AIDS ransom claim, IHH website access; Jeffrey Siow to deliver Budget 2027; SCCCI wishlist; RTS Link concessions; Thailand-Cambodia talks; Indonesia extremism flags; Wang Yi on US ties; South Korea data leak; Sydney to Hobart; UK small-boat arrivals fall; STI rallies as Wall Street slips, yen near intervention levels; Seatrium Mexico LNG contract; Google Gemini code theft; AI chiefs hearing; Nvidia grip loosens; Takao on Japan, Lopez on UMNO.",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-30-muse/morning-briefing-2026-12-30-muse.mp3",
+  "bytes": 19843983,
+  "seconds": 1653,
+  "pub": "Tue, 29 Dec 2026 23:34:57 +0000"
  }
 ]
