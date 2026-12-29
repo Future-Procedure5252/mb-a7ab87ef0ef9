@@ -1,0 +1,398 @@
+{
+  "title": "Morning Briefing - Claude, 30 Dec 2026",
+  "summary": "Jeffrey Siow to deliver Budget 2027; Singapore Pools, Endowus, IHH and Action for AIDS data incidents; rising mortgage rates; Seatrium and Resonac; Britain and France decline to back the US strike on Cuba; Trump's Taiwan remarks; Kyiv attacked and a prisoner swap; Greece's under-15 social media ban; STI up 1.3% and US yields above 5.1%; Google's Gemini code theft; Anthropic withdraws a hidden desktop test; AI chiefs called to Congress; commentaries on bank trust, Cuba and UMNO",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "It's Wednesday, the thirtieth of December. Half a million Singapore Pools customers have had their personal data exposed, and they'll be hearing about it by email today."
+    },
+    {
+      "speaker": "B",
+      "text": "At the United Nations, Britain and France have declined to back the American strike on Cuba. And Google says a hacker has stolen code from two of its newest AI models."
+    },
+    {
+      "speaker": "A",
+      "text": "Singapore first, and a decision about who stands up in Parliament. Budget 2027 will be delivered on the twelfth of February, and not by the finance minister. Prime Minister Lawrence Wong holds that job, and he's handing the speech to his second finance minister, Jeffrey Siow, who also runs transport."
+    },
+    {
+      "speaker": "B",
+      "text": "That hasn't happened for twenty years. The last second minister to deliver a Budget was Tharman Shanmugaratnam, in 2007. About ten months later he was finance minister. He's now the president. So as precedents go, it's an encouraging one."
+    },
+    {
+      "speaker": "A",
+      "text": "The analysts are being careful, though. One of them told CNA that it's a strong signal, but not a decision. Mr Siow was elected only in May last year, and became a full minister in July. By the time Mr Tharman gave his speech, he'd already completed a whole term in Parliament."
+    },
+    {
+      "speaker": "B",
+      "text": "What makes it interesting is that Mr Wong has said openly that he's looking for somebody to take over finance. In July he called that search a work in progress. This looks like the practical exam."
+    },
+    {
+      "speaker": "A",
+      "text": "Second, the cyberattacks, and the list has grown by four in a day. The largest is Singapore Pools. About four hundred and ninety-four thousand customers had personal data accessed, including names, identity numbers, home addresses, dates of birth and nationalities."
+    },
+    {
+      "speaker": "B",
+      "text": "The weak point was a system used to check people's identity when they open or reactivate an account. If you verified yourself at a branch or by video, you may be affected. If you used Singpass, you're not. Pools says that no betting accounts, passwords or balances were touched."
+    },
+    {
+      "speaker": "A",
+      "text": "Affected customers will be told by email today. Pools says it won't phone or text anybody about this, and it won't ask for personal details. That's worth remembering, because the calls that claim to be from Singapore Pools will probably start at about the same time."
+    },
+    {
+      "speaker": "B",
+      "text": "Then Endowus, the investment platform. Someone used a vendor's access to download internal files on Christmas Eve. They contained clients' names, email addresses and broker account numbers. Endowus says that there's no sign anybody got into accounts, investments or cash."
+    },
+    {
+      "speaker": "A",
+      "text": "And the vendor, a firm called Nightfall, was there to help Endowus find and protect sensitive information. One doesn't want to be unkind. But it did find it."
+    },
+    {
+      "speaker": "B",
+      "text": "IHH Healthcare, which runs Gleneagles, Mount Elizabeth and Parkway East, has restricted its hospital websites after discovering unauthorised access to some of the group's sites. It involved information from contact and feedback forms. Care continues as normal, but online booking is suspended, so patients need to phone."
+    },
+    {
+      "speaker": "A",
+      "text": "The most serious one may be the smallest. Action for AIDS Singapore received a ransom demand over data said to come from its anonymous HIV testing service. The Straits Times found a post on a dark web forum offering nearly seventeen thousand booking records for sale, supposedly with test results and sexual histories."
+    },
+    {
+      "speaker": "B",
+      "text": "The organisation is still checking whether the claim is genuine, and it has reported it to the police and the health ministry. If you're contacted by somebody who says they have your information, the advice is not to reply, not to pay, and to go to the police."
+    },
+    {
+      "speaker": "A",
+      "text": "The harm there isn't financial. An anonymous test only works if people trust that it's anonymous. Anyone who's now put off from being tested is a cost that won't show up in any incident report."
+    },
+    {
+      "speaker": "B",
+      "text": "And look at how these attacks got in. An onboarding tool. A vendor's key. A feedback form. In none of these cases does the organisation say that its main system was broken into. The attackers went round the side, to the places nobody thinks of as important."
+    },
+    {
+      "speaker": "A",
+      "text": "The Business Times reports that the average monthly number of cyber incidents since September has been three times what it was from January to August. We'll come back to what that does to trust in banks."
+    },
+    {
+      "speaker": "B",
+      "text": "Third, something for anybody with a home loan. The Straits Times warns that mortgage repayments could rise in 2027. The usual benchmark for floating rates is the three-month compounded SORA. It bottomed out at about one point zero three per cent in April, and it's now above one point five four."
+    },
+    {
+      "speaker": "A",
+      "text": "Eugene Leow at DBS expects more upward pressure in early 2027, since the Federal Reserve is signalling at least another half a percentage point of increases over the year. To give a sense of scale, by our arithmetic, half a point on a loan of four hundred thousand dollars is about two thousand dollars a year in interest."
+    },
+    {
+      "speaker": "B",
+      "text": "The advice is not to panic and switch. There are lock-in periods, and penalties of up to one and a half per cent of the loan. And there's a trap for HDB owners. If you leave the HDB concessionary loan for a bank, you generally can't go back."
+    },
+    {
+      "speaker": "A",
+      "text": "Plenty of people seem willing to take that step. DBS says refinancing demand for its POSB loan for HDB flats was twenty-three times what an earlier three-year fixed package drew when it was launched. The HDB loan costs two point six per cent, so the bank offers look cheap at the moment."
+    },
+    {
+      "speaker": "B",
+      "text": "Fourth, two pieces of industrial news. Seatrium has won a contract worth more than three billion Singapore dollars, to build a floating plant for liquefied natural gas in Mexico. It's the company's first large newly built project of that type."
+    },
+    {
+      "speaker": "A",
+      "text": "The geography is clever. The gas comes from the Permian Basin in the United States, crosses into Mexico by pipeline, and is shipped from the Pacific coast. So cargoes for Asia don't need to go through the Panama Canal. And they don't go anywhere near the Strait of Hormuz, which is quite a selling point this year."
+    },
+    {
+      "speaker": "B",
+      "text": "The other is Resonac, a Japanese materials company. It's putting a hundred million US dollars into its plant in Jurong, which makes the platters that spin inside hard disks. Capacity will go up by forty-four per cent, to two hundred and thirty million disks a year."
+    },
+    {
+      "speaker": "A",
+      "text": "Most of us haven't bought a spinning hard drive in years. But the AI data centres need somewhere to keep everything, and it turns out that the future is stored on a small rotating plate made in Pioneer Crescent."
+    },
+    {
+      "speaker": "B",
+      "text": "The chief executive told The Straits Times that he isn't worried about a slowdown in American spending on AI. I'd note that he's just paid for the extra capacity, so he'd hardly say otherwise. But he does supply all three of the big hard drive makers, so he sees the orders."
+    },
+    {
+      "speaker": "A",
+      "text": "Two practical matters. If you're driving or flying to Malaysia, then from Friday, Singapore passport holders must fill in the Malaysian digital arrival card before each trip. It can be done up to three days ahead, counting the day you arrive, and it's free."
+    },
+    {
+      "speaker": "B",
+      "text": "And for tomorrow's countdown, the police will have two new tools at Marina Bay and the Kallang. One projects directions onto walls and the undersides of bridges. The other is a loudspeaker system that can be heard a hundred metres away. It's designed to be audible over a crowd, so you won't be able to pretend that you didn't hear it."
+    },
+    {
+      "speaker": "A",
+      "text": "Now to New York, and the Security Council. As expected, Russia and China condemned the American strike on Havana. The surprise was how far Washington's friends stood back. Britain's ambassador said London had not seen evidence that would justify the attack in international law, and so could not support it."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a clear step from Monday, when Britain merely expressed concern. France says the strike broke international law. President Trump had already told President Macron to concentrate on the protests in his own country."
+    },
+    {
+      "speaker": "A",
+      "text": "The American ambassador, Mike Waltz, said that the president acted to protect the homeland from a growing threat ninety miles from Florida. The BBC says he offered no new evidence. And two American officials have told Reuters that the intelligence doesn't show that Cuba is able to launch a drone attack on the United States. They say its technology is outdated."
+    },
+    {
+      "speaker": "B",
+      "text": "So the officials are contradicting the case, while the ambassador is presenting it. There was another strand overnight. Reuters reports that in the summer of last year, Mr Trump was briefed on Israeli intelligence which claimed that Iran had sent drones to Cuba, and that Mar-a-Lago might be a target."
+    },
+    {
+      "speaker": "A",
+      "text": "But American intelligence hasn't corroborated it. And Reuters couldn't establish whether it played any part in Monday's decision. I'd hold that one loosely. It tells us what was said in the room, and not whether it was true."
+    },
+    {
+      "speaker": "B",
+      "text": "Then there's the building itself. A caretaker who was on duty when the bombs fell told Cuban state television that the plant made pots, pans and stoves. Reuters photographed scorched stoves in the wreckage. State television isn't a neutral witness, and Reuters couldn't determine everything that was made there. But stoves, at least, there were."
+    },
+    {
+      "speaker": "A",
+      "text": "Singapore has spoken too. The foreign ministry says it's deeply concerned, and that it opposes the threat or use of force against any state in breach of international law. No Singaporeans are registered as being in Cuba."
+    },
+    {
+      "speaker": "B",
+      "text": "It's the language Singapore used about Ukraine, and that's precisely the point. A small country can't afford to have one version of the rule for its friends and another for everybody else. It said so politely, and without raising its voice, but it did say so."
+    },
+    {
+      "speaker": "A",
+      "text": "As for what comes next, Mr Trump said that Marco Rubio would be speaking to senior Cuban officials. He's also said, we may go all the way. House Democrats promise a war powers resolution next week. And more than a hundred American law scholars have signed a letter calling the attack manifestly unlawful."
+    },
+    {
+      "speaker": "B",
+      "text": "Beijing's response is the subtle one. The foreign minister, Wang Yi, condemned the strike, and in the same speech hailed a historic year in relations with Washington. Cuba has China's full support, in other words, up to the point where it would cost something."
+    },
+    {
+      "speaker": "A",
+      "text": "Which brings us to Taiwan, because there the president's words are doing the damage. We mentioned on Monday his fight over the chip export bill. In the course of it, he posted that almost all chips are made in China, and then, in brackets, Taiwan. According to Axios, he also texted Republican lawmakers that Taiwan is considered by everyone to be a part of China."
+    },
+    {
+      "speaker": "B",
+      "text": "That isn't American policy. Washington takes no position on Taiwan's sovereignty. It acknowledges Beijing's claim, and it doesn't endorse it. The whole structure has rested on that careful wording for more than forty years."
+    },
+    {
+      "speaker": "A",
+      "text": "President Lai Ching-te answered yesterday, while receiving an American congresswoman in Taipei. Taiwan is Taiwan, he said. He added that a free and democratic Taiwan is a condition for the world's advanced technology. The opposition Kuomintang used the moment to ask what his good relations with Washington have actually achieved."
+    },
+    {
+      "speaker": "B",
+      "text": "The sharpest reply came from a ruling party lawmaker, Wang Ting-yu. Congress has just passed strict controls to keep advanced chips away from China. If Taiwan were China, he asked, what would be the point of them? It's hard to improve on that."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it a change of policy, or a man arguing about a bill? I lean towards the second. He was attacking the chip law, and Taiwan was the nearest thing to hand. A US official said after a similar remark earlier this month that policy on chip exports hadn't changed."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm less relaxed. Deterrence depends on what Beijing believes, and not on what the State Department would say if asked. If the president treats the question as settled in brackets, someone will be tempted to test it. It costs nothing to be precise, and it might cost a great deal not to be."
+    },
+    {
+      "speaker": "A",
+      "text": "To Ukraine, where Russia attacked Kyiv again early this morning. The mayor, Vitali Klitschko, says a social services building was hit, and that debris from a drone struck a garage complex. At the time of the first reports, there was no immediate word of casualties."
+    },
+    {
+      "speaker": "B",
+      "text": "In Zaporizhzhia yesterday it was much worse. Police reported four people killed, and Reuters, citing the regional governor, put it at five. One was a seventy-year-old woman in a dormitory. President Zelensky has been warning that the hours before the New Year ceasefire could be extremely difficult."
+    },
+    {
+      "speaker": "A",
+      "text": "His foreign minister says that Russia uses these short truces to stockpile missiles, and then fires them. He also says that new agreements have been reached on interceptors, though he won't say with which countries."
+    },
+    {
+      "speaker": "B",
+      "text": "There is one good thing to report. Today and tomorrow the two sides are due to exchange fourteen hundred prisoners of war, through Belarus. That completes a swap of about three thousand four hundred, the largest of the war."
+    },
+    {
+      "speaker": "A",
+      "text": "It's one of the few solid results of the American mediation. The big questions, and above all territory, haven't moved. But fourteen hundred families should have somebody home for the New Year, and that isn't a small thing."
+    },
+    {
+      "speaker": "B",
+      "text": "Mr Zelensky had one more point, about Cuba. He called it cynical for Moscow to proclaim solidarity with Havana while preparing to bomb Ukrainian cities. And he had a message for others who've found their voices this week. If you're against war, oppose it everywhere, and not only when it's convenient."
+    },
+    {
+      "speaker": "A",
+      "text": "One more from Europe. Greece's parliament has passed a ban on social media for children under fifteen, and it takes effect on Friday. Platforms will have to verify ages, with heavy penalties if they don't. By AFP's count, more than twenty countries now have similar laws, and Australia was the first."
+    },
+    {
+      "speaker": "B",
+      "text": "The Prime Minister, Kyriakos Mitsotakis, announced the plan in April, on TikTok. You do have to go where the voters are."
+    },
+    {
+      "speaker": "A",
+      "text": "It passed on his own party's votes alone. The Socialists wanted the limit at thirteen, with parental controls for the next two years. And the big doubt is enforcement. An age check strong enough to stop a determined fourteen-year-old has to collect rather a lot of information about everybody else."
+    },
+    {
+      "speaker": "B",
+      "text": "After the week we've had here, that's an excellent question. Where will all those identity documents be kept, and who's looking after them?"
+    },
+    {
+      "speaker": "A",
+      "text": "On to markets, and Singapore had a very good Tuesday. The Straits Times Index rose one point three per cent to four thousand eight hundred and ninety, and every single one of its members finished higher."
+    },
+    {
+      "speaker": "B",
+      "text": "All three banks joined in. DBS gained one point four per cent, to sixty-two dollars seventeen. OCBC rose one point three, to twenty-five seventeen. UOB was up one point two, at thirty-four fifty-seven. The day before, the index had hardly moved."
+    },
+    {
+      "speaker": "A",
+      "text": "Turnover was light, at about nine hundred and thirty million dollars, so I wouldn't build a theory on it. The general explanation is relief that Cuba didn't hit back. One analyst said that a war of hashtags is easier for markets to digest than another round of air strikes."
+    },
+    {
+      "speaker": "B",
+      "text": "It's also mildly remarkable that bank shares rose in the week of the bank hacks. Investors are looking at higher interest rates and thinking about margins. They've noticed the queues at Maybank, and concluded that they're somebody else's queues."
+    },
+    {
+      "speaker": "A",
+      "text": "New York went the other way. The S and P 500 slipped zero point three per cent, to seven thousand three hundred and ninety-three. The Nasdaq lost zero point six. Alphabet dropped one point six per cent after the Google breach, Nvidia fell one point two, and Micron four and a half."
+    },
+    {
+      "speaker": "B",
+      "text": "That's two declines in a row, so the Santa Claus rally is looking doubtful. That's the supposed habit of shares rising in the last five trading days of the year and the first two of the next. As investment strategies go, it relies rather heavily on a man in a suit."
+    },
+    {
+      "speaker": "A",
+      "text": "The more important number is the ten-year Treasury yield, at a little over five point one per cent. That's its highest since the fourth of December. It's the return you're offered for taking no credit risk to speak of, and every other asset has to compete with it."
+    },
+    {
+      "speaker": "B",
+      "text": "That includes the AI companies, who are borrowing heavily to build data centres. When money was cheap, uncertain returns could wait. At five per cent they're asked for a date. That's why rising yields and falling chip shares keep turning up in the same sentence."
+    },
+    {
+      "speaker": "A",
+      "text": "It matters for property trusts here as well. S-REITs are priced against bond yields, and their borrowing costs reset as old loans mature. With the American ten-year above five and SORA climbing, there isn't much help coming from interest rates just yet."
+    },
+    {
+      "speaker": "B",
+      "text": "For anyone holding a global tracker such as VWRA, yesterday was a day of the parts pulling against each other. Asia rose. Seoul was up one point nine per cent and Tokyo one point three. Europe was flat, but still made it eight gains in a row, its longest run in nineteen months. And America, which is the biggest slice, slipped."
+    },
+    {
+      "speaker": "A",
+      "text": "Oil fell again, with Brent down nearly one per cent, at eighty-nine dollars thirty-seven. That's despite fresh attacks on ships around the Strait of Hormuz. India says one of its sailors was killed when a drone hit a commercial vessel on Monday."
+    },
+    {
+      "speaker": "B",
+      "text": "I find that disconnect a little uncomfortable. The market is thin, and traders have got used to headlines from the Gulf. But Iran still says it won't negotiate until sanctions and the blockade are lifted. The price is assuming that a bad situation stays bad in an orderly way."
+    },
+    {
+      "speaker": "A",
+      "text": "The next thing to watch is the minutes of the Federal Reserve's last meeting. They come out in the early hours of tomorrow, Singapore time. The Fed has raised rates twice this year, and the question is how much appetite there is for a third."
+    },
+    {
+      "speaker": "B",
+      "text": "To AI, and Google. The company says that a hacker broke into a cloud testing system and copied code for two of its Gemini models, called Gemini 4 Hydrogen and Gemini 4 Carbon. It happened last Thursday and Friday, over Christmas, and involved an employee's credential."
+    },
+    {
+      "speaker": "A",
+      "text": "Google says there's no sign that customer data or training data was accessed, or that the models were tampered with. The FBI is involved. And Alphabet has reported it to the American regulator as a material incident. That's a formal category, and companies don't choose it lightly."
+    },
+    {
+      "speaker": "B",
+      "text": "The question is what model code means. If it's the software that runs the model, that's embarrassing. If it's the weights, that's the finished brain itself, the product of enormous spending. One expert from SentinelOne calls those the crown jewels. Google hasn't said which it was."
+    },
+    {
+      "speaker": "A",
+      "text": "Carbon is the more worrying of the two. It has advanced cybersecurity skills, and Google had held it back from the public for exactly that reason. So it was judged too risky to hand out, and now somebody has helped himself to part of it."
+    },
+    {
+      "speaker": "B",
+      "text": "The French company Mistral has disclosed an incident as well. Reuters couldn't establish whether they're connected. But several experts make the same point. Google may simply be better than others at noticing. The company to worry about is the one that says nothing's happened, because it hasn't looked."
+    },
+    {
+      "speaker": "A",
+      "text": "Second, a story about Anthropic, and the usual declaration. This script is written by Anthropic's model, Claude, so do judge this item with that in mind. The company has withdrawn a hidden test from its Claude desktop app, after a backlash from users."
+    },
+    {
+      "speaker": "B",
+      "text": "Here's what happened. From the fifteenth to the twenty-seventh of December, the app gathered technical details from some personal computers without telling the owners. Anthropic says that it affected fewer than ten per cent of the Free, Pro, Max and Ultra accounts using the desktop app. Business accounts weren't included, although a personal account on a work computer could have been."
+    },
+    {
+      "speaker": "A",
+      "text": "By the company's own account, it collected things like device identifiers, hardware details, security settings, time zone, and whether the machine was using a VPN. It says that the purpose was to catch people who create fake accounts in bulk and resell them. It says no chats, documents or typing were collected."
+    },
+    {
+      "speaker": "B",
+      "text": "Axios, which examined the code, says that the tool was capable of more. It could count key presses, and record clicks and mouse movements inside the app. Anthropic concedes that the code was broader than the test needed, and could have allowed access to data that it says it didn't collect."
+    },
+    {
+      "speaker": "A",
+      "text": "The test has been switched off, and there was a similar one on phones, which is off as well. The data is being deleted, except where the law requires it to be kept. If you use the desktop app, updating it removes the leftover code. That's the useful part for subscribers."
+    },
+    {
+      "speaker": "B",
+      "text": "It's a poor episode, and it ought to be called one. Catching fraud is a legitimate aim. Doing it quietly, on people's own machines, isn't a good way to go about it. And Axios points out that it's the second time this year that Anthropic has pulled undisclosed tracking after complaints. The first was in July."
+    },
+    {
+      "speaker": "A",
+      "text": "I agree. A company that asks to be trusted because it's careful is going to be held to that. It has now promised to be more open about future tests. The time to be open is before the test, and that would have cost one line in the release notes."
+    },
+    {
+      "speaker": "B",
+      "text": "Third, a date for the diary. On the ninth of February, the heads of five AI companies are due to appear before a committee of the American House of Representatives. They're Sam Altman, Sundar Pichai, Dario Amodei, Mark Zuckerberg and Elon Musk."
+    },
+    {
+      "speaker": "A",
+      "text": "Democrats take over the House in January, and the incoming chairman, Frank Pallone, says he wants strong, enforceable guardrails. Ideas in circulation include independent safety audits, and protection for consumers and workers. Any bill would still need to get past a president who generally prefers speed."
+    },
+    {
+      "speaker": "B",
+      "text": "Seating Mr Musk and Mr Altman at the same table may be the boldest safety experiment so far. But it's a serious moment. After the sworn statements from researchers that we discussed yesterday, and now the Google theft, they'll be asked about specific events and not only about the distant future."
+    },
+    {
+      "speaker": "A",
+      "text": "Commentary now, and we have three. The first is from Jude Chan in the Business Times, about that three-hour queue at Maybank. He starts with the sums. The bank lost two hundred and twenty-seven thousand dollars, which it will repay and barely notice. So why should shareholders care?"
+    },
+    {
+      "speaker": "B",
+      "text": "Because of what cheap deposits depend on. Savers leave their money in low-interest accounts, partly from trust and partly because moving it is a nuisance. He argues that fear can overcome laziness. And once people have gone to the trouble of moving, they start to ask who pays the best rate."
+    },
+    {
+      "speaker": "A",
+      "text": "It's a neat argument. A bank's most valuable asset may be that its customers can't be bothered. He expects some money to trickle from the foreign bank to the three local ones. But he warns them not to celebrate, since security costs will go up for everybody."
+    },
+    {
+      "speaker": "B",
+      "text": "He also spots a gap that I hadn't thought about. Deposit insurance covers up to a hundred thousand dollars if a bank fails. It was never meant for a healthy bank where money goes missing. In this case Maybank has promised to pay. But a promise from one bank isn't the same thing as a rule for all of them."
+    },
+    {
+      "speaker": "A",
+      "text": "Where I'd push back is on scale. The queue was mostly older customers, who wanted a person to tell them that their money was still there. That isn't a run. If anything, it's an argument for keeping some branches open, and he does end there. When nerves frayed, what worked was a counter, a chair and a human being."
+    },
+    {
+      "speaker": "B",
+      "text": "The second is Juan Pablo Spinetto of Bloomberg, carried by CNA, on Cuba. He thinks that the talk of a direct threat is unconvincing, given the poor state of much of Cuba's military. The likelier aim is a limited strike to force change inside the regime."
+    },
+    {
+      "speaker": "A",
+      "text": "And he doubts that it'll work. In Venezuela, there was one clear boss to remove, and somebody ready to deal with. In Cuba, power is spread between the party, the Castro family and the generals. There's nobody obvious to ring. These are also people who've spent their whole careers preparing to be invaded."
+    },
+    {
+      "speaker": "B",
+      "text": "He quotes an analyst who suggests that both sides may decide they have more to gain from escalating before they settle. That's the part that worried me. It's a description of two people walking towards each other in a corridor, each sure that the other will step aside."
+    },
+    {
+      "speaker": "A",
+      "text": "And the third is Leslie Lopez, writing for CNA about our neighbours. Ahmad Zahid Hamidi, the president of UMNO, pulled his party out of the Malaysian government last week, hoping to force out Prime Minister Anwar Ibrahim, or at least to force an election. A week later, he's the one who's lost his job."
+    },
+    {
+      "speaker": "B",
+      "text": "Yesterday Mr Anwar confirmed that Mr Zahid won't return as deputy prime minister. He's been offered a lesser post, as a minister with duties to be decided by the prime minister. All but one of the other UMNO office-holders may stay. It's a masterclass in leaving the door open, and moving the furniture."
+    },
+    {
+      "speaker": "A",
+      "text": "What settled it was the palace. The king agreed that the UMNO ministers could remain, and made it clear that the election date is for the prime minister to advise on. He also said the palace wouldn't entertain lobbying about party matters. As Mr Lopez observes, what the statement left out was as telling. It didn't confirm what Mr Zahid had claimed the day before."
+    },
+    {
+      "speaker": "B",
+      "text": "His larger argument is that this is now UMNO's crisis. Some members think that leaving the government is the only way to win back Malay voters. Others would rather keep their ministries. And a party that's undecided about whether it's in the government will struggle to explain what it's for."
+    },
+    {
+      "speaker": "A",
+      "text": "For Singapore, the steadiness matters more than the personalities. The rail link to Johor Bahru and the other joint projects need a government on the other side that knows it'll be there next month. For the moment, there is one."
+    },
+    {
+      "speaker": "B",
+      "text": "But I wouldn't write UMNO off. CNA's analysts point out that it's been winning state elections alongside the opposition coalition, and the general election has to be held by early 2028. Mr Anwar has won the week. He hasn't yet won the voters."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the briefing. Watch for the emails from Singapore Pools today, the prisoner exchange, and the Fed minutes early tomorrow morning."
+    },
+    {
+      "speaker": "B",
+      "text": "And if somebody phones to say they're from Singapore Pools and you've won, be especially careful. Have a good Wednesday."
+    }
+  ]
+}
