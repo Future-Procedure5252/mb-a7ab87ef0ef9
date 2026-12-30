@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "title": "The Morning Briefing, 17 Dec 2026",
-  "summary": "PM Wong on AI at the G20; private home sales; Meta scam crackdown; Chan Brothers breach; mammogram study; Carroll case at Supreme Court; BBC levy; EU-India deal; Ukraine; Xi-Trump chips; markets and the dollar; states sue AI labs; Jeffries on AI tests; Sullivan on AI security",
-  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-17/morning-briefing-2026-12-17.mp3",
-  "bytes": 7085804,
-  "seconds": 885,
-  "pub": "Wed, 16 Dec 2026 22:59:24 +0000"
- },
- {
   "date": "2026-12-17-muse",
   "title": "Morning Briefing - Muse - Muse, 17 Dec 2026",
   "summary": "Singapore exports and the AI cycle; Singapore-Canada framework; PM Wong on AI adoption; quantum drug discovery; Taiwan-Japan deal; Philippines hike; Woolworths cyberattack; Ukraine prisoner swap; EU accession; Dutch pushback on MATCH Act; markets; US states sue AI labs; OpenAI credit resistance; Rogoff on an AI bust",
@@ -250,5 +241,14 @@
   "bytes": 19843983,
   "seconds": 1653,
   "pub": "Tue, 29 Dec 2026 23:34:57 +0000"
+ },
+ {
+  "date": "2026-12-31-muse",
+  "title": "Morning Briefing - Muse, 31 Dec 2026",
+  "summary": "Ukraine strikes before New Year truce as Kremlin signals January Abu Dhabi talks; Trump claims extremely good Cuba talks as UN experts condemn strikes; PM Wong previews Budget 2027 support; electricity tariffs rise as U-Save rebates land; NHG Healthier SG data of 246,000 accessed, NTUC Health breach, banks pledge cyber compensation, MAS fines three institutions; China-Taiwan chip row, counter-espionage rules, Scarborough patrols, Kim on Cuba and North Korea crypto theft; Israel strikes Tripoli, Iran aides meeting, Yemen and Kashmir tolls, UK honours; STI falls as Wall Street slips on hawkish Fed minutes and oil drops; SpaceX-Anthropic distillation row, Oracle-OpenAI chip financing report, Italy cyber surge; Spinetto on Cuba endgame.",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-31-muse/morning-briefing-2026-12-31-muse.mp3",
+  "bytes": 20046735,
+  "seconds": 1670,
+  "pub": "Wed, 30 Dec 2026 23:54:30 +0000"
  }
 ]

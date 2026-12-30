@@ -10,6 +10,14 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Morning Briefing - Muse, 31 Dec 2026</title>
+   <description>Ukraine strikes before New Year truce as Kremlin signals January Abu Dhabi talks; Trump claims extremely good Cuba talks as UN experts condemn strikes; PM Wong previews Budget 2027 support; electricity tariffs rise as U-Save rebates land; NHG Healthier SG data of 246,000 accessed, NTUC Health breach, banks pledge cyber compensation, MAS fines three institutions; China-Taiwan chip row, counter-espionage rules, Scarborough patrols, Kim on Cuba and North Korea crypto theft; Israel strikes Tripoli, Iran aides meeting, Yemen and Kashmir tolls, UK honours; STI falls as Wall Street slips on hawkish Fed minutes and oil drops; SpaceX-Anthropic distillation row, Oracle-OpenAI chip financing report, Italy cyber surge; Spinetto on Cuba endgame.</description>
+   <guid isPermaLink="false">morning-briefing-2026-12-31-muse</guid>
+   <pubDate>Wed, 30 Dec 2026 23:54:30 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-31-muse/morning-briefing-2026-12-31-muse.mp3" length="20046735" type="audio/mpeg"/>
+   <itunes:duration>1670</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 30 Dec 2026</title>
    <description>Britain and France break with US over Cuba at UN as evidence questioned; Zelenskiy warns of mass attack as prisoner exchange set; Singapore Pools and Endowus breaches, Action for AIDS ransom claim, IHH website access; Jeffrey Siow to deliver Budget 2027; SCCCI wishlist; RTS Link concessions; Thailand-Cambodia talks; Indonesia extremism flags; Wang Yi on US ties; South Korea data leak; Sydney to Hobart; UK small-boat arrivals fall; STI rallies as Wall Street slips, yen near intervention levels; Seatrium Mexico LNG contract; Google Gemini code theft; AI chiefs hearing; Nvidia grip loosens; Takao on Japan, Lopez on UMNO.</description>
    <guid isPermaLink="false">morning-briefing-2026-12-30-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Thu, 17 Dec 2026 08:27:24 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-17-muse/morning-briefing-2026-12-17-muse.mp3" length="11150419" type="audio/mpeg"/>
    <itunes:duration>929</itunes:duration>
-  </item>
-  <item>
-   <title>The Morning Briefing, 17 Dec 2026</title>
-   <description>PM Wong on AI at the G20; private home sales; Meta scam crackdown; Chan Brothers breach; mammogram study; Carroll case at Supreme Court; BBC levy; EU-India deal; Ukraine; Xi-Trump chips; markets and the dollar; states sue AI labs; Jeffries on AI tests; Sullivan on AI security</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-17</guid>
-   <pubDate>Wed, 16 Dec 2026 22:59:24 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-17/morning-briefing-2026-12-17.mp3" length="7085804" type="audio/mpeg"/>
-   <itunes:duration>885</itunes:duration>
   </item>
  </channel>
 </rss>
