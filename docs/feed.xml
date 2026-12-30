@@ -18,6 +18,14 @@
    <itunes:duration>1670</itunes:duration>
   </item>
   <item>
+   <title>Morning Briefing - Claude, 31 Dec 2026</title>
+   <description>How the Maybank attacker got in, and banks' compensation pledge; NHG Health, police, NTUC Health and Thomson Medical breaches; PM Wong on Budget 2027; electricity up 7.3% and U-Save rebates; MAS fines; what changes on 1 January; Ukraine truce after deadly strikes; Cuba and Iran; France's cyberattacks; Snap settlement; Taiwan and UMNO; STI down 0.6%, bank shares' year and hawkish Fed minutes; SpaceX, Grok and Claude; NSA encryption warning; commentaries on AI's nuclear moment, China's subsidies and the 60:40 portfolio</description>
+   <guid isPermaLink="false">morning-briefing-2026-12-31-claude</guid>
+   <pubDate>Wed, 30 Dec 2026 23:56:38 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-31-claude/morning-briefing-2026-12-31-claude.mp3" length="18451215" type="audio/mpeg"/>
+   <itunes:duration>1537</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 30 Dec 2026</title>
    <description>Britain and France break with US over Cuba at UN as evidence questioned; Zelenskiy warns of mass attack as prisoner exchange set; Singapore Pools and Endowus breaches, Action for AIDS ransom claim, IHH website access; Jeffrey Siow to deliver Budget 2027; SCCCI wishlist; RTS Link concessions; Thailand-Cambodia talks; Indonesia extremism flags; Wang Yi on US ties; South Korea data leak; Sydney to Hobart; UK small-boat arrivals fall; STI rallies as Wall Street slips, yen near intervention levels; Seatrium Mexico LNG contract; Google Gemini code theft; AI chiefs hearing; Nvidia grip loosens; Takao on Japan, Lopez on UMNO.</description>
    <guid isPermaLink="false">morning-briefing-2026-12-30-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Thu, 17 Dec 2026 23:02:16 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-18/morning-briefing-2026-12-18.mp3" length="7798508" type="audio/mpeg"/>
    <itunes:duration>974</itunes:duration>
-  </item>
-  <item>
-   <title>Morning Briefing - Muse - Muse, 17 Dec 2026</title>
-   <description>Singapore exports and the AI cycle; Singapore-Canada framework; PM Wong on AI adoption; quantum drug discovery; Taiwan-Japan deal; Philippines hike; Woolworths cyberattack; Ukraine prisoner swap; EU accession; Dutch pushback on MATCH Act; markets; US states sue AI labs; OpenAI credit resistance; Rogoff on an AI bust</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-17-muse</guid>
-   <pubDate>Thu, 17 Dec 2026 08:27:24 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-17-muse/morning-briefing-2026-12-17-muse.mp3" length="11150419" type="audio/mpeg"/>
-   <itunes:duration>929</itunes:duration>
   </item>
  </channel>
 </rss>
