@@ -1,0 +1,238 @@
+{
+  "title": "Morning Briefing, 31 Dec 2026",
+  "summary": "Ukraine strikes before New Year truce as Kremlin signals January Abu Dhabi talks; Trump claims extremely good Cuba talks as UN experts condemn strikes; PM Wong previews Budget 2027 support; electricity tariffs rise as U-Save rebates land; NHG Healthier SG data of 246,000 accessed, NTUC Health breach, banks pledge cyber compensation, MAS fines three institutions; China-Taiwan chip row, counter-espionage rules, Scarborough patrols, Kim on Cuba and North Korea crypto theft; Israel strikes Tripoli, Iran aides meeting, Yemen and Kashmir tolls, UK honours; STI falls as Wall Street slips on hawkish Fed minutes and oil drops; SpaceX-Anthropic distillation row, Oracle-OpenAI chip financing report, Italy cyber surge; Spinetto on Cuba endgame.",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Thursday, the thirty-first of December, in Singapore. Russia and Ukraine exchanged deadly strikes hours before a New Year ceasefire, even as the Kremlin says a new round of American-coordinated peace talks could come in January."
+    },
+    {
+      "speaker": "B",
+      "text": "Washington, meanwhile, claims extremely good talks with Havana after Monday's strikes on Cuba, while United Nations experts call those strikes aggression and demand an end to the use of force. And at home, Prime Minister Lawrence Wong has previewed Budget twenty twenty-seven, promising more help for households and businesses, on the same day electricity tariffs were raised and another health data breach widened."
+    },
+    {
+      "speaker": "A",
+      "text": "Singapore first. The Business Times reports that in a video message on Wednesday evening, Prime Minister Wong said Budget twenty twenty-seven will provide additional immediate support for households and businesses. It will also invest more in longer-term priorities: caring for an ageing population, supporting families, and investing in people, infrastructure and the economy. And it will keep sufficient buffers for unexpected shocks, which he framed as more frequent and severe disruptions from conflicts, economic crises or technological change."
+    },
+    {
+      "speaker": "B",
+      "text": "The fiscal backdrop is unusually comfortable, which is precisely why the caution matters. The Prime Minister said the economy performed better than expected for three consecutive years, producing higher revenue, particularly from corporate income tax. More is also expected from the global minimum tax on large multinational companies operating in Singapore."
+    },
+    {
+      "speaker": "A",
+      "text": "Second Finance Minister Jeffrey Siow will deliver the Budget statement in Parliament on the twelfth of February, the first time since two thousand and seven that a second finance minister has done so. The Prime Minister said Siow has taken on more Finance Ministry responsibilities and was closely involved in preparations. So February becomes a test of three competing claims: immediate cost-of-living help, long-term spending on ageing and families, and keeping powder dry for the next shock."
+    },
+    {
+      "speaker": "B",
+      "text": "That cost-of-living pressure is not abstract. CNA reports household electricity tariffs supplied by SP Group rise seven point three per cent, or two point zero nine cents per kilowatt-hour before GST, from January to March. The average four-room HDB household will pay about seven dollars eighty-six cents more a month before GST. The overall electricity tariff, including non-households, rises by an average of seven point five per cent, and household town gas rises four point one per cent, from twenty-one point four five cents to twenty-two point three two cents per kilowatt-hour."
+    },
+    {
+      "speaker": "A",
+      "text": "SP Group and the Energy Market Authority attributed the increase mainly to higher natural-gas prices from the first of October to the fifteenth of December, amid heightened Middle East tensions. Regulated tariffs are reviewed quarterly using gas prices from the first two and a half months of the preceding quarter, so fuel shocks feed through with a lag, like a delayed echo. EMA warned prices may keep fluctuating, and retail-contract customers may face higher prices at renewal."
+    },
+    {
+      "speaker": "B",
+      "text": "There is a cushion, also from CNA. More than one million Singaporean HDB households will receive double the regular U-Save rebate in January, plus service and conservancy charges rebates. January U-Save amounts run from one hundred and ninety dollars for one- and two-room flats down to one hundred and ten dollars for executive and multi-generation flats, with a four-room flat at one hundred and fifty dollars. Eligible one- to five-room households also get half a month of service and conservancy rebates."
+    },
+    {
+      "speaker": "A",
+      "text": "Now the cyber wave, which refuses to take the holidays off. CNA reports about two hundred and forty-six thousand people had Healthier SG information accessed without authorisation in the NHG Health breach. They are a subset of the roughly one point one million people whose personal data in NHG Health's customer relationship management system was accessed, not an additional group. But the newly identified data is more sensitive: blood-pressure, blood-glucose and cholesterol screening results, exercise and weight-management plans, health goals and vaccination information."
+    },
+    {
+      "speaker": "B",
+      "text": "NHG Health and Synapxe said that Healthier SG information was stored in the customer system for administrative purposes, while patient medical records used for clinical care sit in separate systems and were not accessed. Further investigation traced access to overseas internet protocol addresses that misused a legitimate session key associated with a vendor service. The breach was detected on the twenty-second of December, suspicious activity dated back to August and September, and preliminary findings indicate unauthorised access on three occasions."
+    },
+    {
+      "speaker": "A",
+      "text": "That raises the obvious data-minimisation question: why was clinically meaningful screening information sitting in an administrative system at all, and how tightly were vendor session keys controlled? NHG Health is contacting the two hundred and forty-six thousand patients and warning about identity fraud and phishing."
+    },
+    {
+      "speaker": "B",
+      "text": "The Straits Times reports a separate incident at NTUC Health, where about four thousand profiles of clients, visitors and employees may have been exposed. The potentially affected information includes names, NRIC numbers, phone numbers and dates of birth. It involved unauthorised access to the visitor management system used at NTUC Health's six nursing homes, including co-located day rehabilitation centres and a senior care centre."
+    },
+    {
+      "speaker": "A",
+      "text": "NTUC Health became aware of the incident on the eighteenth of December, said the visitor system is separate from care systems and stores no clinical, medical or financial records, and took the self-registration portal offline. External specialists were engaged, and the Ministry of Health, the Cyber Security Agency and the Personal Data Protection Commission were informed."
+    },
+    {
+      "speaker": "B",
+      "text": "Mothership reports the clearest consumer-protection line so far from the banks. The Association of Banks in Singapore said banks will compensate customers for account losses arising from breaches of the banks' cybersecurity defences, or those of their outsourced service providers. Where losses do not stem from such a breach, banks will assess cases individually and consider goodwill payouts, with particular care for customers in vulnerable circumstances."
+    },
+    {
+      "speaker": "A",
+      "text": "The association's director, Ong-Ang Ai Boon, said banks have stepped up defences, including using artificial intelligence in testing, patching more frequently and strengthening industry coordination. Customers may see additional authentication checks, lower transaction limits or temporary suspensions of some online services."
+    },
+    {
+      "speaker": "B",
+      "text": "CNA also reported late on Wednesday that the Monetary Authority of Singapore and the Cyber Security Agency attributed the Maybank Singapore incident to weaknesses in its consumer internet-banking authentication process, including a second weakness that allowed second-factor authentication to be bypassed. Maybank had said about one thousand one hundred and sixty customers were affected and one hundred and thirty-eight experienced unauthorised transfers totalling two hundred and twenty-seven thousand dollars. Other key banks' checks had not identified similar vulnerabilities, Maybank has addressed the weaknesses and reimbursed affected customers, and it is testing further before resuming consumer internet banking."
+    },
+    {
+      "speaker": "A",
+      "text": "Staying with regulation, The Business Times reports MAS fined three financial institutions a combined five point five million dollars for anti-money-laundering and counter-terrorism-financing breaches. CIMB Bank's Singapore branch was fined two point two million dollars for breaches from November twenty nineteen to March twenty twenty-three, including inadequate review of unusually large transactions its own system had already flagged as suspicious. CGS International Securities was fined one point nine million dollars for breaches from March twenty sixteen to April twenty twenty-six, including inadequate detection of suspicious transactions and delayed suspicious-transaction reports."
+    },
+    {
+      "speaker": "B",
+      "text": "Raffles Family Office was fined one point four million dollars for breaches from March twenty nineteen to November twenty twenty-five, and its chief executive, Kendrick Lee Yen Hui, was reprimanded for failing to ensure compliance. All three have paid, taken remedial action and appointed independent reviewers."
+    },
+    {
+      "speaker": "A",
+      "text": "And a practical note from The Straits Times list of twenty-seven things changing in twenty twenty-seven. Singapore switches to satellite-based ERP two on the first of January, on-board units become mandatory for Singapore-registered vehicles, and NETS CashCards will no longer be accepted for ERP, carparks or checkpoint tolls after today. Singapore Airlines and Scoot will no longer allow power banks above one hundred watt-hours, a green jet-fuel levy applies to departing passengers on tickets bought from October, and Singaporeans travelling to Malaysia must complete the Malaysia Digital Arrival Card from the first of January."
+    },
+    {
+      "speaker": "B",
+      "text": "To the region. CNA reports China accused Taiwan on Wednesday of betraying its own interests by emphasising compliance with an American export-control bill restricting Beijing's access to advanced artificial intelligence chips. Taiwan Affairs Office spokesperson Zhu Fenglian said the American move would inevitably affect Taiwan's semiconductor supply chain as well. Beijing opposes the legislation, which President Donald Trump said he would allow to become law without his signature, and has warned of countermeasures if it is implemented."
+    },
+    {
+      "speaker": "A",
+      "text": "President Trump also warned the bill could lead to an inevitable Chinese invasion of Taiwan, home to TSMC, the world's biggest contract chipmaker. Taipei called his remarks about Taiwan being regarded as part of China erroneous and unhelpful, while calling its partnership with Washington the most vital deterrent against Beijing. CNA notes Washington formally takes no position on Taiwan's sovereignty but maintains close unofficial ties and has been Taiwan's main arms supplier and international backer."
+    },
+    {
+      "speaker": "B",
+      "text": "Three pressures are colliding there: American chip controls, anxiety in Taipei about a possible shift in Washington's language, and Beijing using Taiwan's own chip exposure as leverage. Compliance with Washington's rules is being framed by Beijing as self-harm, which tells you the argument is as much about political alignment as about semiconductors."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports China has published sweeping rules to enforce its twenty twenty-three counter-espionage law, taking effect on the first of February. They extend operational reach beyond traditional spying to activities involving artificial intelligence, drones and religion deemed threats to national security. Government agencies and companies must train staff, report suspected espionage and assist state-security authorities, while logistics, telecommunications and internet companies must provide necessary data and technical assistance in investigations."
+    },
+    {
+      "speaker": "B",
+      "text": "Authorities may examine suspects' financial, virtual and property assets. Producing or publishing material that deliberately fabricates or distorts facts in ways endangering national security would fall under the law, as would using the internet, data, artificial intelligence or drones for illegal acts endangering national security. Foreigners meeting people in China suspected of threatening national security could also be held accountable."
+    },
+    {
+      "speaker": "A",
+      "text": "The Straits Times, carrying Reuters reporting, says China conducted naval and air patrols around Scarborough Shoal in the South China Sea on Wednesday, according to its Southern Theatre Command. China calls the shoal Huangyan Dao, said the patrols were aimed at enhancing control and management over relevant waters and airspace, and described them as a countermeasure against what it called illegitimate and provocative acts. The Philippine embassy in Beijing did not immediately respond to a Reuters request for comment."
+    },
+    {
+      "speaker": "B",
+      "text": "CNA reports North Korea's Kim Jong Un called the American strike on Cuba an aggressive and barbaric violation of sovereignty, in a speech to the Supreme People's Assembly on Tuesday reported by state media on Wednesday. Yet he also said North Korea could get along well with the United States if Washington respected its constitutional status and withdrew what he called its hostile policy, and that he retained good feelings towards President Trump."
+    },
+    {
+      "speaker": "A",
+      "text": "Kim disclosed North Korea had deployed mobile and underground intercontinental ballistic missile systems in three locations this year, with two newly formed strategic missile units to be on combat alert duty from January. He called South Korea an enemy state, said Pyongyang must thoroughly ignore Seoul, and described nuclear possession as a core interest. The Cuba strike is being used as a justification for nuclear deterrence, while the door to a Trump meeting is left open, on terms that imply acceptance of North Korea as a nuclear state."
+    },
+    {
+      "speaker": "B",
+      "text": "CNA also reports South Korea's spy agency said North Korea stole a record seven billion American dollars in cryptocurrency from overseas virtual-asset firms in twenty twenty-six, including Binance. That is equivalent to nine point three trillion won and was described as Pyongyang's highest-ever cryptocurrency haul. Binance released a detailed investigation in November into a six billion dollar hack carried out over about four hours on the twenty-ninth of October and attributed by the FBI to North Korea-affiliated hackers; Pyongyang denied the allegations."
+    },
+    {
+      "speaker": "A",
+      "text": "Chainalysis separately said North Korea was suspected to be linked to nearly eight billion dollars in stolen funds across forty-one attacks this year, with its share of total hack losses rising from fifteen per cent in twenty twenty-one to eighty-six per cent in twenty twenty-six as of early December. Keep those two estimates distinct, but the direction is clear: cyber theft at strategic scale is a sanctions-evading revenue stream, and Seoul warned artificial intelligence in attack and defence raises the risk of large, cascading damage next year."
+    },
+    {
+      "speaker": "B",
+      "text": "To the world, and Ukraine first. CNA, with AFP reporting, says Russia and Ukraine exchanged deadly strikes hours before a New Year truce. Russia blamed Kyiv for an attack on a food shop and police station in Lgov, in the Kursk region, saying ten people were killed, eight civilians and two police officers, according to regional governor Alexander Khinshtein. In Kyiv's suburbs, one person was killed and another wounded, according to the capital's military administration."
+    },
+    {
+      "speaker": "A",
+      "text": "A blackout triggered by Russian strikes stranded two hundred and twenty-three miners underground in Kryvyi Rig; all were later rescued. President Volodymyr Zelenskiy said Russia fired over fifty missiles and around three hundred and fifty drones overnight at key infrastructure. Emergency power outages affected nine regions including Kyiv, according to Ukrenergo, and rolling blackouts in the capital have left some homes without electricity for up to twenty-one hours a day. Reuters separately reported seven of Kyiv's ten districts were without electricity on Wednesday."
+    },
+    {
+      "speaker": "B",
+      "text": "The forty-eight-hour pause, the second of three American-brokered Christmas and New Year ceasefires, was due to take effect at nine-oh-one on Wednesday evening Greenwich Mean Time, which is five-oh-one this morning in Singapore. Heavy strikes immediately before a truce underline how fragile these holiday pauses are, and how central energy infrastructure remains to the war: the target is not only the grid, but the ability to get through winter."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports the diplomacy is moving in parallel. Kremlin aide Yuri Ushakov said a new round of American-coordinated Russia-Ukraine peace talks could take place next month, after a phone call between Presidents Putin and Trump on Wednesday. American envoys Steve Witkoff and Jared Kushner are working towards holding a new round in Abu Dhabi as early as January. A first round there in November produced no breakthrough."
+    },
+    {
+      "speaker": "B",
+      "text": "Moscow and Kyiv exchanged three hundred and fifty prisoners each on Wednesday, even as the strikes continued. Ushakov said President Putin told President Trump Russia wanted a comprehensive peace settlement, not a short-term ceasefire, and the two presidents also discussed Cuba, with President Putin relaying views from Cuban President Miguel Díaz-Canel after their Tuesday call. January diplomacy is being teed up while fighting continues, and Moscow's language suggests it is not signalling a simple freeze."
+    },
+    {
+      "speaker": "A",
+      "text": "On Cuba itself, CNA, with AFP reporting, says President Trump claimed Secretary of State Marco Rubio had held extremely good talks with unnamed figures in Havana, speaking to them daily and hourly. The New York Times and CNN reported Rubio had spoken to Raul Guillermo Rodriguez Castro, grandson of former Cuban leader Raul Castro. Cuban officials said one person was injured in Monday's attack on the Havana naval shipyard, and a King's College London drone expert told AFP the drones shown appeared fairly small and somewhat unsophisticated, though potentially consequential."
+    },
+    {
+      "speaker": "B",
+      "text": "Pope Leo the Fourteenth said on Wednesday national sovereignty should be respected and called for sincere and constructive dialogue between Washington and Havana. The Federal Aviation Administration reopened most airspace over Cuba, including Havana, to American airlines on Tuesday, and Copa Airlines said it would resume daytime Panama-Cuba flights from Wednesday. Cuban human-rights groups reported at least seven opposition figures detained since the bombing. Washington is pairing military pressure with a claimed backchannel; whether Havana confirms any such talks, and on what terms, is the key test."
+    },
+    {
+      "speaker": "A",
+      "text": "The legal criticism sharpened. The United Nations human rights office published a joint statement by ten independent experts appointed by the Human Rights Council, condemning the strikes in the strongest terms. They called the attack an act of aggression against a sovereign state and a flagrant violation of the United Nations Charter, arguing mere possession of weapons is not an armed attack, and that a unilateral strike to destroy another state's weapons posing no real threat has no basis."
+    },
+    {
+      "speaker": "B",
+      "text": "The experts warned attempts to impose political change by force undermine Cuban self-determination, and said the fuel blockade in place since January continues to affect rights to development, education, health, food and water. They called on the United States to cease force, lift the fuel blockade and unilateral sanctions, and review Cuba's state-sponsor-of-terrorism designation. If a Security Council veto blocks action, they urged the General Assembly to use the Uniting for Peace procedure. That frames Cuba not only as a bilateral crisis, but as a precedent other states are watching."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters reports top national security aides to President Trump gathered at his Mar-a-Lago club in Florida on Wednesday to discuss next steps on Iran, according to two people familiar with the meeting. A second person said Cuba could also be on the agenda. President Trump has suggested Iran may have supplied drones in Cuba that were targeted by American airstrikes on Monday. That alleged link is doing a lot of work in Washington's justification, so the evidence for it will matter well beyond Havana."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters also reports Israel's military said on Wednesday it struck a weapons shipment in the northern Lebanese city of Tripoli intended for Iran-backed Hezbollah, a rare attack on predominantly Sunni Muslim northern Lebanon. Lebanon's state news agency said no casualties were reported and that an Israeli drone targeted a passenger bus with Syrian licence plates on the Tripoli highway; Lebanese media reported an initial strike narrowly missed the bus, passengers fled, and a second strike hit it. There was no immediate Hezbollah comment."
+    },
+    {
+      "speaker": "A",
+      "text": "Two shorter world items. Reuters reports a Saudi airstrike on a vehicle killed twelve people in Yemen's Al Dalea province on Wednesday, according to a spokesman for the Houthi-run health ministry. And Reuters reports at least twenty-five people died after a week of the heaviest snowfall in decades in Indian Kashmir, with more than one thousand stranded tourists and locals rescued over the previous twenty-four hours, temperatures below minus fifteen degrees Celsius, and avalanches killing at least twenty-one people including four Indian Army personnel."
+    },
+    {
+      "speaker": "B",
+      "text": "And in Britain, Reuters reports the New Year honours list includes one thousand one hundred and seventy-one people. Wallace and Gromit creator Nick Park was knighted for services to animation, the creative industries and charity; Formula One driver Lando Norris was made an MBE; Paralympian Sarah Storey was elevated to Dame Grand Cross for services to active travel; and Daniel Walker, rabbi of the Manchester synagogue where two people were killed in an October twenty twenty-five attack, was made an OBE. A list that manages, in the British way, to put clay animation and communal resilience on the same page."
+    },
+    {
+      "speaker": "A",
+      "text": "Economics and markets. The Business Times reports Singapore shares fell on Wednesday, with the Straits Times Index losing zero point six per cent, or thirty-one point five one points, to four thousand eight hundred and fifty-eight point zero two, reversing part of Tuesday's one point three per cent rise. DBS lost zero point seven per cent to sixty-one dollars seventy-two cents, OCBC fell one point two per cent to twenty-four dollars eighty-six cents, and UOB fell zero point eight per cent to thirty-four dollars twenty-nine cents."
+    },
+    {
+      "speaker": "B",
+      "text": "Seatrium was the top STI gainer, up nine point eight per cent to one dollar fifty-seven cents, and the most actively traded stock, as the market reacted to the Mexico liquefied natural gas contract covered yesterday. Thai Beverage was the worst performer, down two point four per cent. Regionally, Hong Kong rose one per cent, Tokyo zero point five per cent and Kuala Lumpur zero point four per cent, while Seoul fell one point two per cent."
+    },
+    {
+      "speaker": "A",
+      "text": "Globally, Reuters reports world shares stayed down after hawkish Federal Reserve minutes, and oil dropped. The S and P five hundred lost zero point eight four per cent to seven thousand three hundred and thirty-one point four four, the Nasdaq Composite shed zero point eight three per cent, and the Dow fell zero point nine eight per cent on Wednesday. That pushed the S and P five hundred down zero point two per cent for December, on track for a fourth straight monthly decline. MSCI's global gauge dipped zero point five six per cent, while Europe's STOXX six hundred finished up zero point two per cent, a ninth straight gain."
+    },
+    {
+      "speaker": "B",
+      "text": "The new information was in the minutes of the Fed's early-December meeting, which unanimously approved a quarter-point increase: a solid majority of officials saw a need for further rate hikes in twenty twenty-seven. For a passive investor watching global equities through something like VWRA, that is the tension in one line: earnings and artificial intelligence optimism on one side, a central bank still leaning against inflation on the other, and December refusing to provide the usual seasonal comfort."
+    },
+    {
+      "speaker": "A",
+      "text": "Oil fell sharply. Reuters reports Brent settled two dollars thirty-four cents, or two point six two per cent, lower at eighty-seven dollars three cents a barrel, and American crude lost two dollars fifty-seven cents to seventy-six dollars thirty-six cents, after a rise in American crude stockpiles. Yet both benchmarks are on track for their largest year-on-year jumps since twenty twenty-one, driven by supply disruption from the American-Israeli war with Iran. The dollar index rose zero point one nine per cent, the euro eased, and the yen strengthened zero point two two per cent to one hundred and sixty-two point three nine per dollar."
+    },
+    {
+      "speaker": "B",
+      "text": "Artificial intelligence and technology. Reuters reports SpaceX engineers covertly used Anthropic models, through distillation, using one model's answers to train another, to train Grok, citing current and former employees in New York Times reporting. The practice is prohibited by Anthropic and most other companies' terms. After senior Anthropic leaders complained, SpaceX and Tesla staff were told access was disabled, effective immediately, last month, and projects involving hundreds of workers training Grok on Anthropic artificial intelligence were shut down."
+    },
+    {
+      "speaker": "A",
+      "text": "After an earlier cutoff in January, some engineers reportedly used personal accounts and third-party services such as Blackbox AI. SpaceX shares fell more than three per cent in morning trading, and Reuters' market wrap later put them closing two point three per cent lower; Anthropic edged lower. Neither company immediately responded to Reuters. The awkward context is that in May Anthropic agreed to use SpaceX's Colossus one facility in Memphis, with over two hundred and twenty thousand Nvidia processors, and could pay SpaceX up to one hundred and twenty point five billion dollars through twenty twenty-nine under IPO-filing agreements. Landlord, tenant and alleged homework-copying, all in one relationship."
+    },
+    {
+      "speaker": "B",
+      "text": "CNA, carrying Reuters reporting of The Information, says Oracle arranged to borrow nearly sixteen billion dollars from Broadcom to buy OpenAI's custom Jalapeño chips, in what was described as the first such financing arrangement for OpenAI, with a Broadcom loan of up to fifteen point seven billion dollars. The arrangement could see Oracle own the chips outright and lease them back to OpenAI, and total purchases could exceed the loan amount. Reuters could not immediately verify the report, Oracle declined to comment, and Broadcom and OpenAI did not immediately respond, so treat this as reported, not confirmed."
+    },
+    {
+      "speaker": "A",
+      "text": "Jalapeño, unveiled in June, is OpenAI's first custom artificial intelligence chip, designed with Broadcom for inference. Oracle had disclosed a loan agreement of up to fifteen point seven billion dollars earlier in December without naming the supplier, and Broadcom separately disclosed a same-size loan for a customer's artificial intelligence equipment without naming the customer."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters also reports banks around the world are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays, with moves across Asia and Europe this week and regulators stepping up scrutiny. In Italy, the government said cyberattacks surged more than tenfold in the final quarter from a year earlier, with one thousand four hundred and twenty-two incidents with confirmed impact between the first of October and the twenty-eighth of December, compared with one hundred and thirty-seven in the same period of twenty twenty-five."
+    },
+    {
+      "speaker": "A",
+      "text": "Italy recorded one hundred and one confirmed cyber incidents between the twenty-third and twenty-eighth of December alone, compared with six a year earlier, with banks, energy and telecoms companies among the main targets, and some officials suspecting Russia might be behind a campaign to disrupt daily life in countries supporting Ukraine."
+    },
+    {
+      "speaker": "B",
+      "text": "Commentary now. Juan Pablo Spinetto, writing for Bloomberg Opinion and republished by CNA Commentary, argues President Trump's Cuba gambit lacks a clear endgame. Monday's precision bombings of Cuban military sites may be a first, he writes, but the absence of a clear regime-change endgame repeats decades of American difficulty with Cuba. Havana's leaders, long preparing for invasion, are unlikely to flee after limited strikes, and power shared among the Communist Party, the Castro family and the military complicates negotiation or finding collaborators."
+    },
+    {
+      "speaker": "A",
+      "text": "Even regime collapse, Spinetto argues, would require monumental nation-building, and twelve previous American presidents concluded the costs outweighed the rewards. Cuba is likely to seek regional sympathy over the violation of international law and exploit limited American domestic support, testing President Trump's tolerance before making concessions. Brazil and Mexico's left governments condemned the attack, while right-leaning allies are pulled into the Cuba agenda. His conclusion is that without goals, a transition plan or an exit strategy, tactical ambition risks strategic emptiness."
+    },
+    {
+      "speaker": "B",
+      "text": "That is a strong argument, with one caveat: the claimed Rubio backchannel, if it is real and substantive, could be the beginnings of an endgame rather than its absence, though Washington has not said what concessions it wants or what Havana would receive. The test in the next few days is whether the talks produce anything verifiable, or whether extremely good remains an adjective in search of a noun."
+    },
+    {
+      "speaker": "A",
+      "text": "That is the briefing for Thursday, the thirty-first of December. Budget help is promised, bills are rising, breaches are widening, and ceasefires and backchannels are being tested in real time."
+    },
+    {
+      "speaker": "B",
+      "text": "We will be back tomorrow with the first briefing of the new year. Until then, have a good New Year's Eve."
+    }
+  ]
+}
