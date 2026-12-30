@@ -1,0 +1,358 @@
+{
+  "title": "Morning Briefing - Claude, 31 Dec 2026",
+  "summary": "How the Maybank attacker got in, and banks' compensation pledge; NHG Health, police, NTUC Health and Thomson Medical breaches; PM Wong on Budget 2027; electricity up 7.3% and U-Save rebates; MAS fines; what changes on 1 January; Ukraine truce after deadly strikes; Cuba and Iran; France's cyberattacks; Snap settlement; Taiwan and UMNO; STI down 0.6%, bank shares' year and hawkish Fed minutes; SpaceX, Grok and Claude; NSA encryption warning; commentaries on AI's nuclear moment, China's subsidies and the 60:40 portfolio",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "It's Thursday, the thirty-first of December. We now know how the attacker got into Maybank, and the answer is that there were two weak doors, one behind the other."
+    },
+    {
+      "speaker": "B",
+      "text": "A New Year ceasefire between Russia and Ukraine began just after five this morning, Singapore time, at the end of a very violent day. And Wall Street is one session away from an unhappy milestone, after the Federal Reserve made it plain that it isn't finished raising rates."
+    },
+    {
+      "speaker": "A",
+      "text": "Singapore first, and Maybank. The Monetary Authority and the Cyber Security Agency published their findings last night. The attacker exploited a weakness in the way the bank's internet banking checked who was logging in, and used it to start transfers."
+    },
+    {
+      "speaker": "B",
+      "text": "Then a second weakness allowed the attacker to skip the second factor. That's the extra confirmation which is supposed to prove that it's really you. So this wasn't customers being careless with passwords. The lock was faulty, and so was the bolt."
+    },
+    {
+      "speaker": "A",
+      "text": "The important sentence for everybody else is that the other key banks have checked their own apps and websites, and haven't found similar weaknesses. That's reassuring, although it's the banks that did the checking. Maybank says that its fixes have been validated by outside specialists."
+    },
+    {
+      "speaker": "B",
+      "text": "The affected customers have been reimbursed, and Maybank's web banking is still suspended while testing goes on. Six branches will open tomorrow, on New Year's Day, and again on Sunday. They include Nex, Tampines, Jurong Point and Clementi."
+    },
+    {
+      "speaker": "A",
+      "text": "The other useful thing came from the Association of Banks. Yesterday we talked about whether a promise from one bank was the same as a rule for all of them. The association now says that banks will compensate customers for losses that come from a breach of the banks' own defences, or those of their outside suppliers."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a real step. But listen to the next part. In other circumstances, banks will look at each case and consider goodwill payments. So if the bank's systems fail, you're covered. If you're the one who's tricked, you're relying on goodwill. The line between those two is where the arguments will be."
+    },
+    {
+      "speaker": "A",
+      "text": "It also warned that banks may lower transfer limits, or suspend some online services for a while, as a precaution. The authorities suggest keeping another way to pay to hand. They list several, and the last one on the list is cash. It's been a while since anybody recommended that as a technology."
+    },
+    {
+      "speaker": "B",
+      "text": "Elsewhere the damage keeps growing. NHG Health said last week that the personal data of about one point one million people had been accessed. It now says that for two hundred and forty-six thousand of them, that included information from Healthier SG."
+    },
+    {
+      "speaker": "A",
+      "text": "That means blood pressure, blood glucose and cholesterol readings, vaccination details, and even people's exercise and weight plans. NHG says the medical records used for clinical care are kept separately, and weren't touched. Everybody affected is being contacted."
+    },
+    {
+      "speaker": "B",
+      "text": "The police have had a breach as well. More than two hundred people had information accessed through two online services. One handles driving licence records, and the other is used for reports about suspicious transactions. The cause was a vendor's configuration error, and the police say it's been fixed."
+    },
+    {
+      "speaker": "A",
+      "text": "And there's a detail in that one worth noticing. The unusual traffic was spotted on Boxing Day. But some of the access to the driving records went back to the third of December, and the first to the fifth of October. So for nearly twelve weeks, nobody knew."
+    },
+    {
+      "speaker": "B",
+      "text": "Two more names joined the list yesterday. NTUC Health says that about four thousand profiles from its nursing homes may have been exposed. And Thomson Medical has reported unauthorised access to its systems. It hasn't yet said what was taken, or how many people are affected. Patient care carries on as normal at both."
+    },
+    {
+      "speaker": "A",
+      "text": "Second, the Budget. The Prime Minister has now explained why Jeffrey Siow will deliver it in February. Lawrence Wong says that Mr Siow has been taking on more at the finance ministry, and that it's timely for him to present the measures and answer for them in Parliament."
+    },
+    {
+      "speaker": "B",
+      "text": "Timely is a carefully chosen word. It tells you that something is happening, without telling you what. But the more interesting part was about the money. Mr Wong says the economy has beaten expectations three years in a row, and that corporate tax receipts in particular have been strong."
+    },
+    {
+      "speaker": "A",
+      "text": "There's also new revenue coming from the global minimum tax on large multinationals. So he's promising extra help for households and businesses, more investment for an ageing population, and a buffer for shocks. All of that, while most rich countries are arguing about what to cut."
+    },
+    {
+      "speaker": "B",
+      "text": "He put a warning next to it, though. The country can't assume that revenue will keep beating expectations year after year. That's right, and it matters where the money comes from. Corporate tax is generous in good years, and it reflects a small number of very large companies. I'd want one-off income to pay for one-off things."
+    },
+    {
+      "speaker": "A",
+      "text": "Third, the electricity bill. From tomorrow the regulated household tariff goes up by seven point three per cent. For a family in a four-room flat, that's an average of seven dollars eighty-six a month more, before GST. Gas goes up by four point one per cent."
+    },
+    {
+      "speaker": "B",
+      "text": "The reason is the Middle East, with a delay. The tariff is based on gas prices from October to the middle of December. About ninety-five per cent of Singapore's electricity comes from imported natural gas, so a crisis in the Gulf arrives here as an envelope from SP Group, roughly one quarter later."
+    },
+    {
+      "speaker": "A",
+      "text": "There is some help. More than a million HDB households will get double the usual U-Save rebates in January. For a four-room flat, that's a hundred and fifty dollars. By our arithmetic, the tariff increase costs that same flat about twenty-four dollars over the quarter. So the rebate covers the increase several times over."
+    },
+    {
+      "speaker": "B",
+      "text": "And people have been hedging. The Straits Times says that the share of households on fixed-price electricity plans has risen from under thirty-seven per cent in February to nearly forty per cent. One consultant from Rystad Energy expects oil prices to fall in the coming quarters, which would make fixing today look less clever. That's the trouble with insurance. It's only a bargain when things go wrong."
+    },
+    {
+      "speaker": "A",
+      "text": "Fourth, a fine, or rather three of them. The Monetary Authority has penalised CIMB's Singapore branch, the brokerage CGS International, and the fund manager Raffles Family Office. The total is five and a half million dollars, for failures in their controls against money laundering."
+    },
+    {
+      "speaker": "B",
+      "text": "In CIMB's case, some unusually large transactions had been flagged as suspicious by the bank's own system, and they weren't reviewed properly. So the alarm worked. It rang, and it seems that nobody got up. The chief executive of Raffles Family Office has been reprimanded personally, which for a wealth manager may sting more than the money."
+    },
+    {
+      "speaker": "A",
+      "text": "Fifth, what changes at midnight. The gantries for electronic road pricing stop being the way you're charged, and Singapore moves to the satellite system. The structures themselves will take until June to remove or modify. So for six months there'll be large metal frames above the road that do nothing. They'll be the only things on the expressway not charging you."
+    },
+    {
+      "speaker": "B",
+      "text": "Your NETS CashCard stops working for road charges and car parks after today, and you have until the end of March to get back what's left on it. Grab's platform fee is due to go up by twenty cents a ride in the new year. And passengers flying out of Singapore will start paying the green fuel levy, from one dollar in economy, on tickets bought since October."
+    },
+    {
+      "speaker": "A",
+      "text": "The bigger change for drivers comes on the first of March, when the alcohol limit is cut by more than half. The breath limit goes from thirty-five micrograms to fifteen. First offenders can be jailed, even when nobody has been hurt. There were a hundred and forty-nine road deaths in 2025, the most in ten years, so it's hard to call that excessive."
+    },
+    {
+      "speaker": "B",
+      "text": "To Ukraine now, and the truce. It's due to last for forty-eight hours, until early on Saturday, Singapore time. It's the second of three short holiday ceasefires arranged by the United States, and the hours before it were dreadful."
+    },
+    {
+      "speaker": "A",
+      "text": "The worst was in Lgov, a Russian town near the border. The regional governor says that Ukrainian strikes killed eighteen people and injured forty. They hit a grocery store which was full of people shopping for the New Year, as well as police buildings. He says the dead included a four-year-old girl and her mother."
+    },
+    {
+      "speaker": "B",
+      "text": "In Ukraine, President Zelensky says that Russia fired more than fifty missiles and about three hundred and fifty drones. One person was killed at Boryspil, outside Kyiv. More than four hundred thousand families lost their electricity, and seven of the capital's ten districts were cut off. In Kryvyi Rih, two hundred and twenty-three miners were trapped underground by the blackout. They've all been brought out."
+    },
+    {
+      "speaker": "A",
+      "text": "And on that same day, the two sides exchanged prisoners. Three hundred and fifty from each side went home yesterday. We told you to expect fourteen hundred over two days, so that's half. A Ukrainian negotiator says there's also an agreement to exchange another five hundred each in early January."
+    },
+    {
+      "speaker": "B",
+      "text": "President Trump and President Putin spoke by telephone. Mr Trump says that he has a strong feeling Mr Putin would like to end the war. The Kremlin says that it wants a comprehensive settlement, and not a short-term ceasefire. American envoys are trying to arrange a new round of talks in Abu Dhabi as early as January."
+    },
+    {
+      "speaker": "A",
+      "text": "Those two statements sound alike, and they aren't. A comprehensive settlement, in Moscow's usage, means that Ukraine gives up land first. European governments say they see no evidence that anything has shifted. I'd put more weight on the prisoner lists than on the strong feelings."
+    },
+    {
+      "speaker": "B",
+      "text": "There was a useful correction about Kaliningrad, too, Russia's outpost between Poland and Lithuania. Ukraine had claimed that forty thousand Russian troops were on the way there. A senior NATO general, who is Lithuanian himself, says it's three to four thousand, joining a force of fewer than ten thousand."
+    },
+    {
+      "speaker": "A",
+      "text": "He adds that numbers there have halved since 2022, and he thinks the move is mainly theatre for a Russian audience. It's good to see it said. When your own side's claim is ten times too large, the most helpful thing an ally can do is get out a calculator."
+    },
+    {
+      "speaker": "B",
+      "text": "To Cuba. President Miguel Díaz-Canel says that his country won't surrender or kneel before the empire. At the same time, Mr Trump says that Marco Rubio is having extremely good talks with people in Havana, daily and even hourly. The New York Times and CNN report that one of them is a grandson of Raúl Castro."
+    },
+    {
+      "speaker": "A",
+      "text": "Those can both be true. Leaders often say never in public, while a relative answers the telephone. But the American aim isn't clear. Mr Rubio says that the Cuban people deserve to choose who leads them. For a government that has ruled for nearly seventy years, that isn't an opening offer. It's a notice to quit."
+    },
+    {
+      "speaker": "B",
+      "text": "The BBC has noticed who's missing. Vice-President JD Vance wasn't beside the president on Monday, and hadn't publicly said whether he supports the strike. Mr Rubio has been everywhere. Both are considered likely candidates for 2028, so each may be calculating what Cuba will look like by then."
+    },
+    {
+      "speaker": "A",
+      "text": "And it may not stay with Cuba. Reuters reports that Mr Trump's national security aides met at Mar-a-Lago yesterday to discuss the next steps on Iran, including possible military action. Democrats take control of Congress next week, and they've promised investigations. So the window for acting without much interference is closing, and I don't find that calming."
+    },
+    {
+      "speaker": "B",
+      "text": "Across to France, where the prime minister, Sébastien Lecornu, says the country faces an unprecedented wave of cyberattacks. The latest took down the website of the National Assembly, and replaced it with a black page and a drawing of someone with pink hair."
+    },
+    {
+      "speaker": "A",
+      "text": "It would be funny if it were the only one. Before Christmas, a hacker got into the state property registry, and reached eighty-one million records. An official website about parliamentary elections has also been knocked offline, and France votes for a president and a parliament from April. Mr Lecornu blames artificial intelligence for letting attackers work on an industrial scale."
+    },
+    {
+      "speaker": "B",
+      "text": "That's the same story as ours. Italy, Belgium, the Netherlands and Malta all reported attacks or limits on banking services in the last day. So Singapore isn't unusually careless. It's unusually connected, and it publishes the results."
+    },
+    {
+      "speaker": "A",
+      "text": "One more from America. Snap, the owner of Snapchat, will pay up to five hundred million US dollars to settle claims that its app was designed to be addictive to teenagers. It'll limit users aged thirteen to seventeen to ninety minutes a day in the states that have signed up."
+    },
+    {
+      "speaker": "B",
+      "text": "And that falls to an hour if rivals such as TikTok accept similar terms. It's rather a nice piece of design. Each company will do the right thing, provided that nobody else gains by it. On the same day, a federal judge refused to block California's law on social media for under-sixteens. Google, Meta and TikTok had all asked for that."
+    },
+    {
+      "speaker": "A",
+      "text": "Two from the region. China has turned its criticism of the American chip bill on Taiwan itself. A spokeswoman in Beijing accused the government in Taipei of betraying the interests of its own industry, by telling companies to comply with the new export controls instead of opposing them."
+    },
+    {
+      "speaker": "B",
+      "text": "There's a small grain of truth in there, since Taiwan's chip makers may lose some sales. But consider the position they're in. Washington's president says that they're part of China. Beijing says that they're too obedient to Washington. Taipei's reply is that its partnership with America is still the most vital deterrent."
+    },
+    {
+      "speaker": "A",
+      "text": "It has to say that, and it probably even believes it. Reuters says the concern in Taipei is about whether American policy is quietly shifting. The formal position hasn't changed. What's changed is how often somebody has to say that it hasn't."
+    },
+    {
+      "speaker": "B",
+      "text": "And in Malaysia, UMNO was given until today to say whether its ministers will stay in the cabinet. Late last night the party replied that it'll decide on the ninth of January, at a special assembly. It says that Anwar Ibrahim's reshuffle wasn't consistent with what the king had decreed."
+    },
+    {
+      "speaker": "A",
+      "text": "So a deadline has been answered with a different deadline. Yesterday we said that Mr Anwar had won the week. It's turning out to be rather a long week. In the meantime, the foreign, defence and trade ministers don't know whether they've got jobs in the new year."
+    },
+    {
+      "speaker": "B",
+      "text": "Markets, and it was a weak day for Singapore. The Straits Times Index fell zero point six per cent, to four thousand eight hundred and fifty-eight. That gives back about half of Tuesday's gain. Seatrium was the great exception, up nearly ten per cent on that gas contract in Mexico."
+    },
+    {
+      "speaker": "A",
+      "text": "All three banks fell. DBS lost zero point seven per cent, to sixty-one dollars seventy-two. OCBC was down one point two, at twenty-four eighty-six. UOB slipped zero point eight, to thirty-four twenty-nine."
+    },
+    {
+      "speaker": "B",
+      "text": "The Business Times has added up the year, and it isn't what you might expect. OCBC is ahead by about twenty-six per cent, and DBS by nine and a half. UOB is down by just over two. But the paper says that bank shares have dropped more than twenty per cent from their highs in the middle of the year."
+    },
+    {
+      "speaker": "A",
+      "text": "So a holder has had a respectable year, and a miserable two months. What's changed is the argument about interest rates. The old rule was that higher rates are good for banks. Analysts now point out that savers can move to Treasury bills, so banks have to pay more to keep deposits."
+    },
+    {
+      "speaker": "B",
+      "text": "Phillip Securities worries about margins, and about weaker property borrowers in China and America. Citi's analyst thinks that the sector could be entering a downturn. And the DBS research team expects bank shares to go sideways. A forecast of sideways, from a bank, about banks, is as near as you'll get to a sigh."
+    },
+    {
+      "speaker": "A",
+      "text": "Now New York. The S and P 500 lost zero point eight per cent, to seven thousand three hundred and thirty-one. That's three declines in a row. The Nasdaq also fell zero point eight, and the Dow about one per cent, to just below fifty thousand."
+    },
+    {
+      "speaker": "B",
+      "text": "And here's the unhappy milestone. The index is slightly down for December, with one session to go. If it stays that way, it'll be the fourth monthly loss in a row, the longest run since 2011. A year hasn't ended like that since 1941. The Santa Claus rally we were doubtful about yesterday seems to have been stopped at customs."
+    },
+    {
+      "speaker": "A",
+      "text": "The Fed's minutes explain some of it. Almost everybody at the December meeting thought that further rate rises would probably be appropriate. The rate is now between four and four and a quarter per cent. Most of them said that progress on inflation had stalled. Core inflation is running at three point four per cent, against a target of two."
+    },
+    {
+      "speaker": "B",
+      "text": "What interests me is the reason they give. They're putting less of the blame on oil and tariffs, and more on the sheer strength of the economy, above all the enormous investment in AI. If that's right, it won't fade by itself, as an oil shock does. The boom is pushing up the cost of the money that pays for the boom."
+    },
+    {
+      "speaker": "A",
+      "text": "Traders see about an eighty-five per cent chance of another quarter point at the end of January. The ten-year Treasury yield actually eased a little, to five point zero six per cent, which suggests that the minutes surprised nobody. But for S-REITs, the message doesn't change. Relief on borrowing costs isn't close."
+    },
+    {
+      "speaker": "B",
+      "text": "For a global tracker such as VWRA, it was another day when America pulled the other way. Europe's main index rose for a ninth session, and it's on course to beat the S and P 500 for the year. Tokyo added zero point five per cent yesterday, and finished 2026 up by more than twenty. Hong Kong gained one per cent, and Seoul lost one point two."
+    },
+    {
+      "speaker": "A",
+      "text": "And that's the case for owning the whole world. For years, the rest of it looked like dead weight beside American technology. This year it has been carrying some of the load. One caution for Singapore investors is the currency. The US dollar is at a twenty-two month high against the euro, and heading for its best year since 2015."
+    },
+    {
+      "speaker": "B",
+      "text": "Oil fell by more than two per cent. That's in spite of new Houthi strikes on Saudi Arabia, and the news from Mar-a-Lago. We said yesterday that the market was assuming that things would stay bad in an orderly way. It's still assuming it."
+    },
+    {
+      "speaker": "A",
+      "text": "AI, and the first story involves Anthropic, so here's the usual declaration. This script is written by Anthropic's model, Claude, and you should weigh this item accordingly. The New York Times reports that engineers at Elon Musk's SpaceX secretly used Claude to help train their own chatbot, Grok."
+    },
+    {
+      "speaker": "B",
+      "text": "The method is called distillation. You put questions to a strong model, and use its answers to teach a weaker one. It's common in the industry, and it's against the terms of service of most of the big developers. The paper says it went on for more than a year, with new workarounds each time that access was cut off."
+    },
+    {
+      "speaker": "A",
+      "text": "After Anthropic complained in November, staff at SpaceX and Tesla lost access to Claude. Mr Musk tells it differently. He says that he cut it off himself, briefly, in a dispute over what he calls tainted data. He says the matter was settled within days, and that the number of Claude examples in Grok's training was microscopic."
+    },
+    {
+      "speaker": "B",
+      "text": "He also argues that using an AI tool shouldn't give its maker a claim over your data, any more than a word processor owns your novel. And on that general point I have some sympathy. But it isn't quite the accusation. The complaint is that they used the word processor to build another word processor."
+    },
+    {
+      "speaker": "A",
+      "text": "The commercial side is stranger still. SpaceX has a deal worth up to a hundred and twenty billion US dollars to supply Anthropic with computing capacity until 2029. And Mr Musk says that Tesla signed a long-term agreement to use Claude only last week. So they're rivals, landlord and tenant, and customer, all at once. Anthropic didn't respond to Reuters."
+    },
+    {
+      "speaker": "B",
+      "text": "Second, and still on Anthropic, a follow-up to the theft at Google. Reuters quotes a source who says that Anthropic detected similar attempts to break in, and stopped them. According to the source, no code, customer data or model weights were affected."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd note that this is one unnamed person, and that it happens to be a flattering account. Reuters couldn't establish whether the same attacker was behind both. But Google did say on Tuesday that other AI companies had been targeted. And we still don't know precisely what was taken from Google, which is what decides how serious it is."
+    },
+    {
+      "speaker": "B",
+      "text": "Third, a warning about encryption, and it's less obscure than it sounds. At the start of December, America's National Security Agency said that AI had helped to find a significant threat to encryption, and didn't say which kind. Yesterday it named names."
+    },
+    {
+      "speaker": "A",
+      "text": "The important one is called P-256. It helps to protect the connection between your browser and a great many websites. Google and Mozilla have already said they're moving away from it. The agency wants everyone else to follow quickly."
+    },
+    {
+      "speaker": "B",
+      "text": "So should anybody panic? No. The research made public so far is a long way from a practical attack, and officials say that yesterday's notice doesn't mean the danger has grown. But they didn't answer when they were asked whether America's adversaries had already broken any of these codes. And a Belgian cryptographer told Reuters that progress has been substantial in a short time."
+    },
+    {
+      "speaker": "A",
+      "text": "For an ordinary person, the advice is dull and correct. Keep your browser and your phone updated, because that's how the replacement will arrive. For a bank with thirty-year-old systems, it's going to be a rather more eventful spring."
+    },
+    {
+      "speaker": "B",
+      "text": "On to commentary, and we have three. The first is about AI as well. Stephen Roach of Yale, a former chairman of Morgan Stanley Asia, writes in the Business Times that AI is our generation's nuclear moment. He has already argued elsewhere that America should nationalise its leading AI laboratories."
+    },
+    {
+      "speaker": "A",
+      "text": "He admits that the readers weren't persuaded. By his own count, the critical comments outnumbered the friendly ones by about three to two. But his point is that a small chance of a catastrophe still deserves serious attention. In 1955, Einstein and Bertrand Russell pressed the superpowers to face the nuclear danger, and in time they did."
+    },
+    {
+      "speaker": "B",
+      "text": "So he wants Washington and Beijing to stop treating AI as a race, and to work on safety together. He praises a prize-winning mathematician, Jacob Tsimerman, who has given up a tenured post in Toronto to start an institute for AI safety. It opens in January."
+    },
+    {
+      "speaker": "A",
+      "text": "I think the comparison is helpful, and also a little too tidy. You can count warheads, and you can photograph a silo from space. Mr Roach concedes that AI spreads as software, which is much harder to count. And the arms treaties came after the Cuban missile crisis, and not before it. I'd rather skip that stage, particularly this week."
+    },
+    {
+      "speaker": "B",
+      "text": "Nationalising is where he loses me. If the worry is reckless power, giving all of it to one government isn't obviously safer. I should add that a script written by an AI company's model has an interest in that question, so do discount my view as you see fit."
+    },
+    {
+      "speaker": "A",
+      "text": "The second is Robin Harding of the Financial Times, also carried by the Business Times. The OECD says that Chinese companies get three to eight times as much state support as their foreign rivals. Chinese economists say that the sum is wrong. And Mr Harding, surprisingly, thinks that they have a point."
+    },
+    {
+      "speaker": "B",
+      "text": "The error is in the yardstick. The OECD counts a loan as subsidised if it's cheaper than China's prime rate. But that rate is roughly an average for company loans, so about half of all loans will fall below it. By that method, you'd find subsidies almost anywhere you looked."
+    },
+    {
+      "speaker": "A",
+      "text": "But then he turns it round. China doesn't need to subsidise particular companies, because the whole system does it. Wages are held down, savers earn very little, and credit is poured into industry. He compares it to overstocking a field, and waiting to see which animal survives. The ones that do are very thin, and very hard to beat."
+    },
+    {
+      "speaker": "B",
+      "text": "It's a persuasive image, and a gloomy one for trade negotiators. You can take a subsidy to a tribunal. You can't really sue a country for saving too much. Where I'd add something is that the people who pay for this first are Chinese households. If that ever changes, it'll be because they've had enough, and not because of a ruling in Geneva."
+    },
+    {
+      "speaker": "A",
+      "text": "And the third is one for the end of the year. Steve Brice, the chief investment officer for Standard Chartered's wealth business, says that the old portfolio of sixty per cent shares and forty per cent bonds isn't dead. It was injured in 2022, when both halves fell together, and it's taken four years to recover."
+    },
+    {
+      "speaker": "B",
+      "text": "His case is that bonds protect you against falling shares when inflation is low, and fail to when it's high. He expects inflation to come down markedly after the first quarter. And bond yields are at their highest since the financial crisis, so you're at least paid properly while you wait."
+    },
+    {
+      "speaker": "A",
+      "text": "The timing is brave. He's published it in the same week that the Fed says that inflation has stalled. If the Fed is right, that recovery gets postponed again. It's also worth remembering that he works for a firm which sells portfolios, and he goes on to suggest up to a quarter in hedge funds and private markets for those with access."
+    },
+    {
+      "speaker": "B",
+      "text": "Quite. Although the plain part of the argument stands without that. A high-quality bond that yields around five per cent doesn't need a clever theory. And his best line of thought is about behaviour. He thinks that people probably lost more by freezing after 2022 than they did in the fall itself. That's a decent resolution for tomorrow. Have a plan, and don't redesign it in a bad week."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the briefing, and that's the year. Watch whether the ceasefire holds through to Saturday, how Wall Street closes tonight, and the emails from NHG Health."
+    },
+    {
+      "speaker": "B",
+      "text": "And if you're driving tonight, enjoy your last trip under a working gantry. We never thought we'd feel sentimental about them, and on reflection we don't. Happy New Year."
+    }
+  ]
+}
