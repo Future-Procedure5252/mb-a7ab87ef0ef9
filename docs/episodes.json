@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-12-18-muse",
-  "title": "Morning Briefing - Muse, 18 Dec 2026",
-  "summary": "Singapore exports slow as AI electronics surge; Canada framework; LionsBot; NSF jailed; Nvidia probe; Philippines and Japan rates; Foxconn; Anwar; Woolworths; Congress overrides Trump veto; Burnham to abolish Lords; Ukraine POW swap; STI and banks fall as Wall Street rallies; ECB hikes, BoE holds; Anthropic voice; White House AI accord; states sue AI firms; AP jobs tracker; Dolan on December markets.",
-  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-18-muse/morning-briefing-2026-12-18-muse.mp3",
-  "bytes": 10219315,
-  "seconds": 851,
-  "pub": "Thu, 17 Dec 2026 22:52:46 +0000"
- },
- {
   "date": "2026-12-19",
   "title": "Morning Briefing - Claude, 19 Dec 2026",
   "summary": "PM Wong on trust and ASEAN 2027; US firms' Singapore tax savings; MyRepublic breach; Instarem exit; Crimea bridge strike; AfD ban commission; Lutnick and chip tracking; Sara Duterte ousted; BoJ hike, BoE hold, STI outlook; Anthropic biology grants, OpenAI transparency; UN secretary-general deadlock",
@@ -241,6 +232,15 @@
   "bytes": 20046735,
   "seconds": 1670,
   "pub": "Wed, 30 Dec 2026 23:54:30 +0000"
+ },
+ {
+  "date": "2027-01-01-claude",
+  "title": "Morning Briefing - Claude, 1 Jan 2027",
+  "summary": "PM Wong's New Year message; healthcare ransom demands and new data breaches; JB-Singapore rail link tests done; new rules for motorists; driverless rides; Iran and Cuba; Trump tariffs; Ukraine truce; Macron's farewell; Xi on Taiwan; MERS in Urumqi; STI and Wall Street end 2026; AI and the Riemann hypothesis; Anthropic security; iPhone flaws; commentary on data theft, ageing and Putin",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2027-01-01-claude/morning-briefing-2027-01-01-claude.mp3",
+  "bytes": 18300015,
+  "seconds": 1524,
+  "pub": "Thu, 31 Dec 2026 23:54:21 +0000"
  },
  {
   "date": "2027-01-01-muse",

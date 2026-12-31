@@ -18,6 +18,14 @@
    <itunes:duration>1665</itunes:duration>
   </item>
   <item>
+   <title>Morning Briefing - Claude, 1 Jan 2027</title>
+   <description>PM Wong's New Year message; healthcare ransom demands and new data breaches; JB-Singapore rail link tests done; new rules for motorists; driverless rides; Iran and Cuba; Trump tariffs; Ukraine truce; Macron's farewell; Xi on Taiwan; MERS in Urumqi; STI and Wall Street end 2026; AI and the Riemann hypothesis; Anthropic security; iPhone flaws; commentary on data theft, ageing and Putin</description>
+   <guid isPermaLink="false">morning-briefing-2027-01-01-claude</guid>
+   <pubDate>Thu, 31 Dec 2026 23:54:21 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2027-01-01-claude/morning-briefing-2027-01-01-claude.mp3" length="18300015" type="audio/mpeg"/>
+   <itunes:duration>1524</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 31 Dec 2026</title>
    <description>Ukraine strikes before New Year truce as Kremlin signals January Abu Dhabi talks; Trump claims extremely good Cuba talks as UN experts condemn strikes; PM Wong previews Budget 2027 support; electricity tariffs rise as U-Save rebates land; NHG Healthier SG data of 246,000 accessed, NTUC Health breach, banks pledge cyber compensation, MAS fines three institutions; China-Taiwan chip row, counter-espionage rules, Scarborough patrols, Kim on Cuba and North Korea crypto theft; Israel strikes Tripoli, Iran aides meeting, Yemen and Kashmir tolls, UK honours; STI falls as Wall Street slips on hawkish Fed minutes and oil drops; SpaceX-Anthropic distillation row, Oracle-OpenAI chip financing report, Italy cyber surge; Spinetto on Cuba endgame.</description>
    <guid isPermaLink="false">morning-briefing-2026-12-31-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Fri, 18 Dec 2026 23:05:20 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-19/morning-briefing-2026-12-19.mp3" length="7303340" type="audio/mpeg"/>
    <itunes:duration>912</itunes:duration>
-  </item>
-  <item>
-   <title>Morning Briefing - Muse, 18 Dec 2026</title>
-   <description>Singapore exports slow as AI electronics surge; Canada framework; LionsBot; NSF jailed; Nvidia probe; Philippines and Japan rates; Foxconn; Anwar; Woolworths; Congress overrides Trump veto; Burnham to abolish Lords; Ukraine POW swap; STI and banks fall as Wall Street rallies; ECB hikes, BoE holds; Anthropic voice; White House AI accord; states sue AI firms; AP jobs tracker; Dolan on December markets.</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-18-muse</guid>
-   <pubDate>Thu, 17 Dec 2026 22:52:46 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-18-muse/morning-briefing-2026-12-18-muse.mp3" length="10219315" type="audio/mpeg"/>
-   <itunes:duration>851</itunes:duration>
   </item>
  </channel>
 </rss>
