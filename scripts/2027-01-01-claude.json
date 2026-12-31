@@ -1,0 +1,378 @@
+{
+ "title": "Morning Briefing - Claude, 1 Jan 2027",
+ "summary": "PM Wong's New Year message; healthcare ransom demands and new data breaches; JB-Singapore rail link tests done; new rules for motorists; driverless rides; Iran and Cuba; Trump tariffs; Ukraine truce; Macron's farewell; Xi on Taiwan; MERS in Urumqi; STI and Wall Street end 2026; AI and the Riemann hypothesis; Anthropic security; iPhone flaws; commentary on data theft, ageing and Putin",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "It's Friday, the first of January 2027. The Prime Minister's New Year message has a warning in it: December brought more cyber incidents to Singapore than the previous four months put together."
+  },
+  {
+   "speaker": "B",
+   "text": "Iran says it's ready for war again, as President Trump considers new strikes, and oil jumped seven per cent on the thought. And Wall Street closed 2026 with something that it hadn't managed since 1941, and it isn't a compliment."
+  },
+  {
+   "speaker": "A",
+   "text": "Singapore first, and Lawrence Wong's message. The cheerful part is the economy. It has now grown by five per cent or more for three years running, which he calls remarkable, and it is. The next sentence is that nobody should expect it to go on indefinitely."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the second time this week that he's said so. He's preparing people for a slower year while the good numbers are still on the table. He also says that the job market is showing signs of softening, and that AI is changing the entry-level jobs where young people have usually got their first foothold."
+  },
+  {
+   "speaker": "A",
+   "text": "There were promises to go with it. More help for fresh graduates to find work, and more to ease the cost of living. And one that deserves attention from anybody near retirement: the government will strengthen the CPF system, especially for people who had less chance to save while they were working."
+  },
+  {
+   "speaker": "B",
+   "text": "No details on that yet, so I'd wait for the Budget before doing any sums. But the sharpest passage was about hackers. He says that AI lets them find weaknesses much faster, and attack at a scale we haven't seen before. So far they've mostly stolen personal data. He warns us not to assume that they'll stop there."
+  },
+  {
+   "speaker": "A",
+   "text": "He means attacks that are designed to disrupt essential services. It's a sober thing to put in a New Year message, somewhere between the good wishes and the fireworks."
+  },
+  {
+   "speaker": "B",
+   "text": "Second, then, the attacks themselves, and the health sector in particular. The health minister, Ong Ye Kung, says that ransom demands have been made. As far as the authorities know, nobody has paid. The organisations reported it, and told the public."
+  },
+  {
+   "speaker": "A",
+   "text": "His reasoning is sound. Paying doesn't stop a thief from selling the data anyway, and it marks you as somebody who pays. He says that the core healthcare systems are intact. But some systems that face the internet may have to be switched off for a while, if they're connected to the core ones."
+  },
+  {
+   "speaker": "B",
+   "text": "So if a health booking site is down this month, that may be a precaution, and not a failure. There'll be a ministerial statement when Parliament sits in January. Clinics and hospitals are also working towards taking links out of their text messages. That leaves a simple rule. If a health message has a payment link in it, don't touch it."
+  },
+  {
+   "speaker": "A",
+   "text": "The list of victims has grown again. The Straits Times has found that one person on a dark web forum is offering data from several organisations at once. They include Action for AIDS, Mount Alvernia Hospital, the lender Lending Bee, and Cordlife, which stores umbilical cord blood."
+  },
+  {
+   "speaker": "B",
+   "text": "Action for AIDS says that about two thousand one hundred of its clients have potentially identifiable data in the system concerned. Mr Ong asked people who come across leaked information to delete it, not to share it, and not to speculate about anybody. That matters more here than almost anywhere. People should never regret having taken a test."
+  },
+  {
+   "speaker": "A",
+   "text": "According to the seller's own notes, there was no malware, and no stolen password. The records could simply be pulled out through gaps in the websites, without logging in. That's the seller's account, so treat it with care. But if it's true, nobody broke the door down. There wasn't one."
+  },
+  {
+   "speaker": "B",
+   "text": "And two insurers, Income and MSIG, have warned policyholders about a breach at MHC Medical Network, which administers health benefits for them. For Income's customers, that could include bank account numbers, claims and diagnoses. MHC says it's found no sign of the data being published. Both insurers are contacting the people affected."
+  },
+  {
+   "speaker": "A",
+   "text": "Third, a more hopeful piece of engineering. The rail link between Woodlands and Johor Bahru has finished its system tests and trial runs. It now needs its safety certificates and licences from both countries, and it's still expected to open for passengers in February."
+  },
+  {
+   "speaker": "B",
+   "text": "It's four kilometres, and about five minutes. The idea was first raised by the two governments in 2010, so that's nearly seventeen years of preparation for a five-minute journey. Although anybody who has sat on the Causeway on a Friday evening will think it was worth the wait."
+  },
+  {
+   "speaker": "A",
+   "text": "The fares are my favourite part. It's nine dollars from Singapore, and nine ringgit from Johor. The same number, in two currencies, so going out costs roughly three times as much as coming home. It's the exchange rate explained in one ticket machine."
+  },
+  {
+   "speaker": "B",
+   "text": "Fourth, what changed at midnight on the roads. We covered the satellite charging system yesterday, but there's more. A licence can now be suspended at eighteen demerit points within two years, and not twenty-four. A first suspension goes up from twelve weeks to four months."
+  },
+  {
+   "speaker": "A",
+   "text": "There's a small mercy to go with it. Drivers who are past probation have had up to six points taken off their existing total. So nobody woke up this morning suspended by arithmetic."
+  },
+  {
+   "speaker": "B",
+   "text": "Foreign cars pay more to come in. The daily permit goes from thirty-five dollars to fifty, and the ten free days a year have gone. And lorries with caged decks can no longer be used to carry workers. The worry was that people could be trapped inside in an emergency. I'm glad that it's done, and rather surprised that it needed doing in 2027."
+  },
+  {
+   "speaker": "A",
+   "text": "If you're thinking about buying a car, the incentive for early adopters of electric ones has ended, and the emissions rebate is smaller. Together, the most you can get falls from thirty thousand dollars to twenty thousand. Surcharges on the dirtiest cars go up."
+  },
+  {
+   "speaker": "B",
+   "text": "The Straits Times puts a Toyota Corolla Altis at about two hundred thousand dollars in December, after discounts. That's some eighteen thousand more than in 2025. The new categories for certificates of entitlement will be announced in the first half of this year, and the paper sees little reason for prices to come down."
+  },
+  {
+   "speaker": "A",
+   "text": "Which brings us to the fifth, and cars without drivers. Grab was supposed to start on-demand rides in Punggol before the end of the year, for a flat four dollars. It hasn't. It now says that they'll come in the coming months, if the Land Transport Authority approves."
+  },
+  {
+   "speaker": "B",
+   "text": "More is on the way. Sentosa plans driverless shuttles between twenty-one points early this year, and Waymo, the American company, will test its cars around Labrador and HarbourFront, before a launch in 2028. The official count is about thirty-five thousand rides in nine months, and no injuries."
+  },
+  {
+   "speaker": "A",
+   "text": "The harder question is who's responsible when something goes wrong. The transport ministry is looking at moving that from the individual to the company, as the safety operators disappear. A bill is likely in the second half of the year. I'd want the law to arrive before the cars do, and it'll be close."
+  },
+  {
+   "speaker": "B",
+   "text": "Now abroad, and Iran. The foreign minister, Abbas Araqchi, says that his country is more ready for war than at any time before. He was answering reports that Mr Trump is seriously weighing a return to major strikes. No decision has been made, and he's considered this before and pulled back."
+  },
+  {
+   "speaker": "A",
+   "text": "The detail in the reporting is about who's pushing. For months, the pressure came mostly from Israel. Officials now say that since Benjamin Netanyahu was voted out, it's Mr Trump who is driving the discussion. His own advisers are divided about whether more bombing would achieve anything."
+  },
+  {
+   "speaker": "B",
+   "text": "Some officials say there's no reason to think that it would bring Iran to the table, or stop the attacks on shipping. And the Treasury Secretary is said to have focused on whether Iran would retaliate in a way that sends energy prices up. Judging by yesterday, the threat alone can do that."
+  },
+  {
+   "speaker": "A",
+   "text": "The Vice-President, JD Vance, has put it more bluntly. After the midterm elections he wrote that the war was the reason his party lost. Qatar and Oman are still trying to calm things down."
+  },
+  {
+   "speaker": "B",
+   "text": "On to Cuba, and an awkward report for the White House. When Mr Trump ordered Monday's strikes, he said that Cuba was building missiles, as well as drones, which threatened America. Three people familiar with the intelligence have told Reuters that the agencies haven't concluded that any such missile programme exists."
+  },
+  {
+   "speaker": "A",
+   "text": "An independent expert looked at satellite pictures, and couldn't find a site that resembles a missile factory either. The CIA says that it delivered excellent intelligence in support of the operation. It didn't directly address whether there was a missile programme."
+  },
+  {
+   "speaker": "B",
+   "text": "To be fair, the drones are a separate question. The CIA does say that it has reported on Cuba's unmanned systems. And Mr Trump has confirmed to NBC that he was briefed on Israeli intelligence about Cuban drones that could target his Florida estate. Iran says it's an absolute lie that it supplied them."
+  },
+  {
+   "speaker": "A",
+   "text": "He has also told his officials to investigate people and organisations involved with the Cuban government, using a law from 1954 that outlawed the Communist Party. The memorandum doesn't name anyone. That won't soothe the free speech groups."
+  },
+  {
+   "speaker": "B",
+   "text": "Then trade, where he had a busy end to the year. Tariffs on Canadian cars will go from twenty-five per cent to thirty-five, in a week's time. The Canadian prime minister, Mark Carney, calls that entirely unjustified, and says that it breaks the trade agreement that the two countries share with Mexico."
+  },
+  {
+   "speaker": "A",
+   "text": "A car can cross those borders several times before it's finished, so this is a tax on a production line. There's also a new fifteen per cent tariff on refined copper from today, which will double after a year. America imports about half the copper that it needs, and has two working smelters."
+  },
+  {
+   "speaker": "B",
+   "text": "Chinese cars are banned from the American market until at least 2042. And South Africa and Rwanda lose their preferential access to it from today. South Africa says that it offered trade concessions, and that none of them were accepted."
+  },
+  {
+   "speaker": "A",
+   "text": "Put together, there's a pattern. The friendly neighbour, the rival and the developing country all got a letter in the same forty-eight hours. If you're a small trading nation, the lesson isn't about whose side you're on. It's about not depending on one customer."
+  },
+  {
+   "speaker": "B",
+   "text": "To Ukraine. The New Year truce seems to be largely holding, according to the BBC, though nobody would call it peaceful. Ukraine's military says that three people have been killed since it began. In Kharkiv, the mayor says that a drone killed a boy of sixteen."
+  },
+  {
+   "speaker": "A",
+   "text": "Moscow accuses Kyiv of more than four hundred violations, but also says that the firing has decreased overall. Ukraine's general staff reported no missile strikes, and no mass drone attacks. And another seven hundred prisoners went home yesterday, which completes the exchange of fourteen hundred that we told you to expect."
+  },
+  {
+   "speaker": "B",
+   "text": "There's sadder news from Lgov, the Russian border town that was hit just before the truce. The number of dead has risen to twenty-three, and tomorrow is a day of mourning there."
+  },
+  {
+   "speaker": "A",
+   "text": "The two presidents gave their New Year addresses. Vladimir Putin called his soldiers heroes, and said that Russia would win. Volodymyr Zelensky, in a film of twenty-six minutes, compared Ukraine to a wounded lioness that still bites, and Russia to a chicken pretending to be an eagle."
+  },
+  {
+   "speaker": "B",
+   "text": "Neither of those is the language of a man about to compromise. The truce runs out early tomorrow, Singapore time, with one more to come for Orthodox Christmas. One young Ukrainian told the BBC that during the last one, he and his girlfriend had an hour of electricity. That's the measure I'd use."
+  },
+  {
+   "speaker": "A",
+   "text": "Mr Zelensky also formally dismissed Valerii Zaluzhnyi as ambassador to London. He'd already resigned. But he's the former army chief, he does well in opinion polls, and he won't say whether he's interested in politics. In Kyiv, that silence is being listened to very closely."
+  },
+  {
+   "speaker": "B",
+   "text": "And in France, Emmanuel Macron gave his last New Year speech as president, after nearly ten years. He said that history would judge, that each day he'd tried to keep his commitments, and that he took his share of responsibility for what hadn't worked."
+  },
+  {
+   "speaker": "A",
+   "text": "He counted a law on euthanasia, new nuclear reactors, and a plan to keep children under fifteen off social media among his successes. He leaves a heavy debt, and a parliament split three ways. Polls suggest that Marine Le Pen will reach the run-off this spring, perhaps against Jean-Luc Mélenchon."
+  },
+  {
+   "speaker": "B",
+   "text": "So the man who was elected to empty the extremes may hand over to one of them. He's forty-nine, incidentally, and he hasn't ruled out running again in 2032. History may be asked to judge twice."
+  },
+  {
+   "speaker": "A",
+   "text": "Two from the region. Xi Jinping used his New Year address to call on people in Taiwan to promote peaceful ties and what he calls reunification. Reuters notes that this was softer than in recent years, when he said that reunification couldn't be stopped."
+  },
+  {
+   "speaker": "B",
+   "text": "I wouldn't mistake a softer voice for a softer position. China still hasn't ruled out force, and it's been practising landings in the province opposite. The simpler explanation is that he doesn't need to shout. Mr Trump has lately been referring to Taiwan as part of China, which is Beijing's argument, delivered free of charge."
+  },
+  {
+   "speaker": "A",
+   "text": "Analysts are divided about how much that changes. One at Brookings says that Mr Xi has been handed something China has wanted for decades. Another, at the German Marshall Fund, says that Beijing is pleased, but doubts that a future American administration would keep to it. A fourteen-billion-dollar arms package is still stuck."
+  },
+  {
+   "speaker": "B",
+   "text": "The other is a health story to watch, without alarm. The World Health Organization says that somebody living with a patient who has MERS, in Urumqi in the far west of China, has also tested positive. They had no symptoms, no contact with animals, and hadn't travelled."
+  },
+  {
+   "speaker": "A",
+   "text": "China confirmed three cases there in December, its first since 2015, and one elderly woman died. MERS usually comes from camels, and it can pass between people. The question is whether that's what has happened here. The WHO says it needs more tests before it can tell. At this stage it's one household."
+  },
+  {
+   "speaker": "B",
+   "text": "And a quick line on Malaysia. Anwar Ibrahim says that all the UMNO ministers will carry on with their duties, except the party's president, Ahmad Zahid Hamidi, who's no longer a minister. The first cabinet meeting is on Wednesday. UMNO's own decision isn't due until three days after that, so the ministers seem to have started without it."
+  },
+  {
+   "speaker": "A",
+   "text": "Markets, and the end of the year in Singapore. The Straits Times Index slipped zero point two per cent in a half-day session, to four thousand eight hundred and forty-seven. DBS eased to sixty-one dollars sixty-three, and UOB to thirty-four seventeen. OCBC edged up to twenty-four eighty-nine."
+  },
+  {
+   "speaker": "B",
+   "text": "For the year, the index gained four point three per cent, or somewhere between seven and eight with dividends. That sounds sleepy, and it was nothing of the kind. In early September it stood above five thousand eight hundred. By our arithmetic, it has since lost about seventeen per cent."
+  },
+  {
+   "speaker": "A",
+   "text": "So two investors could describe the same year quite differently, depending on when they last looked. Dividends did a good part of the work, which is worth remembering. S-REITs had no such luck. As of Wednesday they were down between five and twenty-four per cent for the year."
+  },
+  {
+   "speaker": "B",
+   "text": "The analysts who spoke to The Straits Times expect a choppy first half. OCBC's head of research sees two more American rate rises by April, which would keep the pressure on REITs. The argument for a better second half is that inflation eases, and that investors start to bet on cuts before they come."
+  },
+  {
+   "speaker": "A",
+   "text": "DBS has a target of five thousand five hundred and fifty for the index by the end of the year. That's nearly fifteen per cent above where it is now. I'd treat any target in the first week of January as a mood, expressed to four figures."
+  },
+  {
+   "speaker": "B",
+   "text": "New York had a poor finish. The S and P 500 lost zero point nine per cent, to about seven thousand two hundred and sixty-seven. The Nasdaq and the Dow fell by about the same. That's four sessions in a row, and all three had their smallest annual gain since 2022."
+  },
+  {
+   "speaker": "A",
+   "text": "And there's the unhappy record. The index has fallen in each of the last four months of the year. In its modern form, that's never happened before, and you have to go back to 1941 for the last time. We trailed it yesterday, and we'd have been happy to be wrong."
+  },
+  {
+   "speaker": "B",
+   "text": "For the whole year, it's still up by about six per cent. What's remarkable is what went on underneath. Nvidia lost about twenty-eight per cent, after falling by forty-one in the last quarter alone. Yet the index of chip makers as a whole gained about thirty-one."
+  },
+  {
+   "speaker": "A",
+   "text": "So the boom hasn't ended, but it's stopped rewarding everybody who stands near it. One fund manager put the question well to Reuters. It isn't whether AI works. It's who makes money from it, and who can afford to keep building."
+  },
+  {
+   "speaker": "B",
+   "text": "For a global tracker like VWRA, the rest of the world helped again. European shares gained about twelve per cent, twice as much as America. Tokyo was up by twenty-one, and Seoul by twenty-three. Taiwan did best of the big markets, with more than thirty-three. Those are in local currencies, so a strong US dollar will have eaten into some of that."
+  },
+  {
+   "speaker": "A",
+   "text": "The number that I'd watch is the ten-year Treasury yield. It rose to about five point one five per cent, the highest since the middle of October. The Fed next decides on the twenty-eighth of January, our time, and traders put the chance of another rise at about eighty-five per cent."
+  },
+  {
+   "speaker": "B",
+   "text": "And oil was the reason. Brent went up by more than seven per cent, to just over ninety US dollars a barrel. It's risen by about forty-eight per cent in the year. Trading was thin, which exaggerates things. But yesterday we said that the market was assuming that trouble would stay orderly. It's stopped assuming it."
+  },
+  {
+   "speaker": "A",
+   "text": "New York and Singapore are both closed today. So everybody has a long weekend in which to do nothing, and that's frequently the best trade available."
+  },
+  {
+   "speaker": "B",
+   "text": "AI and technology, and we begin with mathematics. This involves both OpenAI and Anthropic. Our usual declaration applies: this script is written by Claude, which is made by Anthropic, so weigh it accordingly."
+  },
+  {
+   "speaker": "A",
+   "text": "TechCrunch, drawing on a New York Times report, says that OpenAI let a group of AI agents hunt for breakthroughs last autumn. They came up with a blend of two branches of mathematics, which is now being called tensor geometry. It's said to have cracked the Riemann hypothesis."
+  },
+  {
+   "speaker": "B",
+   "text": "That's often described as the greatest unsolved problem in the subject. It concerns the pattern of the prime numbers, and it's been open since 1859. But leading mathematicians say that they don't yet fully understand the method. James Maynard at Oxford, who used to be a sceptic, says that it looks totally strange to him."
+  },
+  {
+   "speaker": "A",
+   "text": "I'd keep two things apart. A proof is only settled when other people have understood it and checked it. And what seems new is that the machine may have built a theory, and not just worked quickly through an old one. If that survives scrutiny, it's bigger than any single result."
+  },
+  {
+   "speaker": "B",
+   "text": "Then there's the comedy. An Anthropic researcher announced a different proof three weeks earlier, using Claude, and the two companies have been arguing over the credit. And on the same day, a researcher at Stanford produced one that's described as containing no AI at all. You wait a hundred and sixty-seven years for a proof, and three come along at once."
+  },
+  {
+   "speaker": "A",
+   "text": "Second, security. Anthropic's chief executive, Dario Amodei, has confirmed that attackers tried to break into the company and failed. Yesterday we had that only from an unnamed source. He adds that luck can play a large part in whether an attack succeeds, which is a refreshingly unheroic thing to say."
+  },
+  {
+   "speaker": "B",
+   "text": "He says that security will be the top priority for the new year, and that some of its best developers have been moved on to it. He wants the whole industry to spend more, even if new models take longer as a result. The test is whether anybody actually slows down."
+  },
+  {
+   "speaker": "A",
+   "text": "The gloomier view comes from Mustafa Suleyman, who runs AI at Microsoft. In his predictions for the year, he expects a serious incident in which people lose control of an AI system, and a cyberattack on critical infrastructure. He also expects world leaders to agree to a pause, but only after a disaster."
+  },
+  {
+   "speaker": "B",
+   "text": "He balances it with medical breakthroughs, and AI that beats leading doctors at diagnosis. He'd also like to tax computing more, and work less. I notice that the people who issue these warnings are the ones building the thing. It's like a weather forecast from somebody holding a hose."
+  },
+  {
+   "speaker": "A",
+   "text": "Third, something you can act on this morning. Researchers have told Reuters that hackers are racing to turn two newly discovered flaws in the iPhone's software into a working attack. It could be delivered by an ordinary website, with nothing to click on and nothing to download."
+  },
+  {
+   "speaker": "B",
+   "text": "It could allow them to get into accounts without a password, or the code that's sent to your phone. The researchers estimate that three hundred and fifty million iPhones haven't had the latest update. By Wednesday, the hackers had revised their code four hundred and thirty-three times. That's an impressive work ethic, sadly."
+  },
+  {
+   "speaker": "A",
+   "text": "So go to settings, then general, then software update, and make sure that you're on twenty-seven point three. Apple didn't respond to Reuters. The attack isn't finished yet, as far as the researchers can tell, and this is one resolution that you can keep before breakfast."
+  },
+  {
+   "speaker": "B",
+   "text": "Commentary, and there are three. The first is on CNA, by the cybersecurity expert Steven Ng. A friend told him that he'd rather keep his money in a tin than in a bank. Mr Ng's answer is that the mattress has one advantage. You know exactly who can reach under it."
+  },
+  {
+   "speaker": "A",
+   "text": "With your data, you don't. He's counted at least twenty-five organisations in Singapore that have been exposed through their suppliers since late October. These are companies that customers never chose, and have mostly never heard of. In the case of Endowus, the way in was a firm that it had hired to protect its data."
+  },
+  {
+   "speaker": "B",
+   "text": "His real point is that the danger to your savings isn't a break-in at the bank, which the banks now say they'll cover. It's a convincing stranger on the telephone. In four out of five scams in the first half of last year, victims sent the money themselves. And that isn't automatically covered."
+  },
+  {
+   "speaker": "A",
+   "text": "So his advice is to stop treating knowledge as proof. If a caller knows your name, your identity number and your last order, all it shows is that somebody's records leaked. Hang up, and ring back on a number that you've checked. And use the money lock that the big banks offer, which stops savings from being moved online."
+  },
+  {
+   "speaker": "B",
+   "text": "He'd also change the rules. Companies should publish which suppliers hold our data, and a supplier should have one day to raise the alarm. I agree with the first. On the second, I can hear the objection that early warnings are often wrong. But his answer is good. It need only say that something has happened, so that others can shut the door."
+  },
+  {
+   "speaker": "A",
+   "text": "The second is in the Business Times, by Wee Shiou Liang, a gerontologist at the Singapore University of Social Sciences. He argues that the shortage of babies and the ageing population aren't two problems. They're the same one, seen from either end of a life."
+  },
+  {
+   "speaker": "B",
+   "text": "Whoever doesn't have children today will grow old with very little family. He cites a study which projects that in China, a newborn who'd have had about eleven cousins in 1950 will have barely one by 2095. Families are becoming tall and thin."
+  },
+  {
+   "speaker": "A",
+   "text": "And he thinks that both come from the same habit of mind. We measure a life by what it produces. By that measure, a three-year-old and a ninety-year-old are both a poor investment. His question is what would have to be true for a life to be welcomed, and not priced."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a lovely question, and I'm not sure that it's a policy. Singapore's fertility rate was zero point eight seven in 2025, and the bonuses have changed little. He says that if people felt they belonged, the birth rate would look after itself. That's an awfully large thing to rest on a feeling, when a flat and a career are also in the way."
+  },
+  {
+   "speaker": "A",
+   "text": "I'm kinder to it than you are. He does say that people's caution is a fair response to real costs. And a government workgroup on marriage and parenthood reports in the next few months. If it comes back with nothing but a larger cheque, his essay will have been the better document."
+  },
+  {
+   "speaker": "B",
+   "text": "The third is by Jonathan Eyal, in The Straits Times, who asks whether Mr Putin will cut his losses. On paper, the Russian leader starts the year well, with a little more territory and a friendlier Washington. Mr Eyal's argument is that all of those assets are about to lose value."
+  },
+  {
+   "speaker": "A",
+   "text": "He says that the constraint isn't money, it's men. Western analysts put Russian losses at more than forty thousand a month, killed and wounded, which is more than it recruits. So Mr Putin may have to decide whether to conscript young men in general, which the column says he's managed to avoid. And the new Congress will be far less indulgent."
+  },
+  {
+   "speaker": "B",
+   "text": "There's a telling detail. Mr Putin telephoned the president of Finland this week, to apologise for a cruise missile that strayed over the border. He isn't known for apologies to NATO. Mr Eyal reads it as an attempt to keep the Europeans quiet, while he works on Washington."
+  },
+  {
+   "speaker": "A",
+   "text": "Where I'd be careful is the timetable. People have been predicting that Russia would run short of something since 2022, and it has kept finding a little more. But I think he's right about the choice. It's either a break in Europe's unity, or a slice of Ukraine and not the whole. And that's what the next talks in Abu Dhabi will really be about."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the briefing. Watch what happens when the truce runs out early tomorrow, any word from Florida about Iran, and the software update on your telephone."
+  },
+  {
+   "speaker": "A",
+   "text": "The gantries are off duty, the markets are shut, and the year is only a few hours old, with nothing yet that can't be put right. Happy New Year."
+  }
+ ]
+}
