@@ -1,0 +1,254 @@
+{
+  "title": "Morning Briefing, 1 Jan 2027",
+  "summary": "Iran ready for war as Trump weighs strikes and Brent jumps above $90; PM Wong warns December cyber incidents exceeded prior four months combined; Ukraine completes largest prisoner exchange inside fragile truce; Taiwan arms sales fast-tracked, Kim vows more nuclear forces, India redraws electoral map, China growth about 4.6%; Israel sets April Hamas deadline, UNIFIL mandate ends, South Africa loses AGOA access; STI ends 2026 up 4.3% as Wall Street posts weakest annual gains since 2022; Anthropic foils hacking attempts, Huawei record revenue, Virginia cyber emergency; Jemima Kelly on discipline, Reuters on the dollar.",
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Friday, the first of January, twenty twenty-seven, in Singapore. Happy New Year. Iran says it is ready for war as President Donald Trump weighs resuming strikes, oil has jumped above ninety dollars a barrel, and Wall Street ended twenty twenty-six with its fourth straight fall."
+    },
+    {
+      "speaker": "B",
+      "text": "At home, Prime Minister Lawrence Wong used his New Year message to warn that Singapore recorded more cyber incidents in December than in the previous four months combined, even as he promised more help with living costs and jobs. And in Ukraine, a final prisoner exchange completed the largest swap of the war, inside a New Year truce already attracting violation claims from both sides."
+    },
+    {
+      "speaker": "A",
+      "text": "Singapore first. The Straits Times reports Prime Minister Wong said the government is mobilising all available resources against cyber attacks, with officers working round the clock to shore up critical infrastructure. That December figure deserves emphasis: more incidents in one month than in the preceding four months put together. He warned the next phase may not stop at stealing personal data for scams, but could aim to disrupt essential services."
+    },
+    {
+      "speaker": "B",
+      "text": "The Business Times adds the economic frame. Growth has been five per cent or more for three consecutive years, five point three per cent in twenty twenty-four and five per cent in twenty twenty-five, with advance estimates for the fourth quarter and full year twenty twenty-six due on Monday. The November forecast was around six per cent for twenty twenty-six, then two point five to four point five per cent for twenty twenty-seven. The Prime Minister's point was blunt: do not expect the recent pace to continue indefinitely."
+    },
+    {
+      "speaker": "A",
+      "text": "He acknowledged cost-of-living strain, a softening job market, and anxiety that artificial intelligence could hollow out entry-level work, promising more help for workers and fresh graduates. Twenty twenty-seven also brings Singapore's ASEAN chairmanship, under the theme Deeper Integration, Wider Partnerships, and sixty years of National Service."
+    },
+    {
+      "speaker": "B",
+      "text": "CNA reports Health Minister Ong Ye Kung said on Thursday that core healthcare information technology systems remain unaffected, but some internet-facing systems connected to them may have to be temporarily disabled while defences are strengthened. Senior Minister of State Tan Kiat How will make a ministerial statement on healthcare cybersecurity at the January Parliament sitting."
+    },
+    {
+      "speaker": "A",
+      "text": "Mr Ong said detected attacks had risen exponentially over the past few months, with artificial intelligence tools making attackers faster and more powerful. The response includes more urgent patching, artificial-intelligence-assisted penetration testing, and an inventory of public healthcare systems for centralised command and control. Ransom demands have been received, but he said affected partners had, as far as authorities know, reported the attacks, not engaged or paid, and disclosed them publicly."
+    },
+    {
+      "speaker": "B",
+      "text": "That is the right incentive structure, though it creates an awkward trade-off. Switching off an online service is visible and unpopular; leaving a weak connection open is invisible until it is catastrophic. He also warned some personal information could be leaked online, and urged people to verify healthcare messages independently and never click payment links. In twenty twenty-seven, scepticism is apparently a public-health measure."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA also has an update from Action for AIDS Singapore. About two thousand one hundred individuals have potentially identifiable information, mobile numbers or email addresses they chose to provide for test results, in a system involved in a suspected breach. The organisation stressed the number actually affected, if any, has not been established, and that the vast majority of those two thousand one hundred had HIV-negative results."
+    },
+    {
+      "speaker": "B",
+      "text": "Other information potentially involved includes HIV and sexually transmitted infection test results, demographic details, and sexual-health and behaviour information. But Action for AIDS said testing is anonymous and registration does not collect names or NRIC numbers. It received a ransom demand on Monday afternoon, lodged a police report, and suspended collecting contact information, while testing continues with results in person or by telephone. The Communicable Diseases Agency said its own systems are separate and unaffected."
+    },
+    {
+      "speaker": "A",
+      "text": "Even without names, contact details linked to HIV testing are exceptionally sensitive, because stigma gives extortion its leverage. Collecting less identifying data limited the blast radius; the optional contact field became the weak point."
+    },
+    {
+      "speaker": "B",
+      "text": "Some better news on connectivity. CNA reports the Johor Bahru to Singapore Rapid Transit System Link has completed systems testing and trial runs, and now moves into regulatory licensing ahead of a projected February opening. Operator RTS Operations still needs operational and safety certification and approvals in both Malaysia and Singapore."
+    },
+    {
+      "speaker": "A",
+      "text": "The four-kilometre service will link Woodlands North with Bukit Chagar in about five minutes. The operator is a joint venture between Malaysia's Prasarana and Singapore's SMRT, with a thirty-year concession. Standard one-way fares announced last week are nine Singapore dollars from Singapore and nine ringgit from Malaysia, charged in the departure currency. So the engineering is done; the remaining journey is through paperwork, which in this region can occasionally be the longer trip."
+    },
+    {
+      "speaker": "B",
+      "text": "For parents, CNA reports a new school-bus fuel-surcharge mechanism begins this month, starting with about fifty primary schools whose contracts expired at the end of twenty twenty-six. It pegs fare increases to diesel prices and extends to all government and government-aided primary schools as contracts are renewed. Operators on existing contracts may impose a nineteen per cent fuel surcharge from January to March, up from seventeen per cent in September and October."
+    },
+    {
+      "speaker": "A",
+      "text": "Under the new framework, bidders must propose a maximum fare and a fixed percentage cap for every fifty-cent rise in diesel per litre. The Education Ministry will track monthly diesel data and tell operators quarterly whether surcharges are allowed. Its illustration: a two-hundred-dollar maximum monthly fare with a five per cent cap could become two hundred and ten dollars if diesel rises from four dollars to four dollars fifty, and two hundred and twenty at five dollars. Students on financial assistance get extra subsidies fully covering surcharge increases."
+    },
+    {
+      "speaker": "A",
+      "text": "A few practical changes bite today, from The Straits Times round-up. Singapore switches to satellite-based ERP two, on-board units are mandatory, and NETS CashCards are no longer accepted for ERP, car parks or checkpoint tolls, with refunds until the thirty-first of March. Grab's transport fee rises to one dollar forty, and Singapore Airlines and Scoot no longer allow power banks above one hundred watt-hours."
+    },
+    {
+      "speaker": "B",
+      "text": "A green jet-fuel levy applies to departing passengers on tickets bought from October, from one dollar to ten dollars forty in economy and premium economy, and four dollars to forty-one dollars sixty in business and first. Travellers to Malaysia must complete the Malaysia Digital Arrival Card, and from the fourth of January Singapore-registered vehicles with unpaid Malaysian road-transport summonses will be barred from leaving Malaysia. Workers can no longer be ferried in caged lorry decks, a change that should not have needed a New Year to sound overdue."
+    },
+    {
+      "speaker": "A",
+      "text": "The Straits Times also reports thousands rang in the New Year at Marina Bay, Kallang, Sentosa and heartland sites despite an afternoon downpour. The Marina Bay countdown was livestreamed for the first time, fireworks ran in four stages from ten thirty, and police projected directional signs on walls and used an outdoor public-address system for crowd messages. Woodlands Waterfront Park had fireworks for the first time, with the RTS Link as backdrop."
+    },
+    {
+      "speaker": "B",
+      "text": "Mothership reports President Tharman Shanmugaratnam urged Singaporeans to broaden their circles: tak kenal maka tak cinta, if you do not know, you cannot love. And the Meteorological Service, via The Straits Times, expects thundery showers on most afternoons in the first two weeks of January. New year, same umbrella discipline."
+    },
+    {
+      "speaker": "A",
+      "text": "To the region. Focus Taiwan reports President Trump has signed the PORCUPINE Act, streamlining American arms sales to Taiwan. Qualifying sales now face a fifteen-day congressional notification period instead of the standard thirty, putting Taiwan on the same expedited footing as NATO members and other close partners. Foreign countries and organisations may also transfer American-origin defence articles and services to Taiwan without first obtaining the president's consent, subject to applicable requirements."
+    },
+    {
+      "speaker": "B",
+      "text": "The State Department must assess faster third-party transfers from NATO members, Japan, Australia, South Korea, New Zealand and Israel. The bill was bipartisan, introduced by Republican Senator Pete Ricketts and co-sponsored by Democrat Chris Coons. This is procedural, not a new weapons package: it shortens approvals and opens a transfer route, but delivers no hardware by itself. In deterrence, though, speed is a capability, and Beijing will read the signal as clearly as the statute."
+    },
+    {
+      "speaker": "A",
+      "text": "The Associated Press reports Kim Jong Un has vowed to expand North Korea's nuclear forces and permanently cement the country as a nuclear weapons state, using the American strikes on Cuba to justify the build-up. He said two new strategic units handling mobile intercontinental ballistic missiles will enter combat alert status this month, and that more such missiles have been deployed on mobile vehicles and in underground launch systems."
+    },
+    {
+      "speaker": "B",
+      "text": "Those deployment claims come from state media and are not independently verified. Kim also said he retains good feelings towards President Trump, but Pyongyang will stay confrontational while Washington maintains what he calls a hostile policy, and denuclearisation must be dropped as a precondition for talks. China remains the top foreign-policy priority, Russia gets full political and military support over Ukraine, and ties with Vietnam, Laos and Cuba are to be strengthened. The door to Washington is ajar; the missile force is being wheeled through it first."
+    },
+    {
+      "speaker": "A",
+      "text": "AFP reports a magnitude six earthquake off East Java on Thursday morning, at a depth of sixty-seven kilometres, about one hundred and forty-six kilometres south of Boyolangu. Indonesia's agency put the magnitude higher, at six point four. Several government offices near the epicentre were damaged, no casualties were reported, no tsunami warning was issued, and shaking was felt in Yogyakarta, Bali and Lombok."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports India has set up a Delimitation Commission to redraw electoral boundaries, part of Prime Minister Narendra Modi's overhaul expanding the lower house from five hundred and forty-three seats to eight hundred and sixteen, with provision for up to eight hundred and fifty. Seat allocation among states has been frozen since nineteen seventy-one, and the exercise triggers the twenty twenty-three law reserving one-third of seats for women."
+    },
+    {
+      "speaker": "A",
+      "text": "Critics fear power shifting to more populous northern states at the expense of southern states that controlled population growth better, and opposition parties fear advantage for the ruling BJP. The government rejects manipulation claims. Representation is catching up with population; federal suspicion is catching up just as fast."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports President Xi Jinping said China's growth for twenty twenty-six is expected at about four point six per cent, inside the four point five to five per cent target. Third-quarter growth was four point five per cent, consumption stayed sluggish and the property downturn persisted in October and November, but booming exports, fuelled by global artificial-intelligence infrastructure investment, carried the year. Official annual figures are due on the eighteenth of January."
+    },
+    {
+      "speaker": "A",
+      "text": "Separately, Reuters reports Chen Jining, a Politburo member and former Shanghai party chief placed under investigation in November, has been stripped of his National People's Congress deputy status. Five others, including former Hubei party chief Wang Zhonglin, also lost parliamentary membership, and two senior military officers were removed from congress positions. The anti-corruption campaign reaching Politburo level is not a footnote; it is a reminder that in Beijing, personnel news is policy news."
+    },
+    {
+      "speaker": "B",
+      "text": "Now the world, and the story moving markets. CNA reports Iran said on Thursday it is ready for a return to all-out warfare, after President Trump's top security officials met at Mar-a-Lago on Wednesday to discuss next steps, including possible resumption of military action. Foreign Minister Abbas Araqchi said Iran is more ready than at any time before, ten months after the war began with American and Israeli strikes."
+    },
+    {
+      "speaker": "A",
+      "text": "Iran's military claimed seven tankers caught fire after hitting sea mines in the Strait of Hormuz. That claim is unverified: Reuters could not confirm it, and American Central Command has previously disputed similar claims. Treat it as a signal in an information war as much as a shipping report. Late Wednesday, Saudi authorities said they destroyed a Houthi ballistic missile aimed at a tower in downtown Riyadh, with no immediate reports of damage or casualties, while the Saudi-led coalition said the Houthis had begun deploying drifting naval mines in the southern Red Sea."
+    },
+    {
+      "speaker": "B",
+      "text": "Qatar and Oman are holding de-escalation discussions, Doha said, while Mr Araqchi said he saw no seriousness on the American side and that strike reports aimed to undermine diplomacy. Israel's defence minister, Avigdor Lieberman, asked whether Israel would join a new American attack, said Israel is preparing for every possibility. The escalation risk into the New Year is therefore three-sided: Washington deciding, Tehran threatening, and shipping through Hormuz pricing both."
+    },
+    {
+      "speaker": "A",
+      "text": "The Associated Press reports Russia and Ukraine each exchanged three hundred and fifty soldiers on Thursday in Belarus, after the same number on Wednesday, completing a series that returned more than three thousand four hundred prisoners this month, the largest exchange since the full-scale invasion almost five years ago. A further five-hundred-for-five-hundred swap is planned around the seventh of January, and another holiday ceasefire is set for the sixth to eighth of January, Orthodox Christmas."
+    },
+    {
+      "speaker": "B",
+      "text": "The forty-eight-hour New Year truce began at midnight Moscow time. Russia's Defence Ministry said Ukrainian forces fired artillery and drones in some areas; Kharkiv's mayor said a Russian drone struck a car and killed one man. The Associated Press could not independently confirm the violation reports. Strikes before the ceasefire knocked out heat, light and water to hundreds of thousands of Ukrainian households, and the death toll from Wednesday's Ukrainian drone attack in Russia's Kursk region rose to twenty-three, with about forty wounded, the regional governor said."
+    },
+    {
+      "speaker": "A",
+      "text": "Kremlin adviser Yuri Ushakov said envoys aim for another Abu Dhabi round in January, with no breakthrough on key issues, and CIA Director John Ratcliffe recently called the battlefield virtually a strategic stalemate. So the humanitarian machinery is delivering at scale while the war itself does not move. Three thousand four hundred families got someone home; the map, stubbornly, did not get the memo."
+    },
+    {
+      "speaker": "B",
+      "text": "AFP reports Israel's defence minister Avigdor Liberman has set a mid-April deadline for the Board of Peace to disarm Hamas in Gaza, saying Israel has a right to do so militarily if the board fails. Israeli media report Prime Minister Gadi Eisenkot set a fifteenth of April cutoff in discussions with the board, though the board itself has not publicly announced a deadline."
+    },
+    {
+      "speaker": "A",
+      "text": "Mr Liberman said beyond the fifteenth of April Israel will have a free hand, not necessarily an invasion on the sixteenth, but action by any means it judges necessary. The October twenty twenty-five ceasefire requires Hamas to disarm, Israeli forces to withdraw, and Gaza to be demilitarised and rebuilt. AFP, citing Gaza health ministry data the United Nations considers reliable, counts more than one thousand eight hundred Gazans killed by Israeli forces since the ceasefire began, and more than seventy-five thousand Palestinians killed in the war overall."
+    },
+    {
+      "speaker": "B",
+      "text": "The United Nations says its UNIFIL peacekeeping force in southern Lebanon concluded its mandate on Thursday after forty-eight years, beginning an orderly drawdown and withdrawal to be completed within one year. Tens of thousands served from seventy-two troop-contributing countries since nineteen seventy-eight. The Secretary-General reiterated that attacks on peacekeepers may constitute war crimes, and called for Israeli forces to withdraw from areas north of the Blue Line, Lebanese state authority over all its territory, and disarmament of all armed groups."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports South Africa and Rwanda lose duty-free access to the American market from today, after President Trump terminated their beneficiary status under AGOA, the African Growth and Opportunity Act. Trade Representative Jamieson Greer had notified Congress last month, citing human rights, corruption and threats to American interests. South Africa is the programme's largest beneficiary, exporting about one point seven billion American dollars of goods under it in twenty twenty-five, mainly car parts, citrus and wine. Rwanda's exports include coffee and minerals."
+    },
+    {
+      "speaker": "A",
+      "text": "The administration has accused South Africa's government of persecuting white South Africans, an allegation Pretoria rejects, and neither trade ministry immediately responded. For exporters in the Western Cape and the auto supply chain, this is not diplomatic theatre; it is a margin calculation that changed overnight, on a public holiday, which is at least efficient cruelty."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters also reports small-boat migrant arrivals in Britain fell to a six-year low: twenty-five thousand six hundred and thirty-six in twenty twenty-six, down from forty-one thousand four hundred and seventy-two in twenty twenty-five. The government credited anti-gang efforts and coordination with French officers, and said weather did not explain the fall. Both figures and causation are the government's."
+    },
+    {
+      "speaker": "A",
+      "text": "Economics and markets. The Business Times reports the Straits Times Index fell eleven point four six points, or zero point two per cent, to four thousand eight hundred and forty-six point five six in Thursday's half-day session. Losers beat gainers two hundred and fifty-five to two hundred and two, with five hundred and thirty-three point six million securities worth seven hundred and ninety-three million Singapore dollars traded."
+    },
+    {
+      "speaker": "B",
+      "text": "The banks were mixed: DBS dipped zero point one per cent to sixty-one dollars sixty-three cents, UOB dropped zero point four per cent to thirty-four dollars seventeen cents, and OCBC inched up zero point one per cent to twenty-four dollars eighty-nine cents. ST Engineering led blue-chip gainers, up zero point eight per cent to nine dollars forty cents; Frasers Logistics and Commercial Trust was worst, down two point five per cent to seventy-seven cents."
+    },
+    {
+      "speaker": "A",
+      "text": "The Straits Times puts the year in context: the index closed twenty twenty-six four point three per cent higher, with total return including dividends around seven to eight per cent, after an all-time high of five thousand eight hundred and twenty-eight point five zero on the fourth of September, then a fall below five thousand on the twentieth of November. Banks are nearly fifty-five per cent of the index, real estate investment trusts and property about fourteen per cent. DBS targets five thousand five hundred and fifty by the end of twenty twenty-seven; JPMorgan's best case is six thousand two hundred."
+    },
+    {
+      "speaker": "B",
+      "text": "So Singapore's market had two years in one: a bank-led rally, then a fourth-quarter sell-off on artificial-intelligence worries and rates. If the Federal Reserve hikes again, banks may benefit from higher rates while REITs and property face borrowing-cost pressure. For a passive investor holding global equities through something like VWRA, the local index is a reminder that concentration cuts both ways: fifty-five per cent in three banks is either a fortress or a single point of failure, depending on the quarter."
+    },
+    {
+      "speaker": "A",
+      "text": "Reuters and the Associated Press report Wall Street fell for a fourth straight day to end twenty twenty-six. The Dow Jones Industrial Average dropped four hundred and forty-one point seven three points, or zero point eight eight per cent, to forty-nine thousand five hundred and twenty point seven eight. The S and P five hundred lost zero point nine zero per cent to seven thousand two hundred and sixty-five point six one, and the Nasdaq Composite lost zero point nine six per cent to twenty-four thousand four hundred and ninety-three point one seven."
+    },
+    {
+      "speaker": "B",
+      "text": "For the full year, the S and P five hundred gained six point one four per cent, the Nasdaq five point three eight per cent, and the Dow three point zero three per cent, the weakest annual gains since twenty twenty-two. The S and P five hundred also finished December with its fourth consecutive monthly loss, the longest monthly losing streak since twenty eleven. Positive for the year, miserable for the quarter: the sort of result that lets both bulls and bears claim vindication, which usually means neither has earned it."
+    },
+    {
+      "speaker": "A",
+      "text": "The drivers were oil and yields. The Associated Press reports Brent crude climbed seven point one per cent to settle at ninety dollars thirty-three cents a barrel, after reporting that Trump administration officials met on Wednesday to discuss military options in Iran amid attacks on ships in the Strait of Hormuz. The ten-year Treasury yield surged to five point two one per cent from five point zero six per cent, and the two-year climbed to four point nine nine per cent from four point eight three per cent."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports traders now bet on three quarter-point Federal Reserve hikes in the first half of twenty twenty-seven: January, March, and increasingly a third in June. Core personal consumption expenditures inflation rose three point four per cent in the twelve months through November, unemployment ticked down to four per cent in December, and December's hike took the target range to four to four point two five per cent. Almost all policymakers projected at least two more hikes in twenty twenty-seven. The easing cycle, if anyone still has the brochure, has been postponed."
+    },
+    {
+      "speaker": "A",
+      "text": "CNA reports President Trump imposed a fifteen per cent tariff on refined copper imports from today, doubling to thirty per cent on the first of January twenty twenty-eight. London copper surged as much as nine point zero two per cent and Shanghai copper hit its nine per cent daily limit. The United States imports roughly half its copper needs, Chile supplies forty-six per cent of refined imports, and American refined stocks are around one point seven million metric tonnes, about a year of domestic consumption."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports the dollar had its best year since twenty fifteen, up about nine per cent, with the euro down about nine point nine per cent and the yen near one hundred and sixty-two point six seven per dollar. Bitcoin fell about forty-two per cent, its worst year since twenty twenty-two. Digital gold had a very analogue year."
+    },
+    {
+      "speaker": "A",
+      "text": "Globally, Reuters reports MSCI's broad Asia-Pacific index gained about seven per cent in twenty twenty-six, its fourth straight annual rise. Japan's Nikkei rose twenty-one per cent, South Korea's KOSPI twenty-three per cent, and Taiwan's benchmark more than thirty-three per cent, the best major market. China's CSI three hundred fell about fifteen per cent and Hong Kong's Hang Seng about twelve per cent."
+    },
+    {
+      "speaker": "B",
+      "text": "Artificial intelligence and technology. Reuters reports Anthropic detected and foiled attempts to break into its systems similar to those Google disclosed on Tuesday, with no indication anything was stolen and no impact on source code, customer or employee data, models or model weights. Google had said an attacker on the twenty-fourth and twenty-fifth of December stole software code from Gemini Four Hydrogen and Gemini Four Carbon. Reuters could not establish whether the same actor was involved."
+    },
+    {
+      "speaker": "A",
+      "text": "After publication, Anthropic chief executive Dario Amodei said the firm dodged the campaign but security needs to be far stronger, reallocating its best technical staff to security over recent months and stepping up in January, even if that slows model development. Alphabet's securities disclosure said there were no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data. Mistral had disclosed a security incident in testing environments two days before Google's disclosure. The frontier labs are discovering that the most valuable model weights in the building require, inconveniently, a building that locks."
+    },
+    {
+      "speaker": "B",
+      "text": "Nikkei Asia reports Huawei expects record revenue above one trillion yuan, about one hundred and forty-nine billion American dollars, driven by artificial-intelligence infrastructure demand, having shipped more than one million units of its flagship Ascend accelerator chip. Rotating chairman Eric Xu told employees the company will invest heavily to expand its artificial-intelligence market share in twenty twenty-seven while tackling supply-chain bottlenecks in advanced processes, equipment and materials."
+    },
+    {
+      "speaker": "A",
+      "text": "That is China's domestic alternative scaling despite American curbs, with the company itself warning the constraints remain tight. Put it beside the Taiwan arms law and the copper tariff, and the pattern is hard to miss: chips, metals and shipping lanes are now one continuous argument about who gets to build the future, conducted partly in export-control schedules."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters reports Virginia's governor, Abigail Spanberger, declared a state of emergency over escalating cyber threats and activated the National Guard for cybersecurity, the fifth state to do so this month after Maryland, Missouri, Kansas and Wyoming. Multiple systems were targeted, including eight across four agencies and an external vendor. Her office said artificial intelligence is materially increasing the speed, scale and optimisation of attacks, and Reuters notes nearly eighty federal, state and local agencies were compromised after a Microsoft software weakness was rapidly exploited with artificial-intelligence help."
+    },
+    {
+      "speaker": "A",
+      "text": "And the Associated Press reports President Trump signed a law banning Chinese connected vehicles from the United States for at least fifteen years. The Connected Vehicle Security Act covers vehicles linked to China, Russia, Iran or North Korea, plus certain automotive software and hardware, including some artificial-intelligence technology in cars. It passed with bipartisan support and can be extended in five-year increments. Singapore's cyber December, Virginia's emergency, and a fifteen-year car ban are different stories with one moral: software supply chains are now treated as territory."
+    },
+    {
+      "speaker": "B",
+      "text": "Commentary. In CNA's commentary section, Jemima Kelly of the Financial Times picks discipline as her word for twenty twenty-seven, arguing it liberates rather than confines. Her case: artificial intelligence, weight-loss drugs and endless distraction make effort optional, chatbots do the homework, pharmacology replaces willpower, exercise-mimicking drugs may follow, yet satisfaction still comes from difficult effort and working towards goals. Routine, she observes from elderly relatives, removes friction and frees rather than confines."
+    },
+    {
+      "speaker": "A",
+      "text": "It is a New Year column, so self-improvement theatre is compulsory, but the point is sharper than the genre allows. If machines make output cheap, the scarce good becomes chosen effort: the thing you did when you did not have to."
+    },
+    {
+      "speaker": "B",
+      "text": "Reuters analysis, meanwhile, warns the dollar may wrong-foot the bears again in twenty twenty-seven. The dollar index rose more than eight per cent in twenty twenty-six, its best year since twenty fifteen, yet speculator net long positions are about thirty-one point five billion dollars, well below the August peak near forty-nine billion, so positioning is not crowded. A Reuters poll from late November expects the euro to rise to one dollar fourteen by the end of twenty twenty-seven from about one dollar seven, but nearly eighty per cent of respondents saw the dollar more likely to beat three-month forecasts."
+    },
+    {
+      "speaker": "B",
+      "text": "So the year opens with the same three forces that closed the old one: war risk repricing energy, artificial intelligence repricing both markets and security, and governments discovering that resilience, cyber, fiscal and military, is the budget line that cannot be deferred. Singapore's message, Washington's tariffs and Tehran's threats are, in their different registers, the same sentence."
+    },
+    {
+      "speaker": "A",
+      "text": "That is the briefing for Friday, the first of January. Mind the afternoon showers, verify any healthcare message before you click, and have a good New Year's Day."
+    }
+  ]
+}
