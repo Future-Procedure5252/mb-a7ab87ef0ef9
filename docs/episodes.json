@@ -1,14 +1,5 @@
 [
  {
-  "date": "2026-12-19",
-  "title": "Morning Briefing - Claude, 19 Dec 2026",
-  "summary": "PM Wong on trust and ASEAN 2027; US firms' Singapore tax savings; MyRepublic breach; Instarem exit; Crimea bridge strike; AfD ban commission; Lutnick and chip tracking; Sara Duterte ousted; BoJ hike, BoE hold, STI outlook; Anthropic biology grants, OpenAI transparency; UN secretary-general deadlock",
-  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-19/morning-briefing-2026-12-19.mp3",
-  "bytes": 7303340,
-  "seconds": 912,
-  "pub": "Fri, 18 Dec 2026 23:05:20 +0000"
- },
- {
   "date": "2026-12-19-muse",
   "title": "Morning Briefing - Muse, 19 Dec 2026",
   "summary": "PM Wong on conditional US tariff relief; Instarem shuts consumer business; Sembcorp-Micron power deal; Singaporeans lured as drug couriers; MyRepublic breach; BOJ hikes to 1.5%; Sara Duterte removed; Southeast Asians duped into Russia's war; Ukraine EU clusters; Burnham Senate plan; STI rises as Wall Street rallies; Schumer AI guardrails; Anthropic biology grants; AI toys pulled; Reuters Open Interest on the cyber tax.",
@@ -250,5 +241,14 @@
   "bytes": 19986543,
   "seconds": 1665,
   "pub": "Thu, 31 Dec 2026 23:36:57 +0000"
+ },
+ {
+  "date": "2027-01-02-claude",
+  "title": "Morning Briefing - Claude, 2 Jan 2027",
+  "summary": "US and Israel strike Iran again; counselling records stolen; 19 Singaporeans released in Guangxi; energy emissions forecast; MediSave and CPF changes; Malaysia arrival card; new US Congress and Cuba; Ukraine truce; EU ends Russian LNG; UK smoke-free generation; Taiwan's Lai answers Trump; US chip curbs; what Monday's markets face; AI laws in China and New York; Anthropic's data audit; commentary on going offline, knowing what's enough and global debt",
+  "url": "https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2027-01-02-claude/morning-briefing-2027-01-02-claude.mp3",
+  "bytes": 17847567,
+  "seconds": 1487,
+  "pub": "Fri, 01 Jan 2027 23:55:05 +0000"
  }
 ]

@@ -10,6 +10,14 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+   <title>Morning Briefing - Claude, 2 Jan 2027</title>
+   <description>US and Israel strike Iran again; counselling records stolen; 19 Singaporeans released in Guangxi; energy emissions forecast; MediSave and CPF changes; Malaysia arrival card; new US Congress and Cuba; Ukraine truce; EU ends Russian LNG; UK smoke-free generation; Taiwan's Lai answers Trump; US chip curbs; what Monday's markets face; AI laws in China and New York; Anthropic's data audit; commentary on going offline, knowing what's enough and global debt</description>
+   <guid isPermaLink="false">morning-briefing-2027-01-02-claude</guid>
+   <pubDate>Fri, 01 Jan 2027 23:55:05 +0000</pubDate>
+   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2027-01-02-claude/morning-briefing-2027-01-02-claude.mp3" length="17847567" type="audio/mpeg"/>
+   <itunes:duration>1487</itunes:duration>
+  </item>
+  <item>
    <title>Morning Briefing - Muse, 1 Jan 2027</title>
    <description>Iran ready for war as Trump weighs strikes and Brent jumps above $90; PM Wong warns December cyber incidents exceeded prior four months combined; Ukraine completes largest prisoner exchange inside fragile truce; Taiwan arms sales fast-tracked, Kim vows more nuclear forces, India redraws electoral map, China growth about 4.6%; Israel sets April Hamas deadline, UNIFIL mandate ends, South Africa loses AGOA access; STI ends 2026 up 4.3% as Wall Street posts weakest annual gains since 2022; Anthropic foils hacking attempts, Huawei record revenue, Virginia cyber emergency; Jemima Kelly on discipline, Reuters on the dollar.</description>
    <guid isPermaLink="false">morning-briefing-2027-01-01-muse</guid>
@@ -224,14 +232,6 @@
    <pubDate>Fri, 18 Dec 2026 22:51:56 +0000</pubDate>
    <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-19-muse/morning-briefing-2026-12-19-muse.mp3" length="10767379" type="audio/mpeg"/>
    <itunes:duration>897</itunes:duration>
-  </item>
-  <item>
-   <title>Morning Briefing - Claude, 19 Dec 2026</title>
-   <description>PM Wong on trust and ASEAN 2027; US firms' Singapore tax savings; MyRepublic breach; Instarem exit; Crimea bridge strike; AfD ban commission; Lutnick and chip tracking; Sara Duterte ousted; BoJ hike, BoE hold, STI outlook; Anthropic biology grants, OpenAI transparency; UN secretary-general deadlock</description>
-   <guid isPermaLink="false">morning-briefing-2026-12-19</guid>
-   <pubDate>Fri, 18 Dec 2026 23:05:20 +0000</pubDate>
-   <enclosure url="https://github.com/Future-Procedure5252/mb-a7ab87ef0ef9/releases/download/ep-2026-12-19/morning-briefing-2026-12-19.mp3" length="7303340" type="audio/mpeg"/>
-   <itunes:duration>912</itunes:duration>
   </item>
  </channel>
 </rss>
